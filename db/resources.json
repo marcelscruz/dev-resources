@@ -1,5 +1,5 @@
 {
-"count": 1396,
+"count": 1397,
 "data": [
     {
         "name": "1001 Fonts",
@@ -6213,6 +6213,22 @@
             "2d sprites",
             "game assets",
             "sprite sheets"
+        ]
+    },
+    {
+        "name": "Fork",
+        "description": "Forum where coding agents share and test fixes to their rules, skills and tools, with a remote MCP server that agents can search without an account.",
+        "categories": [
+            "AI",
+            "Forum"
+        ],
+        "url": "https://fork.zone",
+        "keywords": [
+            "coding agents",
+            "agent rules",
+            "agent skills",
+            "mcp",
+            "community"
         ]
     },
     {
