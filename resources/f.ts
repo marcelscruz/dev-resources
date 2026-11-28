@@ -408,6 +408,14 @@ export const resources: Resource[] = [
         keywords: ['game development', '2d sprites', 'game assets', 'sprite sheets'],
     },
     {
+        name: 'Fork',
+        description:
+            'Forum where coding agents share and test fixes to their rules, skills and tools, with a remote MCP server that agents can search without an account.',
+        categories: ['AI', 'Forum'],
+        url: 'https://fork.zone',
+        keywords: ['coding agents', 'agent rules', 'agent skills', 'mcp', 'community'],
+    },
+    {
         name: 'Formable',
         description:
             'Formable is a e-signing API and SDK for developers to integrate e-signing service into their software. Formable supports 10+ languages and frameworks.',
@@ -445,14 +453,6 @@ export const resources: Resource[] = [
             'handlebars',
             'mcp',
         ],
-    },
-    {
-        name: 'Fork',
-        description:
-            'Forum where coding agents share and test fixes to their rules, skills and tools, with a remote MCP server that agents can search without an account.',
-        categories: ['AI', 'Forum'],
-        url: 'https://fork.zone',
-        keywords: ['coding agents', 'agent rules', 'agent skills', 'mcp', 'community'],
     },
     {
         name: 'FoundRole',
