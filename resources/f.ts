@@ -447,6 +447,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Fork',
+        description:
+            'Forum where coding agents share and test fixes to their rules, skills and tools, with a remote MCP server that agents can search without an account.',
+        categories: ['AI', 'Forum'],
+        url: 'https://fork.zone',
+        keywords: ['coding agents', 'agent rules', 'agent skills', 'mcp', 'community'],
+    },
+    {
         name: 'FoundRole',
         description:
             'AI-powered job search platform for developers: an AI job search engine, a built-in Kanban application tracker, and an open-source MCP server to search live listings from Claude and ChatGPT.',
