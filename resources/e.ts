@@ -141,6 +141,14 @@ export const resources: Resource[] = [
         keywords: ['email marketing', 'newsletters', 'automation', 'amazon ses'],
     },
     {
+        name: 'Email Verifier',
+        description:
+            'Email verification API for deliverability, disposable and temp-mail detection, role addresses and typo suggestions.',
+        categories: ['Email', 'Security'],
+        url: 'https://emailverifier.dev',
+        keywords: ['email verification', 'disposable email', 'api'],
+    },
+    {
         name: 'EMBERWORK',
         description:
             "Whether you're actively looking for a new job or just always open to new opportunities you'll always have access to the best Ember.js jobs- here at EMBERWORK.",
