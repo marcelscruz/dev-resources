@@ -501,6 +501,14 @@ export const resources: Resource[] = [
         url: 'https://apiverve.com/',
     },
     {
+        name: 'Apiwren',
+        description:
+            'JSON APIs for Amazon product data from 23 marketplaces, eBay listings, Shopify store data, Yahoo Finance and temp mail, plus an open-source Amazon MCP server.',
+        categories: ['Scraping', 'AI', 'Testing'],
+        url: 'https://apiwren.com/',
+        keywords: ['amazon api', 'ebay api', 'shopify', 'yahoo finance api', 'temp mail api', 'mcp server', 'product data', 'rapidapi'],
+    },
+    {
         name: 'ApparenceKit',
         description:
             'A flutter template to create iOS, Android and web app in days. Generate all the common boilerplate code and customize the design to fit your brand.',
