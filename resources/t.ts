@@ -674,6 +674,14 @@ export const resources: Resource[] = [
         keywords: ['developer tool', 'email validation', 'sales prospecting', 'email deliverability'],
     },
     {
+        name: 'TubePull',
+        description:
+            'Video download API: turn public URLs from YouTube, TikTok, Instagram, X, Reddit and 9 more platforms into MP4 (up to 4K) or MP3 files on signed links.',
+        categories: ['Video', 'Tooling'],
+        url: 'https://tubepull.com/developers',
+        keywords: ['video download api', 'youtube downloader api', 'tiktok downloader api', 'mp4', 'mp3', 'rest api', 'openapi', 'mcp'],
+    },
+    {
         name: 'Tura',
         description:
             'Tura is a local, open-source coding agent for developers tired of vague claims, evidence-free token-saving tools, and agents that edit before understanding.',
