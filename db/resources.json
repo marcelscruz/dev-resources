@@ -1,5 +1,5 @@
 {
-"count": 1398,
+"count": 1399,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5069,6 +5069,26 @@
             "Template"
         ],
         "url": "https://divjoy.com/"
+    },
+    {
+        "name": "docs-to-rag",
+        "description": "Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader.",
+        "categories": [
+            "AI",
+            "Scraping",
+            "Open Source"
+        ],
+        "url": "https://github.com/librevlad/docs-to-rag",
+        "keywords": [
+            "rag",
+            "llm",
+            "chunking",
+            "markdown",
+            "crawler",
+            "chroma",
+            "embeddings",
+            "python"
+        ]
     },
     {
         "name": "Doculator",
