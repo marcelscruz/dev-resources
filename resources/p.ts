@@ -316,7 +316,7 @@ export const resources: Resource[] = [
     {
         name: 'PixelFx Studio',
         description:
-            'Free browser library and live customizer for 244 MIT-licensed pixel art game VFX (based on Patch\'s open-source pixelfx). Recolor, mirror, and export transparent PNG sprite sheets with Aseprite-style JSON—no signup required.',
+            "Free browser library and live customizer for 244 MIT-licensed pixel art game VFX (based on Patch\\'s open-source pixelfx). Recolor, mirror, and export transparent PNG sprite sheets with Aseprite-style JSON—no signup required.",
         categories: ['Animation', 'Open Source', 'Tooling'],
         url: 'https://pixelfx.io/',
         keywords: ['pixel art', 'game vfx', 'sprite sheets', '2d animation', 'game assets', 'mit'],
