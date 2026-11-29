@@ -629,6 +629,13 @@ export const resources: Resource[] = [
         url: 'https://teamtreehouse.com/',
     },
     {
+        name: 'TRELLIS 2',
+        description: 'Image-to-3D asset prototyping with browser previews and GLB export.',
+        categories: ['AI', 'Design', 'Prototyping'],
+        keywords: ['3d', 'game assets', 'glb', 'image-to-3d', 'prototyping'],
+        url: 'https://trellis2.com/',
+    },
+    {
         name: 'Trends Monitor',
         description:
             'Trends Monitor tracks Google Trends, rising related queries, saved keywords, daily monitoring and historical snapshots for SEO and product research.',
