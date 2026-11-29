@@ -521,6 +521,14 @@ export const resources: Resource[] = [
         keywords: ['prompt library', 'prompt manager', 'prompt management', 'prompt engineering'],
     },
     {
+        name: 'ProWebLook',
+        description:
+            'Developer API suite and Remote MCP server for phone number validation, WhatsApp checks, email verification, caller ID, DNSBL blacklist checks, and sub-10ms Edge IP geolocation, plus 19 free browser-based developer tools.',
+        categories: ['API Building', 'Email', 'Tooling'],
+        url: 'https://proweblook.com',
+        keywords: ['phone validation', 'whatsapp api', 'email verification', 'ip geolocation', 'mcp server'],
+    },
+    {
         name: 'Proxed.AI',
         description:
             'Proxed.AI is a secure API proxy for iOS apps that protects AI API keys, prevents unauthorized access, and verifies real devices using Apple’s DeviceCheck.',
