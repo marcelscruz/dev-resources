@@ -409,6 +409,14 @@ export const resources: Resource[] = [
         url: 'https://divjoy.com/',
     },
     {
+        name: 'docs-to-rag',
+        description:
+            'Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader.',
+        categories: ['AI', 'Scraping', 'Open Source'],
+        url: 'https://github.com/librevlad/docs-to-rag',
+        keywords: ['rag', 'llm', 'chunking', 'markdown', 'crawler', 'chroma', 'embeddings', 'python'],
+    },
+    {
         name: 'Doculator',
         description:
             'Doculator offers online AI translation across all file formats, with support for over 100 languages.',
