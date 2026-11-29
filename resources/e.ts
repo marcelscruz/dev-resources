@@ -174,6 +174,24 @@ export const resources: Resource[] = [
         url: 'https://epicreact.dev/',
     },
     {
+        name: 'EU & Nordic Open Data MCP',
+        description:
+            'Open-source MCP server giving AI agents read-only tools over official EU and Nordic open data: TED tenders, sanctions, VIES VAT, ECB FX and company registers.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://github.com/itulo/eu-nordic-open-data-mcp',
+        keywords: [
+            'mcp server',
+            'model context protocol',
+            'open data',
+            'eu',
+            'ted',
+            'sanctions',
+            'vat',
+            'ecb',
+            'ai agents',
+        ],
+    },
+    {
         name: 'EveryInfra',
         description:
             'One API key for structured data from 90 platforms (RedNote, Douyin, TikTok, Amazon and more), web search and CAPTCHA solving via REST, MCP or SDK.',
