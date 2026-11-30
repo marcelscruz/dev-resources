@@ -92,6 +92,13 @@ export const resources: Resource[] = [
         keywords: ['GitHub Runner', 'DevOps', 'CI/CD'],
     },
     {
+        name: 'Latentide',
+        description:
+            'Multi-model LLM API gateway. One API key works with OpenAI Chat Completions, OpenAI Responses and Anthropic Messages clients; pay as you go with public per-model prices.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://latentide.com/',
+    },
+    {
         name: 'Layoutit Grid',
         description:
             'Quickly design web layouts, and get HTML and CSS code. Learn CSS Grid visually and build web layouts with our interactive CSS Grid Generator.',
