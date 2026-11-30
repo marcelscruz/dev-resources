@@ -235,6 +235,14 @@ export const resources: Resource[] = [
         keywords: ['image generator', 'image processing', 'productivity tool', 'content creation'],
     },
     {
+        name: 'flypod',
+        description:
+            'Put a website, Markdown doc or HTML file online at an HTTPS link with npx flypod, no signup. A small site is live in about a second; made for AI agents.',
+        categories: ['Hosting', 'Terminal', 'AI'],
+        url: 'https://flypod.dev',
+        keywords: ['static hosting', 'deploy', 'cli', 'npx', 'no signup', 'mcp', 'ai agents', 'share html'],
+    },
+    {
         name: 'Font Awesome',
         description:
             'The world’s most popular and easiest to use icon set just got an upgrade. More icons. More styles. More Options.',
