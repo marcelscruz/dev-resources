@@ -535,6 +535,14 @@ export const resources: Resource[] = [
         url: 'https://www.browserstack.com/',
     },
     {
+        name: 'Buddy.Works',
+        description:
+            'Agentic cloud for pipelines, deployments, visual tests and isolated Linux sandboxes for AI agents, driven from a UI, YAML, CLI, API or MCP server.',
+        categories: ['Cloud Computing', 'AI', 'Tooling'],
+        url: 'https://buddy.works',
+        keywords: ['ci/cd', 'pipelines', 'deployment', 'sandboxes', 'mcp', 'ai agents', 'visual testing', 'devops'],
+    },
+    {
         name: 'Build you SaaS',
         description:
             'Can you bootstrap a profitable startup in 2021? Thousands of entrepreneurs, developers, designers, and product people have tried to launch their own web apps. But with so many venture-backed startups now, is it still possible? Follow Jon and Justin as they build their podcasting SaaS, Transistor.fm.',
