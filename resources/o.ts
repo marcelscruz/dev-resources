@@ -36,6 +36,14 @@ export const resources: Resource[] = [
         url: 'https://www.offen.dev/',
     },
     {
+        name: 'Offline GIF Editor',
+        description:
+            'Browser-local offline GIF, WebP, APNG, and MP4 toolkit for developers to compress README/PR demo recordings, inspect frames, remove backgrounds, and export sprite sheets with zero server uploads.',
+        categories: ['Image', 'Tooling'],
+        url: 'https://offlinegifeditor.com',
+        keywords: ['gif', 'webp', 'apng', 'sprite sheet', 'image optimization', 'offline'],
+    },
+    {
         name: 'OffSeq Threat Radar',
         description:
             'Scan SBOMs and lockfiles for known vulnerabilities, ranked by CISA KEV, EPSS and exploit data, with SARIF output, a GitHub Action, REST API and MCP server.',
