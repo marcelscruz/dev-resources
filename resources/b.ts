@@ -312,6 +312,14 @@ export const resources: Resource[] = [
         keywords: ['writer', 'ai', 'article', 'marketing'],
     },
     {
+        name: 'Blokbay',
+        description:
+            "Non-custodial crypto payment API and open source store plugins. Buyers pay in USDT, USDC, BTC, ETH or SOL straight to the merchant's wallet, 1% per payment.",
+        categories: ['Web3'],
+        url: 'https://blokbay.com/crypto-payment-gateway',
+        keywords: ['crypto payments', 'payment gateway', 'stablecoin', 'usdc', 'usdt', 'webhooks', 'woocommerce'],
+    },
+    {
         name: 'Blurbackground AI',
         description: 'Blurbackground.AI is a free online tool to edit background swiftly.',
         categories: ['AI', 'Image', 'Design'],
