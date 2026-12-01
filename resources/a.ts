@@ -355,6 +355,14 @@ export const resources: Resource[] = [
         keywords: ['api', 'public apis', 'free apis', 'api directory', 'api list'],
     },
     {
+        name: 'Akii: SEO & AI Search Optimizer',
+        description:
+            'Audit a website in Claude Code. Find broken links, check SEO and create structured data for search engines.',
+        categories: ['SEO', 'AI'],
+        url: 'https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer',
+        keywords: ['claude code', 'technical seo', 'ai search', 'structured data', 'open source'],
+    },
+    {
         name: 'All SVG Icons',
         description: 'Browse and download 250,000+ free SVG icons from 220 carefully curated icon libraries.',
         categories: ['Icon'],
