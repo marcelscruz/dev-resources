@@ -243,6 +243,14 @@ export const resources: Resource[] = [
         keywords: ['static hosting', 'deploy', 'cli', 'npx', 'no signup', 'mcp', 'ai agents', 'share html'],
     },
     {
+        name: 'Folioroute',
+        description:
+            'Compare system design books by prerequisites, overlap, and goals, then build a free personalized reading route. Optional one-time $9 human review.',
+        categories: ['Book', 'Interview', 'Learn'],
+        url: 'https://folioroute.com/',
+        keywords: ['system design', 'reading list', 'interview prep'],
+    },
+    {
         name: 'Font Awesome',
         description:
             'The world’s most popular and easiest to use icon set just got an upgrade. More icons. More styles. More Options.',
