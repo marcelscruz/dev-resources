@@ -1,5 +1,5 @@
 {
-"count": 1404,
+"count": 1407,
 "data": [
     {
         "name": "1001 Fonts",
@@ -1918,6 +1918,23 @@
             "ai",
             "article",
             "marketing"
+        ]
+    },
+    {
+        "name": "Blokbay",
+        "description": "Non-custodial crypto payment API and open source store plugins. Buyers pay in USDT, USDC, BTC, ETH or SOL straight to the merchant's wallet, 1% per payment.",
+        "categories": [
+            "Web3"
+        ],
+        "url": "https://blokbay.com/crypto-payment-gateway",
+        "keywords": [
+            "crypto payments",
+            "payment gateway",
+            "stablecoin",
+            "usdc",
+            "usdt",
+            "webhooks",
+            "woocommerce"
         ]
     },
     {
@@ -6065,6 +6082,21 @@
             "mcp",
             "ai agents",
             "share html"
+        ]
+    },
+    {
+        "name": "Folioroute",
+        "description": "Compare system design books by prerequisites, overlap, and goals, then build a free personalized reading route. Optional one-time $9 human review.",
+        "categories": [
+            "Book",
+            "Interview",
+            "Learn"
+        ],
+        "url": "https://folioroute.com/",
+        "keywords": [
+            "system design",
+            "reading list",
+            "interview prep"
         ]
     },
     {
@@ -15757,6 +15789,22 @@
             "productivity tool",
             "project management",
             "knowledge base"
+        ]
+    },
+    {
+        "name": "Teapot Router",
+        "description": "Paid Anthropic- and OpenAI-compatible API gateway for coding agents, with prepaid billing and per-request cost records.",
+        "categories": [
+            "AI",
+            "Tooling",
+            "Programming"
+        ],
+        "url": "https://teapotrouter.com",
+        "keywords": [
+            "claude code",
+            "api gateway",
+            "openai-compatible",
+            "anthropic-compatible"
         ]
     },
     {
