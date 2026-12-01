@@ -71,6 +71,14 @@ export const resources: Resource[] = [
         keywords: ['team collaboration', 'productivity tool', 'project management', 'knowledge base'],
     },
     {
+        name: 'Teapot Router',
+        description:
+            'Paid Anthropic- and OpenAI-compatible API gateway for coding agents, with prepaid billing and per-request cost records.',
+        categories: ['AI', 'Tooling', 'Programming'],
+        url: 'https://teapotrouter.com',
+        keywords: ['claude code', 'api gateway', 'openai-compatible', 'anthropic-compatible'],
+    },
+    {
         name: 'Tech Blogs',
         description: 'This is a list of Awesome Tech Blogs. Add yourself.',
         categories: ['Blog'],
