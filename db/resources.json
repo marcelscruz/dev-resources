@@ -1,5 +1,5 @@
 {
-"count": 1403,
+"count": 1404,
 "data": [
     {
         "name": "1001 Fonts",
@@ -11612,6 +11612,23 @@
             "design to code",
             "productivity tool",
             "compare design"
+        ]
+    },
+    {
+        "name": "PackDemo",
+        "description": "Chrome extension for recording interactive click-through product demos with local PII masking and self-hosted HTML, MP4, WebM, and Markdown exports.",
+        "categories": [
+            "Extension",
+            "Documentation",
+            "Tooling"
+        ],
+        "url": "https://packdemo.com",
+        "keywords": [
+            "chrome extension",
+            "product demo",
+            "interactive demo",
+            "documentation",
+            "self-hosted"
         ]
     },
     {
