@@ -334,6 +334,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'writing', 'human', 'text'],
     },
     {
+        name: 'HumanShot GEO Probe',
+        description:
+            'Compare ChatGPT web answers and citations in KR, JP, and US. POST /v1/chat costs 0.06 USDC per request via x402 on Solana mainnet.',
+        categories: ['AI', 'SEO'],
+        url: 'https://humanshot.dev/',
+        keywords: ['geo', 'chatgpt', 'search', 'citations', 'api', 'x402', 'solana'],
+    },
+    {
         name: 'Hypertune',
         description:
             'Type-safe feature flags, A/B testing, analytics and app configuration, with Git-style version control and local, synchronous, in-memory flag evaluation.',
