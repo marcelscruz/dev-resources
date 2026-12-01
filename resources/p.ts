@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'PackDemo',
+        description:
+            'Chrome extension for recording interactive click-through product demos with local PII masking and self-hosted HTML, MP4, WebM, and Markdown exports.',
+        categories: ['Extension', 'Documentation', 'Tooling'],
+        url: 'https://packdemo.com',
+        keywords: ['chrome extension', 'product demo', 'interactive demo', 'documentation', 'self-hosted'],
+    },
+    {
         name: 'PageGuard',
         description:
             'Free all-in-one website health scanner. Checks SEO, ADA/WCAG accessibility, Core Web Vitals performance, and best practices in one scan. Paid plans add automated monitoring and alerts.',
