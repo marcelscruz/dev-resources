@@ -641,6 +641,14 @@ export const resources: Resource[] = [
         keywords: ['youtube summarizer', 'youtube video summarizer', 'youtube ai summary', 'youtube video summary ai'],
     },
     {
+        name: 'AssetFeed',
+        description:
+            'Embedding, reranking, OCR and AI text detection models behind one API key, plus market data over remote MCP.',
+        categories: ['AI', 'Programming'],
+        url: 'https://assetfeed.com',
+        keywords: ['embeddings', 'reranker', 'ocr', 'ai text detection', 'mcp', 'api', 'market data'],
+    },
+    {
         name: 'ATemplate',
         description: 'Free WebSite Templates with A Template',
         categories: ['Template', 'Productivity'],
