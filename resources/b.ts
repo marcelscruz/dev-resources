@@ -430,6 +430,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Bordfeed',
+        description:
+            'Jobs data API for agents and builders. Structured listings from company hiring pages via API, MCP, webhooks or email. $0.01/job, $20 free credit, no card.',
+        categories: ['Job', 'API Building'],
+        url: 'https://bordfeed.com',
+        keywords: ['jobs api', 'job data', 'api', 'mcp', 'feeds', 'job board', 'newsletter'],
+    },
+    {
         name: 'Botpool',
         description: 'Marketplace for AI-Powered Freelancers.',
         categories: ['Freelance', 'AI', 'Job'],
