@@ -18,6 +18,14 @@ export const resources: Resource[] = [
         keywords: ['backlinks', 'netlinking', 'online reputation', 'off page seo'],
     },
     {
+        name: 'Keenable',
+        description:
+            'Web search and page fetch API for AI agents, with official SDKs, a CLI and a hosted MCP server. Pages come back as clean markdown.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://keenable.ai',
+        keywords: ['web search api', 'mcp', 'ai agents', 'markdown', 'sdk', 'cli'],
+    },
+    {
         name: 'Kempo',
         description: 'Customized code playgrounds powered by CodeSandbox’s Sandpack.',
         categories: ['Programming', 'Blog'],
