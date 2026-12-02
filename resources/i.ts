@@ -176,6 +176,14 @@ export const resources: Resource[] = [
         url: 'https://imgupscaler.com',
     },
     {
+        name: 'InboxIt DevOps',
+        description:
+            'Create temporary inboxes for automated email tests and send transactional email through an API or SMTP.',
+        categories: ['Email', 'Testing'],
+        url: 'https://inboxit.wtf/devops/',
+        keywords: ['email testing', 'sandbox', 'smtp', 'transactional email'],
+    },
+    {
         name: 'inboxsink',
         description:
             'Disposable email inboxes for end-to-end tests. A wait endpoint blocks until the email arrives and returns the verification code or confirmation link already extracted.',
