@@ -1,5 +1,5 @@
 {
-"count": 1407,
+"count": 1409,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5438,6 +5438,25 @@
         ]
     },
     {
+        "name": "Easypanel",
+        "description": "Self-hosted app and database deployment dashboard: run Docker and Compose, connect Git, manage SSL, backups and logs on servers you control.",
+        "categories": [
+            "Tooling"
+        ],
+        "url": "https://easypanel.io",
+        "keywords": [
+            "self-hosting",
+            "Docker",
+            "deployment",
+            "Compose",
+            "databases",
+            "SSL",
+            "DevOps",
+            "Git",
+            "backups"
+        ]
+    },
+    {
         "name": "Eclipse",
         "description": "The Eclipse Foundation - home to a global community, the Eclipse IDE, Jakarta EE and over 375 open source projects, including runtimes, tools and frameworks.",
         "categories": [
@@ -7840,6 +7859,24 @@
             "sse",
             "graphql",
             "socketio"
+        ]
+    },
+    {
+        "name": "HorizonX",
+        "description": "Premium UI and code library for vibe coders, designers, and developers, with Figma assets, components, coded templates, and interactive tools.",
+        "categories": [
+            "Library",
+            "UI",
+            "Design"
+        ],
+        "url": "https://horizonx.so",
+        "keywords": [
+            "ui components",
+            "design system",
+            "figma",
+            "react",
+            "tailwind css",
+            "vibe coding"
         ]
     },
     {
