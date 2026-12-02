@@ -514,6 +514,28 @@ export const resources: Resource[] = [
         keywords: ['automotive', 'car', 'manufacturer', 'logo', 'cdn'],
     },
     {
+        name: 'MoveKit',
+        description:
+            '588 looping 3D exercise animation videos, posters, and JSON metadata for fitness apps, with a keyless sample API, MCP server, and TypeScript SDK.',
+        categories: ['Video', 'Animation', 'Library'],
+        url: 'https://movekit.com',
+        keywords: [
+            'exercise',
+            'fitness',
+            'workout',
+            '3d',
+            'animations',
+            'videos',
+            'api',
+            'mcp',
+            'metadata',
+            'react-native',
+            'expo',
+            'flutter',
+            'swiftui',
+        ],
+    },
+    {
         name: 'MyPerfectResume',
         description: 'Create a perfect resume in just minutes and land the job you deserve. It',
         categories: ['Resume'],
