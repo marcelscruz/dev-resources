@@ -138,6 +138,14 @@ export const resources: Resource[] = [
         url: 'https://www.artify.co/illustrations-figma',
     },
     {
+        name: 'iLoveDevTool',
+        description:
+            'Free online developer tools: code playgrounds for Python, PHP, Java, C++, and Go, plus JSON/XML converters, formatters, text diff, and regex testing.',
+        categories: ['Tooling', 'Programming', 'Editor'],
+        url: 'https://www.ilovedevtool.com/en-US',
+        keywords: ['developer tools', 'playground', 'online compiler', 'json', 'formatter', 'diff', 'regex'],
+    },
+    {
         name: 'Image to ASCII',
         description:
             'Convert images locally into ASCII art for READMEs and terminals. Copy text or Markdown; export TXT, PNG, SVG, HTML, or ANSI. Free, no signup.',
