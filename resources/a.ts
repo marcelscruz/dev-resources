@@ -232,6 +232,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'database', 'sql', 'natural language', 'analytics', 'dashboard'],
     },
     {
+        name: 'AI Gig Scout',
+        description:
+            'Free listing site for remote AI training, data annotation and AI evaluation gigs, with pay and requirements. Apply on the original platform.',
+        categories: ['AI', 'Job', 'Remote'],
+        url: 'https://aigigscout.com',
+        keywords: ['ai', 'remote', 'jobs', 'data annotation', 'ai training', 'evaluation'],
+    },
+    {
         name: 'AI Jobs',
         description: 'Find all AI (Artificial Intelligence) jobs in one place.',
         categories: ['AI', 'Job'],
