@@ -31,6 +31,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'chat', 'image generator', 'gpt', 'audio transcription', 'templates'],
     },
     {
+        name: 'Easypanel',
+        description:
+            'Self-hosted app and database deployment dashboard: run Docker and Compose, connect Git, manage SSL, backups and logs on servers you control.',
+        categories: ['Tooling'],
+        url: 'https://easypanel.io',
+        keywords: ['self-hosting', 'Docker', 'deployment', 'Compose', 'databases', 'SSL', 'DevOps', 'Git', 'backups'],
+    },
+    {
         name: 'Eclipse',
         description:
             'The Eclipse Foundation - home to a global community, the Eclipse IDE, Jakarta EE and over 375 open source projects, including runtimes, tools and frameworks.',
