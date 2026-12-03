@@ -152,6 +152,14 @@ export const resources: Resource[] = [
         url: 'https://templatemo.com/',
     },
     {
+        name: 'TempMailo API',
+        description:
+            'REST API for temporary receive-only email addresses: create one, then read the mail it gets as JSON. For sign-up and end-to-end tests, with a free tier.',
+        categories: ['Email', 'Testing'],
+        url: 'https://tempmailo.co/api/',
+        keywords: ['temp mail', 'disposable email', 'email testing', 'e2e', 'rest api', 'webhooks'],
+    },
+    {
         name: 'Tenon',
         description: 'Accessibility as a Service.',
         categories: ['Accessibility'],
