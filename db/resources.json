@@ -1,5 +1,5 @@
 {
-"count": 1410,
+"count": 1411,
 "data": [
     {
         "name": "1001 Fonts",
@@ -8196,6 +8196,25 @@
             "Illustration"
         ],
         "url": "https://www.artify.co/illustrations-figma"
+    },
+    {
+        "name": "iLoveDevTool",
+        "description": "Free online developer tools: code playgrounds for Python, PHP, Java, C++, and Go, plus JSON/XML converters, formatters, text diff, and regex testing.",
+        "categories": [
+            "Tooling",
+            "Programming",
+            "Editor"
+        ],
+        "url": "https://www.ilovedevtool.com/en-US",
+        "keywords": [
+            "developer tools",
+            "playground",
+            "online compiler",
+            "json",
+            "formatter",
+            "diff",
+            "regex"
+        ]
     },
     {
         "name": "Image to ASCII",
