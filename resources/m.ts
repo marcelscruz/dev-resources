@@ -351,6 +351,27 @@ export const resources: Resource[] = [
         url: 'https://www.microsoft.com/en-us/sql-server',
     },
     {
+        name: 'MinifyAssets',
+        description:
+            'Free browser-based tools to minify, format, and validate CSS, JavaScript, HTML, JSON, and more — nothing leaves your browser.',
+        categories: ['Tooling'],
+        url: 'https://minifyassets.com/',
+        keywords: [
+            'css minifier',
+            'js minifier',
+            'html minifier',
+            'json formatter',
+            'code validator',
+            'developer tools',
+            'web development',
+            'base64 encoder',
+            'regex tester',
+            'uuid generator',
+            'online tools',
+            'free tools',
+        ],
+    },
+    {
         name: 'Minimal Gallery',
         description: 'Hand-picked website inspiration, tools, domains and more.',
         categories: ['Design', 'UI', 'Inspiration'],
