@@ -1,5 +1,5 @@
 {
-"count": 1409,
+"count": 1410,
 "data": [
     {
         "name": "1001 Fonts",
@@ -10629,6 +10629,30 @@
             "manufacturer",
             "logo",
             "cdn"
+        ]
+    },
+    {
+        "name": "MoveKit",
+        "description": "588 looping 3D exercise animation videos, posters, and JSON metadata for fitness apps, with a keyless sample API, MCP server, and TypeScript SDK.",
+        "categories": [
+            "Video",
+            "Animation",
+            "Library"
+        ],
+        "url": "https://movekit.com",
+        "keywords": [
+            "exercise",
+            "fitness",
+            "workout",
+            "3d",
+            "animations",
+            "videos",
+            "api",
+            "mcp",
+            "metadata",
+            "react-native",
+            "expo",
+            "flutter"
         ]
     },
     {
