@@ -119,6 +119,13 @@ export const resources: Resource[] = [
         keywords: ['gif', 'sticker', 'api', 'react', 'javascript', 'angular', 'swift', 'kotlin'],
     },
     {
+        name: 'Giky API',
+        description: 'Add image and video generation to applications with asynchronous REST tasks, published model schemas and per-model pricing.',
+        categories: ['AI', 'Image'],
+        url: 'https://gikyapi.com/',
+        keywords: ['rest-api', 'image-generation', 'video-generation', 'openapi'],
+    },
+    {
         name: 'Git Cheat Sheets',
         description:
             'Reference sheets covering Git commands, features, SVN migrations, and bash. Available in multiple languages.',
