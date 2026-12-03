@@ -535,6 +535,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'MyOnlineImages',
+        description:
+            'Free browser-local suite of 220+ open-source image compression, WebP/AVIF/SVG, pixel art, EXIF, and visual design tools with zero server uploads.',
+        categories: ['Image', 'Icon', 'Open Source'],
+        url: 'https://myonlineimages.top',
+        keywords: ['image', 'svg', 'webp', 'avif', 'compression', 'pixel art', 'exif', 'open source'],
+    },
+    {
         name: 'MyPerfectResume',
         description: 'Create a perfect resume in just minutes and land the job you deserve. It',
         categories: ['Resume'],
