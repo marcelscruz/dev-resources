@@ -816,13 +816,7 @@ export const resources: Resource[] = [
             'Python package and MCP server that estimate the carbon, energy and water of AI API calls from token counts, with integrations for LiteLLM, LangChain, LlamaIndex, Haystack, OpenTelemetry, Langfuse and Helicone. Free for non-commercial use.',
         categories: ['AI'],
         url: 'https://somaai.earth/ai-footprint/developers',
-        keywords: [
-            'ai carbon footprint',
-            'llm emissions',
-            'token carbon',
-            'mcp server',
-            'emission factors',
-        ],
+        keywords: ['ai carbon footprint', 'llm emissions', 'token carbon', 'mcp server', 'emission factors'],
     },
     {
         name: 'Soro',
