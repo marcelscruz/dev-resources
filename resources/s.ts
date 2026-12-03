@@ -952,6 +952,14 @@ export const resources: Resource[] = [
         url: 'https://www.squarespace.com/',
     },
     {
+        name: 'SqueezyBridge',
+        description:
+            'Drop-in Lemon Squeezy /v1/licenses/* compatibility bridge for Stripe Checkout and webhooks, with live curl sandbox, MIT spec, and self-hosted Worker kit.',
+        categories: ['API Building', 'Tooling', 'Open Source'],
+        url: 'https://tools.intellifin.org/squeezy-bridge',
+        keywords: ['lemon squeezy alternative', 'stripe licensing', 'cloudflare workers', 'license api', 'webhooks'],
+    },
+    {
         name: 'Squoosh',
         description: 'Compress and compare images with different codecs, right in your browser.',
         categories: ['Image'],
