@@ -682,6 +682,14 @@ export const resources: Resource[] = [
         keywords: ['developer tool', 'email validation', 'sales prospecting', 'email deliverability'],
     },
     {
+        name: 'TrustCaptcha',
+        description:
+            'Hosted CAPTCHA for forms and sign-ins with a proof-of-work widget and server-side token verification.',
+        categories: ['Security'],
+        url: 'https://www.trustcomponent.com/en/products/captcha',
+        keywords: ['captcha', 'forms', 'bot detection'],
+    },
+    {
         name: 'Tura',
         description:
             'Tura is a local, open-source coding agent for developers tired of vague claims, evidence-free token-saving tools, and agents that edit before understanding.',
