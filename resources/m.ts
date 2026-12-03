@@ -532,7 +532,6 @@ export const resources: Resource[] = [
             'react-native',
             'expo',
             'flutter',
-            'swiftui',
         ],
     },
     {
