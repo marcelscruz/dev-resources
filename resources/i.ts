@@ -291,6 +291,23 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Intelliacore',
+        description:
+            'Fraud intelligence REST API, Remote MCP server, and n8n node for URL, IBAN, crypto wallet, lookalike domain, and RAM PDF invoice checks.',
+        categories: ['Security', 'API Building', 'AI'],
+        url: 'https://intelliacore.fr/en/',
+        keywords: [
+            'fraud detection',
+            'anti-phishing',
+            'iban verification',
+            'crypto screening',
+            'mcp server',
+            'n8n',
+            'security api',
+            'threat intelligence',
+        ],
+    },
+    {
         name: 'IntelliJ IDEA',
         description: 'A Capable and Ergonomic Java IDE for Enterprise Java, Scala, Kotlin and much more...',
         categories: ['Editor', 'Programming'],
