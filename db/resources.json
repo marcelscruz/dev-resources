@@ -1,5 +1,5 @@
 {
-"count": 1414,
+"count": 1415,
 "data": [
     {
         "name": "1001 Fonts",
@@ -12210,6 +12210,24 @@
             "Productivity",
             "Copilot",
             "easy snippet search"
+        ]
+    },
+    {
+        "name": "Pik",
+        "description": "Native macOS menu bar color picker to sample any pixel on screen, save palettes, check contrast, and copy CSS/HEX/RGB/OKLCH values.",
+        "categories": [
+            "Color",
+            "Design"
+        ],
+        "url": "https://actnow.dev/pik",
+        "keywords": [
+            "color picker",
+            "macos",
+            "palette",
+            "hex",
+            "oklch",
+            "css",
+            "contrast"
         ]
     },
     {
