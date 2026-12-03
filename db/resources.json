@@ -1,5 +1,5 @@
 {
-"count": 1417,
+"count": 1419,
 "data": [
     {
         "name": "1001 Fonts",
@@ -15433,6 +15433,23 @@
         "url": "https://www.squarespace.com/"
     },
     {
+        "name": "SqueezyBridge",
+        "description": "Drop-in Lemon Squeezy /v1/licenses/* compatibility bridge for Stripe Checkout and webhooks, with live curl sandbox, MIT spec, and self-hosted Worker kit.",
+        "categories": [
+            "API Building",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://tools.intellifin.org/squeezy-bridge",
+        "keywords": [
+            "lemon squeezy alternative",
+            "stripe licensing",
+            "cloudflare workers",
+            "license api",
+            "webhooks"
+        ]
+    },
+    {
         "name": "Squoosh",
         "description": "Compress and compare images with different codecs, right in your browser.",
         "categories": [
@@ -16946,6 +16963,19 @@
             "email validation",
             "sales prospecting",
             "email deliverability"
+        ]
+    },
+    {
+        "name": "TrustCaptcha",
+        "description": "Hosted CAPTCHA for forms and sign-ins with a proof-of-work widget and server-side token verification.",
+        "categories": [
+            "Security"
+        ],
+        "url": "https://www.trustcomponent.com/en/products/captcha",
+        "keywords": [
+            "captcha",
+            "forms",
+            "bot detection"
         ]
     },
     {
