@@ -119,6 +119,14 @@ export const resources: Resource[] = [
         keywords: ['gif', 'sticker', 'api', 'react', 'javascript', 'angular', 'swift', 'kotlin'],
     },
     {
+        name: 'GimmePage',
+        description:
+            'Fetch public web pages as HTML or Markdown with a prepaid API or hosted MCP server. Optional browser rendering handles JavaScript pages.',
+        categories: ['Scraping'],
+        url: 'https://gimmepage.com/',
+        keywords: ['web scraping', 'api', 'mcp', 'markdown', 'browser rendering'],
+    },
+    {
         name: 'Git Cheat Sheets',
         description:
             'Reference sheets covering Git commands, features, SVN migrations, and bash. Available in multiple languages.',
