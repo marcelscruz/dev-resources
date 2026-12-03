@@ -454,6 +454,14 @@ export const resources: Resource[] = [
         keywords: ['interview', 'coding interview', 'leetcode alternative', 'system design', 'sql', 'machine learning'],
     },
     {
+        name: 'PreviewShip',
+        description:
+            'Instant frontend preview hosting for HTML, Markdown, PDF, and static build folders (dist/build/out) with fixed shareable HTTPS URLs, version rollback, CLI, and MCP server.',
+        categories: ['Hosting', 'Tooling', 'Prototyping'],
+        url: 'https://previewship.com',
+        keywords: ['static hosting', 'html preview', 'mcp', 'cli', 'prototyping', 'frontend'],
+    },
+    {
         name: 'Prime',
         description: 'Ultimate UI Framework.',
         categories: ['UI'],
