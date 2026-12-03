@@ -1,5 +1,5 @@
 {
-"count": 1419,
+"count": 1420,
 "data": [
     {
         "name": "1001 Fonts",
@@ -16147,6 +16147,23 @@
             "Template"
         ],
         "url": "https://templatemo.com/"
+    },
+    {
+        "name": "TempMailo API",
+        "description": "REST API for temporary receive-only email addresses: create one, then read the mail it gets as JSON. For sign-up and end-to-end tests, with a free tier.",
+        "categories": [
+            "Email",
+            "Testing"
+        ],
+        "url": "https://tempmailo.co/api/",
+        "keywords": [
+            "temp mail",
+            "disposable email",
+            "email testing",
+            "e2e",
+            "rest api",
+            "webhooks"
+        ]
     },
     {
         "name": "Tenon",
