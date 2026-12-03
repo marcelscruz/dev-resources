@@ -603,6 +603,14 @@ export const resources: Resource[] = [
         url: 'https://www.codementor.io/',
     },
     {
+        name: 'Codemia',
+        description:
+            'Practice system design, object-oriented design and coding interviews with AI feedback, an AI mock interviewer and courses.',
+        categories: ['Interview', 'Learn'],
+        url: 'https://codemia.io',
+        keywords: ['system design', 'interview prep', 'mock interview', 'ai interviewer'],
+    },
+    {
         name: 'CodeMyUI',
         description:
             'Handpicked collection of Web Design & UI Inspiration with Code Snippets. ✅ GIF preview ✅ HTML CSS copy paste code.',
