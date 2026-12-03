@@ -1,5 +1,5 @@
 {
-"count": 1411,
+"count": 1412,
 "data": [
     {
         "name": "1001 Fonts",
@@ -8279,6 +8279,21 @@
             "Image"
         ],
         "url": "https://imgupscaler.com"
+    },
+    {
+        "name": "InboxIt DevOps",
+        "description": "Create temporary inboxes for automated email tests and send transactional email through an API or SMTP.",
+        "categories": [
+            "Email",
+            "Testing"
+        ],
+        "url": "https://inboxit.wtf/devops/",
+        "keywords": [
+            "email testing",
+            "sandbox",
+            "smtp",
+            "transactional email"
+        ]
     },
     {
         "name": "inboxsink",
