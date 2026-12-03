@@ -320,6 +320,13 @@ export const resources: Resource[] = [
         keywords: ['crypto payments', 'payment gateway', 'stablecoin', 'usdc', 'usdt', 'webhooks', 'woocommerce'],
     },
     {
+        name: 'BlueGeko Compensation Index',
+        description: 'AI & Principal Engineering Search + P50–P90 Pay Index',
+        categories: ['Analytics', 'Database', 'Tooling'],
+        url: 'https://bluegeko.com/',
+        keywords: ['ai talent search', 'principal engineer recruiting', 'engineering compensation index', 'tech recruiting'],
+    },
+    {
         name: 'Blurbackground AI',
         description: 'Blurbackground.AI is a free online tool to edit background swiftly.',
         categories: ['AI', 'Image', 'Design'],
