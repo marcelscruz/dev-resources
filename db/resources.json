@@ -1,5 +1,5 @@
 {
-"count": 1413,
+"count": 1414,
 "data": [
     {
         "name": "1001 Fonts",
@@ -3280,6 +3280,21 @@
             "Freelance"
         ],
         "url": "https://www.codementor.io/"
+    },
+    {
+        "name": "Codemia",
+        "description": "Practice system design, object-oriented design and coding interviews with AI feedback, an AI mock interviewer and courses.",
+        "categories": [
+            "Interview",
+            "Learn"
+        ],
+        "url": "https://codemia.io",
+        "keywords": [
+            "system design",
+            "interview prep",
+            "mock interview",
+            "ai interviewer"
+        ]
     },
     {
         "name": "CodeMyUI",
