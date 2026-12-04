@@ -1,5 +1,5 @@
 {
-"count": 1424,
+"count": 1425,
 "data": [
     {
         "name": "1001 Fonts",
@@ -2613,6 +2613,20 @@
             "Code Challenge"
         ],
         "url": "https://certificates.dev/"
+    },
+    {
+        "name": "Chain Casebook",
+        "description": "Sourced Solidity security cases and a free upgrade approval worksheet for recording storage layouts, initialization evidence, and administrator assignments.",
+        "categories": [
+            "Web3",
+            "Security"
+        ],
+        "url": "https://neatkitlab.com",
+        "keywords": [
+            "solidity",
+            "contract upgrades",
+            "release reviews"
+        ]
     },
     {
         "name": "Chain.Love",
