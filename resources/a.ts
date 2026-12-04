@@ -126,6 +126,14 @@ export const resources: Resource[] = [
         keywords: ['interview practice', 'mock interview', 'ai interview', 'technical interview', 'spanish'],
     },
     {
+        name: 'Agent Desk',
+        description:
+            'Node.js library and MCP server for evaluating configured U.S. insurance lead contact rules, with source citations and separately licensed rule data.',
+        categories: ['AI', 'Library', 'Open Source'],
+        url: 'https://github.com/yellowstake/agent-desk',
+        keywords: ['mcp', 'node.js', 'insurance', 'calling windows', 'consent', 'do not call'],
+    },
+    {
         name: 'Agent Island',
         description:
             'Free, MIT-licensed native companion for Claude, Codex, Antigravity, Grok and Cursor, with local session status, alerts and provider usage views.',
