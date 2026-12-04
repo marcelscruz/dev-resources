@@ -89,6 +89,14 @@ export const resources: Resource[] = [
         url: 'https://thebcms.com/',
     },
     {
+        name: 'Beamfar',
+        description:
+            'EU-hosted website uptime, SSL/DNS/SEO drift, and passive security monitoring with a read-only MCP server.',
+        categories: ['Performance', 'Security', 'SEO'],
+        url: 'https://beamfar.com',
+        keywords: ['uptime monitoring', 'website security', 'ssl', 'seo', 'mcp'],
+    },
+    {
         name: 'beampipe',
         description:
             'Beampipe is a simple, privacy-focussed alternative to Google Analytics with a free tier for small sites.',
