@@ -1,5 +1,5 @@
 {
-"count": 1425,
+"count": 1426,
 "data": [
     {
         "name": "1001 Fonts",
@@ -356,6 +356,24 @@
             "ai interview",
             "technical interview",
             "spanish"
+        ]
+    },
+    {
+        "name": "Agent Desk",
+        "description": "Node.js library and MCP server for evaluating configured U.S. insurance lead contact rules, with source citations and separately licensed rule data.",
+        "categories": [
+            "AI",
+            "Library",
+            "Open Source"
+        ],
+        "url": "https://github.com/yellowstake/agent-desk",
+        "keywords": [
+            "mcp",
+            "node.js",
+            "insurance",
+            "calling windows",
+            "consent",
+            "do not call"
         ]
     },
     {
