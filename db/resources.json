@@ -1,5 +1,5 @@
 {
-"count": 1420,
+"count": 1421,
 "data": [
     {
         "name": "1001 Fonts",
@@ -12462,6 +12462,21 @@
             "Programming"
         ],
         "url": "https://www.pluralsight.com/"
+    },
+    {
+        "name": "PolyDraft",
+        "description": "An AI website builder with SEO and GEO on autopilot. Every week it recommends keywords your site can win, with the data behind each, and writes the content.",
+        "categories": [
+            "Website Builder",
+            "AI"
+        ],
+        "url": "https://polydraft.ai",
+        "keywords": [
+            "AI website builder",
+            "SEO",
+            "GEO",
+            "no-code"
+        ]
     },
     {
         "name": "Polypane",
