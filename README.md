@@ -591,6 +591,7 @@
 ### <a name="cms">CMS</a>
 | &nbsp;&nbsp;&nbsp;&nbsp; | Name | Description | Keywords |
 |---|---|---|---|
+ <img src="https://www.google.com/s2/favicons?domain=https://amazingplugins.com&sz=128" width="16" /> | [AmazingPlugins](https://amazingplugins.com) | A house of plugins for WooCommerce. Small, sharp, free tools for real store problems. | woocommerce, wordpress, plugins, accessibility |
  <img src="https://www.google.com/s2/favicons?domain=https://cloudcannon.com&sz=128" width="16" /> | [CloudCannon](https://cloudcannon.com) | The Git-based CMS that lets your team edit Jamstack sites. Sync your files from GitHub, Bitbucket, or GitLab to CloudCannon and edit content visually with your team. | cms, static site, git, visual editor, jamstack |
  <img src="https://www.google.com/s2/favicons?domain=https://getdarkmatter.dev&sz=128" width="16" /> | [Darkmatter](https://getdarkmatter.dev) | Open-source headless CMS with Git integration. Makes content editing easier in static site generators like Hugo, 11ty, Next.js, Astro, and more. | cms, git, static site, headless, ssg |
  <img src="https://www.google.com/s2/favicons?domain=https://directus.io&sz=128" width="16" /> | [Directus](https://directus.io) | Directus is a headless CMS that instantly turns your SQL database into REST and GraphQL APIs and provides a beautiful no-code app to manage content. | cms, headless, api, database, sql, rest, graphql |

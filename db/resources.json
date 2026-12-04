@@ -1,5 +1,5 @@
 {
-"count": 1421,
+"count": 1422,
 "data": [
     {
         "name": "1001 Fonts",
@@ -815,6 +815,20 @@
             "Library"
         ],
         "url": "https://allyjs.io/"
+    },
+    {
+        "name": "AmazingPlugins",
+        "description": "A house of plugins for WooCommerce. Small, sharp, free tools for real store problems.",
+        "categories": [
+            "CMS"
+        ],
+        "url": "https://amazingplugins.com",
+        "keywords": [
+            "woocommerce",
+            "wordpress",
+            "plugins",
+            "accessibility"
+        ]
     },
     {
         "name": "Angular DevTools",
