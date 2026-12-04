@@ -119,6 +119,14 @@ export const resources: Resource[] = [
         keywords: ['gif', 'sticker', 'api', 'react', 'javascript', 'angular', 'swift', 'kotlin'],
     },
     {
+        name: 'GimmeProxy',
+        description:
+            'REST API for recently checked public proxies with country and protocol filters. The keyless limit is 50 requests per IP per day.',
+        categories: ['Testing', 'Tooling'],
+        url: 'https://gimmeproxy.com/',
+        keywords: ['api', 'proxy', 'qa', 'networking'],
+    },
+    {
         name: 'Git Cheat Sheets',
         description:
             'Reference sheets covering Git commands, features, SVN migrations, and bash. Available in multiple languages.',
