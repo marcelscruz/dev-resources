@@ -182,6 +182,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Desearch',
+        description:
+            'Web search and page extraction APIs for building AI agents. Retrieve web results and extract page content as text, Markdown, or HTML.',
+        categories: ['AI', 'Scraping'],
+        url: 'https://www.desearch.ai/',
+        keywords: ['web search', 'search api', 'page extraction', 'ai agents'],
+    },
+    {
         name: 'Design Resources',
         description: 'A curated list of the best design resources handpicked from around the web.',
         categories: ['Design', 'UI'],
