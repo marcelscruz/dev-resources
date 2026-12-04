@@ -137,6 +137,14 @@ export const resources: Resource[] = [
         url: 'https://certificates.dev/',
     },
     {
+        name: 'Chain Casebook',
+        description:
+            'Sourced Solidity security cases and a free upgrade approval worksheet for recording storage layouts, initialization evidence, and administrator assignments.',
+        categories: ['Web3', 'Security'],
+        url: 'https://neatkitlab.com',
+        keywords: ['solidity', 'contract upgrades', 'release reviews'],
+    },
+    {
         name: 'Chain.Love',
         description:
             'Discover and compare Web3 infrastructure services, including RPCs, APIs, explorers, wallets, and developer tools across blockchain networks.',
