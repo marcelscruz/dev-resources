@@ -396,6 +396,14 @@ export const resources: Resource[] = [
         url: 'https://www.pluralsight.com/',
     },
     {
+        name: 'PolyDraft',
+        description:
+            'An AI website builder with SEO and GEO on autopilot. Every week it recommends keywords your site can win, with the data behind each, and writes the content.',
+        categories: ['Website Builder', 'AI'],
+        url: 'https://polydraft.ai',
+        keywords: ['AI website builder', 'SEO', 'GEO', 'no-code'],
+    },
+    {
         name: 'Polypane',
         description:
             'A browser for web developers and designers with all the tools you need to build responsive, accessible and fast sites five times faster.',
