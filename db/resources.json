@@ -1,5 +1,5 @@
 {
-"count": 1422,
+"count": 1423,
 "data": [
     {
         "name": "1001 Fonts",
@@ -4234,6 +4234,21 @@
             "saas",
             "startup",
             "pay-as-you-go"
+        ]
+    },
+    {
+        "name": "Crontinel",
+        "description": "Laravel schedule and queue monitoring. Catch silent cron, queue, and agent failures before users do.",
+        "categories": [
+            "Tooling"
+        ],
+        "url": "https://crontinel.com",
+        "keywords": [
+            "Laravel",
+            "cron",
+            "queue",
+            "monitoring",
+            "developer tools"
         ]
     },
     {
