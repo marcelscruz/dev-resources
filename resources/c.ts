@@ -1323,6 +1323,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Crontinel',
+        description:
+            'Laravel schedule and queue monitoring. Catch silent cron, queue, and agent failures before users do.',
+        categories: ['Tooling'],
+        url: 'https://crontinel.com',
+        keywords: ['Laravel', 'cron', 'queue', 'monitoring', 'developer tools'],
+    },
+    {
         name: 'Cruip',
         description:
             'Cruip is a gallery of premium and free HTML, Vue.js and React landing page templates for startups and SaaS.',
