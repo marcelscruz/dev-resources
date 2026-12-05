@@ -333,6 +333,14 @@ export const resources: Resource[] = [
         keywords: ['HTML CSS Javascript Web Development Coding Design'],
     },
     {
+        name: 'Dezigma',
+        description:
+            'Find brand logos, interface icons and emoji for websites and apps. Download available SVG or PNG assets, or use the public API to look up assets and get direct file URLs.',
+        categories: ['Icon'],
+        url: 'https://dezigma.com/en/',
+        keywords: ['svg', 'brand logos', 'icons', 'emoji', 'frontend'],
+    },
+    {
         name: 'Dhiwise',
         description:
             'Build React and Flutter Apps at blazing fast speed without compromising on code-quality and developer-experience.',
