@@ -2,6 +2,13 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'IconAI.art',
+        description:
+            'Create app icons from prompts or reference images. Compare styles, refine details with comments, and export PNGs and platform icon packs.',
+        categories: ['Icon'],
+        url: 'https://iconai.art/',
+    },
+    {
         name: 'Iconbuddy',
         description:
             'Search, download, customize, edit over 100k+ open source icons. Iconbuddy is a powerful icon search engine and manager. It helps you download icons in SVG, PNG, WEBP, JSX, VUE, Base64 formats.',
