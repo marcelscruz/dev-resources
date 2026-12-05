@@ -1,5 +1,5 @@
 {
-"count": 1433,
+"count": 1434,
 "data": [
     {
         "name": "1001 Fonts",
@@ -958,6 +958,25 @@
             "design tool",
             "developer tool",
             "background"
+        ]
+    },
+    {
+        "name": "Apex Flow Web Scraper",
+        "description": "Firecrawl-compatible web scraping API and MCP server: scrape pages to clean Markdown, crawl and map sites, search the web with page content and track page changes.",
+        "categories": [
+            "Scraping",
+            "AI"
+        ],
+        "url": "https://webscraper.apexflowlabs.com",
+        "keywords": [
+            "web scraping",
+            "scraping api",
+            "crawler",
+            "markdown",
+            "mcp",
+            "firecrawl",
+            "ai agents",
+            "rag"
         ]
     },
     {
