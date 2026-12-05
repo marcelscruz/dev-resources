@@ -1,5 +1,5 @@
 {
-"count": 1432,
+"count": 1433,
 "data": [
     {
         "name": "1001 Fonts",
@@ -7882,6 +7882,27 @@
             "email verification",
             "disposable email detection",
             "email validation api"
+        ]
+    },
+    {
+        "name": "HiCellTek",
+        "description": "Cellular protocol debugging, 3GPP Release 19 RRC/NAS ASN.1 hex decoder, and IMEI/TAC radio capability REST API for mobile and telecom developers.",
+        "categories": [
+            "Testing",
+            "Tooling",
+            "Logging"
+        ],
+        "url": "https://hicelltek.com/",
+        "keywords": [
+            "3gpp",
+            "5g",
+            "lte",
+            "asn1",
+            "rrc",
+            "nas",
+            "imei api",
+            "tac lookup",
+            "android debugging"
         ]
     },
     {
