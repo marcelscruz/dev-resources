@@ -462,6 +462,14 @@ export const resources: Resource[] = [
         keywords: ['gradient', 'css', 'design tool', 'developer tool', 'background'],
     },
     {
+        name: 'Apex Flow Web Scraper',
+        description:
+            'Firecrawl-compatible web scraping API and MCP server: scrape pages to clean Markdown, crawl and map sites, search the web with page content and track page changes.',
+        categories: ['Scraping', 'AI'],
+        url: 'https://webscraper.apexflowlabs.com',
+        keywords: ['web scraping', 'scraping api', 'crawler', 'markdown', 'mcp', 'firecrawl', 'ai agents', 'rag'],
+    },
+    {
         name: 'ApexToWWW',
         description:
             'Free DNS apex/naked domain to www subdomain 301 redirect service. Automatic SSL, IPv6, HTTP/3. No signup needed — just add two DNS records.',
