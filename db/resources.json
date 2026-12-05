@@ -1,5 +1,5 @@
 {
-"count": 1429,
+"count": 1430,
 "data": [
     {
         "name": "1001 Fonts",
@@ -8136,6 +8136,14 @@
             "localization",
             "internationalization"
         ]
+    },
+    {
+        "name": "IconAI.art",
+        "description": "Create app icons from prompts or reference images. Compare styles, refine details with comments, and export PNGs and platform icon packs.",
+        "categories": [
+            "Icon"
+        ],
+        "url": "https://iconai.art/"
     },
     {
         "name": "Iconbuddy",
