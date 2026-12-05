@@ -141,6 +141,14 @@ export const resources: Resource[] = [
         url: 'https://www.peopleperhour.com/',
     },
     {
+        name: 'PeopleSearch.im',
+        description:
+            'REST API, MCP server, and x402/MPP pay-per-call endpoints for B2B people search, LinkedIn profile enrichment, and verified work email lookup in developer apps and AI agents.',
+        categories: ['API Building', 'AI', 'Scraping'],
+        url: 'https://peoplesearch.im',
+        keywords: ['people search api', 'mcp', 'x402', 'b2b enrichment', 'email finder api', 'ai agents'],
+    },
+    {
         name: 'PerfectBugReport.io',
         description: 'A simple checklist of the essential items to include in bug reports.',
         categories: ['Testing'],
