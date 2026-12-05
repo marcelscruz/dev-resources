@@ -127,6 +127,14 @@ export const resources: Resource[] = [
         url: 'https://www.pcloudy.com/',
     },
     {
+        name: 'PDFCraft',
+        description:
+            'Open-source (MIT) Python OCR library, REST API, and Remote MCP server that converts scanned PDFs into clean Markdown or EPUB and translates books across 22 languages while preserving tables, LaTeX math, and reading order.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://pdfcraft.ai',
+        keywords: ['pdf ocr', 'pdf to markdown', 'mcp server', 'rag', 'document parsing', 'python', 'open source'],
+    },
+    {
         name: 'pdforge',
         description:
             'The new way to generate PDF documents for your SaaS. Use our no-code PDF builder and our easy-to-use API to generate modern PDF reports at scale without relying on your development team.',
