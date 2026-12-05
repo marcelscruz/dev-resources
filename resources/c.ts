@@ -24,6 +24,14 @@ export const resources: Resource[] = [
         url: 'https://www.cakeresume.com/',
     },
     {
+        name: 'CallMeMCP',
+        description:
+            'Let your agent call their human: Claude Code, Codex and other coding agents ring your phone for a decision and you answer by voice. iPhone and Android.',
+        categories: ['AI', 'Tooling', 'Productivity'],
+        url: 'https://callmemcp.com',
+        keywords: ['claude code', 'codex', 'mcp', 'ai agents', 'human in the loop', 'notifications', 'phone call'],
+    },
+    {
         name: 'CandyIcons',
         description:
             'CandyIcons offers thousands of unique and amazing app icons that have not yet appeared elsewhere, saving you time in spotting the perfect icon for your product.',
