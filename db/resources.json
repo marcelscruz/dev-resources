@@ -1,5 +1,5 @@
 {
-"count": 1428,
+"count": 1429,
 "data": [
     {
         "name": "1001 Fonts",
@@ -14974,6 +14974,25 @@
             "browser extension",
             "web design",
             "website cloner"
+        ]
+    },
+    {
+        "name": "SiteReady AI",
+        "description": "Stateless web scanner that runs automated WCAG 2.2 AA DOM checks, generates spec-compliant llms.txt v2.1 files, and builds public scorecards.",
+        "categories": [
+            "Accessibility",
+            "SEO",
+            "Testing"
+        ],
+        "url": "https://siteready.agiscorecard.com",
+        "keywords": [
+            "accessibility",
+            "a11y",
+            "wcag",
+            "llms.txt",
+            "ai agents",
+            "mcp",
+            "seo checker"
         ]
     },
     {
