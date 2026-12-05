@@ -1,5 +1,5 @@
 {
-"count": 1430,
+"count": 1431,
 "data": [
     {
         "name": "1001 Fonts",
@@ -12124,6 +12124,25 @@
             "Testing"
         ],
         "url": "https://www.pcloudy.com/"
+    },
+    {
+        "name": "PDFCraft",
+        "description": "Open-source (MIT) Python OCR library, REST API, and Remote MCP server that converts scanned PDFs into clean Markdown or EPUB and translates books across 22 languages while preserving tables, LaTeX math, and reading order.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://pdfcraft.ai",
+        "keywords": [
+            "pdf ocr",
+            "pdf to markdown",
+            "mcp server",
+            "rag",
+            "document parsing",
+            "python",
+            "open source"
+        ]
     },
     {
         "name": "pdforge",
