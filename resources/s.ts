@@ -559,6 +559,14 @@ export const resources: Resource[] = [
         keywords: ['developer tools', 'design tools', 'browser extension', 'web design', 'website cloner'],
     },
     {
+        name: 'SiteReady AI',
+        description:
+            'Stateless web scanner that runs automated WCAG 2.2 AA DOM checks, generates spec-compliant llms.txt v2.1 files, and builds public scorecards.',
+        categories: ['Accessibility', 'SEO', 'Testing'],
+        url: 'https://siteready.agiscorecard.com',
+        keywords: ['accessibility', 'a11y', 'wcag', 'llms.txt', 'ai agents', 'mcp', 'seo checker'],
+    },
+    {
         name: 'SiteSee',
         description: 'A curated gallery of beautiful, modern websites meant to inspire web developers and designers.',
         categories: ['Design', 'Inspiration', 'UI'],
