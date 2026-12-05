@@ -47,6 +47,14 @@ export const resources: Resource[] = [
         url: 'https://developer.apple.com/safari/technology-preview/',
     },
     {
+        name: 'Saqr',
+        description:
+            'AI security testing for live web apps: agents run a penetration test from the outside and return each finding with proof and a fix prompt for your coding tool.',
+        categories: ['Security', 'Testing', 'AI'],
+        url: 'https://usesaqr.com',
+        keywords: ['ai security testing', 'penetration testing', 'pentest', 'web app security', 'vibe coding'],
+    },
+    {
         name: 'Say About Us',
         description: 'Collect unlimited video and text testimonials',
         categories: ['Marketing', 'Social Media', 'Startup'],
