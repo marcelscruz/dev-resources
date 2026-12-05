@@ -293,6 +293,14 @@ export const resources: Resource[] = [
         url: 'https://www.checklist.design/',
     },
     {
+        name: 'Chert',
+        description:
+            'Connect an agent to iMessage or give it a FaceTime line. Developers can use a hosted audio agent or route calls to their own LiveKit room.',
+        categories: ['AI', 'Audio', 'Video'],
+        url: 'https://chert.dev',
+        keywords: ['facetime', 'imessage', 'livekit'],
+    },
+    {
         name: 'Choc UI',
         description:
             'Choc UI is a set of accessible and reusable components that are commonly used in web applications.',
