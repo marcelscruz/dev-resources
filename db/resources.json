@@ -1,5 +1,5 @@
 {
-"count": 1427,
+"count": 1428,
 "data": [
     {
         "name": "1001 Fonts",
@@ -8144,6 +8144,15 @@
             "Icon"
         ],
         "url": "https://iconbuddy.app"
+    },
+    {
+        "name": "Icondusk",
+        "description": "Free icons for websites, apps and presentations. Free SVG and PNG icons, free for commercial use, no signup and no attribution required.",
+        "categories": [
+            "Icon",
+            "Design"
+        ],
+        "url": "https://icondusk.com"
     },
     {
         "name": "Iconic",
