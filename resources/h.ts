@@ -160,6 +160,14 @@ export const resources: Resource[] = [
         keywords: ['email validation', 'email verification', 'disposable email detection', 'email validation api'],
     },
     {
+        name: 'HiCellTek',
+        description:
+            'Cellular protocol debugging, 3GPP Release 19 RRC/NAS ASN.1 hex decoder, and IMEI/TAC radio capability REST API for mobile and telecom developers.',
+        categories: ['Testing', 'Tooling', 'Logging'],
+        url: 'https://hicelltek.com/',
+        keywords: ['3gpp', '5g', 'lte', 'asn1', 'rrc', 'nas', 'imei api', 'tac lookup', 'android debugging'],
+    },
+    {
         name: 'High Compress',
         description:
             'HighCompress is an incredibly powerful tool that can compress images upto 95%. Make your website load faster, optimize your images and boost SEO.',
