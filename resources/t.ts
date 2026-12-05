@@ -564,6 +564,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'TranscriptLab',
+        description:
+            'Pull timestamped YouTube captions, transcribe public audio/video links, search saved transcripts, and export TXT, JSON, SRT, VTT, or Markdown.',
+        categories: ['AI', 'Video', 'Tooling'],
+        url: 'https://transcriptlab.dev',
+        keywords: ['youtube', 'transcript api', 'captions', 'subtitles', 'speech-to-text', 'mcp'],
+    },
+    {
         name: 'Transform Tools',
         description: 'A polyglot web converter.',
         categories: ['Programming'],
