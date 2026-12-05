@@ -9,6 +9,13 @@ export const resources: Resource[] = [
         url: 'https://iconbuddy.app',
     },
     {
+        name: 'Icondusk',
+        description:
+            'Free icons for websites, apps and presentations. Free SVG and PNG icons, free for commercial use, no signup and no attribution required.',
+        categories: ['Icon', 'Design'],
+        url: 'https://icondusk.com',
+    },
+    {
         name: 'Iconic',
         description: 'Free, “do wtf you want with” pixel-perfect icons. New icons added every week',
         categories: ['Icon'],
