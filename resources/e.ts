@@ -241,6 +241,23 @@ export const resources: Resource[] = [
         url: 'https://exercism.io/',
     },
     {
+        name: 'Expired Auctions',
+        description:
+            'No Junk, Only the best! Find Expired Domain auctions worth bidding on. Top 100 domains curated and rated daily.',
+        categories: ['Domain'],
+        url: 'https://expiredauctions.com',
+        keywords: [
+            'domain',
+            'domains',
+            'domain names',
+            'expired auctions',
+            'expired domains',
+            'domain investing',
+            'domain lists',
+            'domain auctions',
+        ],
+    },
+    {
         name: 'explainshell',
         description: 'Match command-line arguments to their help text.',
         categories: ['Terminal'],
