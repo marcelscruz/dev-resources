@@ -349,6 +349,14 @@ export const resources: Resource[] = [
         keywords: ['android', 'kotlin', 'node.js', 'sql', 'no-sql', 'design to code'],
     },
     {
+        name: 'DidItReset',
+        description:
+            'Free web tracker of verified OpenAI Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.',
+        categories: ['AI', 'Productivity', 'Tooling'],
+        url: 'https://diditreset.com',
+        keywords: ['codex', 'openai', 'usage limits', 'rate limits', 'reset tracker'],
+    },
+    {
         name: 'dif',
         description:
             'Feature flags and A/B tests as Markdown files in your git repo. A CLI validates them and compiles a typed TypeScript client. Open source, no signup.',
