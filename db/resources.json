@@ -1,5 +1,5 @@
 {
-"count": 1436,
+"count": 1437,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5168,6 +5168,23 @@
             "sql",
             "no-sql",
             "design to code"
+        ]
+    },
+    {
+        "name": "DidItReset",
+        "description": "Free web tracker of verified OpenAI Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.",
+        "categories": [
+            "AI",
+            "Productivity",
+            "Tooling"
+        ],
+        "url": "https://diditreset.com",
+        "keywords": [
+            "codex",
+            "openai",
+            "usage limits",
+            "rate limits",
+            "reset tracker"
         ]
     },
     {
