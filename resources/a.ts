@@ -502,9 +502,9 @@ export const resources: Resource[] = [
         keywords: ['openai compatible', 'llm gateway', 'ai api', 'claude', 'coding agents', 'flat rate'],
     },
     {
-        name: 'Apidly Cloud',
+        name: 'Apidly',
         description:
-            'Managed GPU servers and serverless GPU endpoints for AI workloads, billed by the second, with a REST API, CLI and SDKs.',
+            'AI developer platform to build, deploy and serve AI, with a REST API, CLI and SDKs.',
         categories: ['Cloud Computing', 'Hosting', 'Serverless'],
         url: 'https://apidly.com/',
         keywords: ['gpu', 'gpu cloud', 'ai', 'machine learning', 'serverless'],
