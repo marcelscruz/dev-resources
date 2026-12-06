@@ -330,4 +330,12 @@ export const resources: Resource[] = [
         url: 'https://overfig.com/',
         keywords: ['web development tool', 'design to code', 'productivity tool', 'compare design'],
     },
+    {
+        name: 'OverlayQA',
+        description:
+            'Automated design QA, WCAG 2.2 accessibility auditing, Figma visual comparison, and UI bug tracking for web developers and product teams, with an MCP server and two-way issue tracker sync.',
+        categories: ['Accessibility', 'Design', 'Extension', 'Testing'],
+        url: 'https://overlayqa.com',
+        keywords: ['design qa', 'visual testing', 'accessibility', 'wcag', 'ui bug tracking', 'figma', 'mcp'],
+    },
 ]
