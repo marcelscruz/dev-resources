@@ -333,6 +333,14 @@ export const resources: Resource[] = [
         keywords: ['HTML CSS Javascript Web Development Coding Design'],
     },
     {
+        name: 'DevToolss',
+        description:
+            'Free browser-based developer utilities: JSON formatter, Base64 and URL encoding, regex tester, JWT decoder, color picker and code formatter. No sign-up.',
+        categories: ['Tooling', 'Programming'],
+        url: 'https://devtoolss.sbs',
+        keywords: ['json formatter', 'base64', 'regex tester', 'jwt decoder', 'online tools'],
+    },
+    {
         name: 'Dezigma',
         description:
             'Find brand logos, interface icons and emoji for websites and apps. Download available SVG or PNG assets, or use the public API to look up assets and get direct file URLs.',
