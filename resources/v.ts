@@ -102,8 +102,7 @@ export const resources: Resource[] = [
         name: 'Velocity',
         description: 'On-demand feedback for Figma prototypes',
         categories: ['UX', 'Prototyping', 'Testing'],
-        url:
-            'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
+        url: 'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
         keywords: ['feedback', 'figma', 'plugin', 'design review'],
     },
     {
@@ -223,6 +222,14 @@ export const resources: Resource[] = [
             'Virtual Coffee is an intimate community for developers at all stages of the journey. It is a place to ask questions, share knowledge, and build friendships.',
         categories: ['Podcast'],
         url: 'https://virtualcoffee.io/podcast/',
+    },
+    {
+        name: 'VisaPath',
+        description:
+            'Free zero-login search across 8.77M+ direct-ATS remote and visa-sponsored software engineering jobs cross-matched against official 10-country government sponsor registers.',
+        categories: ['Job', 'Remote'],
+        url: 'https://visaspaths.com/visa-jobs/',
+        keywords: ['visa sponsorship', 'jobs', 'remote', 'relocation', 'h1b', 'skilled worker'],
     },
     {
         name: 'Visily',
