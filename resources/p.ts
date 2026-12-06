@@ -67,6 +67,14 @@ export const resources: Resource[] = [
         keywords: ['data tools directory', 'data stack', 'data warehouse', 'etl tools'],
     },
     {
+        name: 'ParseShelf',
+        description:
+            'Amazon product data API, MCP server, and daily Best Sellers tracker with JSON, CSV, XLSX exports, OpenAPI 3.1 spec, and live BSR/price history.',
+        categories: ['Scraping', 'API Building', 'Analytics'],
+        url: 'https://parseshelf.com',
+        keywords: ['amazon api', 'web scraping', 'mcp server', 'ecommerce data', 'price tracker', 'openapi'],
+    },
+    {
         name: 'PassVult',
         description: 'Most private password manager',
         categories: ['Productivity', 'Security', 'Startup'],
