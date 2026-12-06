@@ -1,5 +1,5 @@
 {
-"count": 1438,
+"count": 1439,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5900,6 +5900,24 @@
             "Code Challenge"
         ],
         "url": "https://exercism.io/"
+    },
+    {
+        "name": "Expired Auctions",
+        "description": "No Junk, Only the best! Find Expired Domain auctions worth bidding on. Top 100 domains curated and rated daily.",
+        "categories": [
+            "Domain"
+        ],
+        "url": "https://expiredauctions.com",
+        "keywords": [
+            "domain",
+            "domains",
+            "domain names",
+            "expired auctions",
+            "expired domains",
+            "domain investing",
+            "domain lists",
+            "domain auctions"
+        ]
     },
     {
         "name": "explainshell",
