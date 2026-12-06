@@ -664,6 +664,23 @@ export const resources: Resource[] = [
         keywords: ['youtube summarizer', 'youtube video summarizer', 'youtube ai summary', 'youtube video summary ai'],
     },
     {
+        name: 'ASOScan',
+        description:
+            'Complete App Store Optimization platform for the App Store and Google Play: keyword research with popularity and difficulty, daily rank tracking, competitor keywords, review insights and ASO recommendations, in a web dashboard or from your AI assistant (ChatGPT app, MCP server, open-source skills pack), with a public API.',
+        categories: ['AI', 'Analytics', 'Marketing'],
+        url: 'https://asoscan.com',
+        keywords: [
+            'aso',
+            'app store optimization',
+            'keyword rankings',
+            'app store',
+            'google play',
+            'mcp',
+            'agent skills',
+            'api',
+        ],
+    },
+    {
         name: 'ATemplate',
         description: 'Free WebSite Templates with A Template',
         categories: ['Template', 'Productivity'],
