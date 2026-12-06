@@ -225,6 +225,14 @@ export const resources: Resource[] = [
         url: 'https://virtualcoffee.io/podcast/',
     },
     {
+        name: 'VisaPath',
+        description:
+            'Free zero-login search across 8.77M+ direct-ATS remote and visa-sponsored software engineering jobs cross-matched against official 10-country government sponsor registers.',
+        categories: ['Job', 'Remote'],
+        url: 'https://visaspaths.com/visa-jobs/',
+        keywords: ['visa sponsorship', 'jobs', 'remote', 'relocation', 'h1b', 'skilled worker'],
+    },
+    {
         name: 'Visily',
         description:
             'Visily leverages AI to generate stunning app wireframes and prototypes from various inputs such as text prompts, hand-drawn sketches, and screenshots of existing applications or websites.',
