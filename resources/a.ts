@@ -666,7 +666,7 @@ export const resources: Resource[] = [
     {
         name: 'ASOScan',
         description:
-            'Complete App Store Optimization platform for the App Store and Google Play: keyword research with popularity and difficulty, daily rank tracking, competitor keywords, review insights and ASO recommendations, in a web dashboard or from your AI assistant (ChatGPT app, MCP server, open-source skills pack), with a public API.',
+            'Complete App Store Optimization platform for App Store and Google Play: keywords, ranks, competitors, ASO recommendations, in a web dashboard or AI assistant.',
         categories: ['AI', 'Analytics', 'Marketing'],
         url: 'https://asoscan.com',
         keywords: [
