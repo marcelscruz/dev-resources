@@ -445,6 +445,14 @@ export const resources: Resource[] = [
         keywords: ['freelance marketplace', 'marketplace', 'hiring', 'llm developer'],
     },
     {
+        name: 'BounceNot',
+        description:
+            'Email validation API for signup and onboarding. Check syntax, mail records and disposable domains, with batch checks and a free browser checker.',
+        categories: ['Email', 'Tooling'],
+        url: 'https://bouncenot.com/',
+        keywords: ['email validation', 'disposable email', 'signup', 'rest api'],
+    },
+    {
         name: 'Boxicons',
         description:
             'Boxicons is a free collection of carefully crafted open source icons. Each icon is designed on a 24px grid with the material guidelines.',
