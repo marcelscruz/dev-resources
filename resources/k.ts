@@ -106,6 +106,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'ml', 'productivity', 'devops'],
     },
     {
+        name: 'Kling AI Skills',
+        description:
+            'MIT-licensed Agent Skills and Remote OAuth 2.1 MCP server for integrating Kling AI video and image generation into Claude Code, Cursor, and coding agents.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://github.com/klingai-tech/skills',
+        keywords: ['mcp', 'agent skills', 'claude code', 'cursor', 'video api'],
+    },
+    {
         name: 'Kometa UI Kit',
         description:
             'A marketplace of fully responsive, multi-purpose UI kits, built with Tailwind CSS, for start-ups and products of any kind.',
