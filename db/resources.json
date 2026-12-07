@@ -1,5 +1,5 @@
 {
-"count": 1441,
+"count": 1442,
 "data": [
     {
         "name": "1001 Fonts",
@@ -13677,6 +13677,22 @@
             "enterprise search",
             "ai assistant",
             "knowledge management"
+        ]
+    },
+    {
+        "name": "Refto Explore",
+        "description": "Free, no-signup gallery of curated web and product interface screenshots organized by category and visual style for design and frontend inspiration.",
+        "categories": [
+            "Inspiration",
+            "UI"
+        ],
+        "url": "https://refto.one/explore",
+        "keywords": [
+            "design inspiration",
+            "ui",
+            "web design",
+            "gallery",
+            "screenshots"
         ]
     },
     {
