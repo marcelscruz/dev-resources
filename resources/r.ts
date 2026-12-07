@@ -257,6 +257,14 @@ export const resources: Resource[] = [
         keywords: ['ai search', 'enterprise search', 'ai assistant', 'knowledge management'],
     },
     {
+        name: 'Refto Explore',
+        description:
+            'Free, no-signup gallery of curated web and product interface screenshots organized by category and visual style for design and frontend inspiration.',
+        categories: ['Inspiration', 'UI'],
+        url: 'https://refto.one/explore',
+        keywords: ['design inspiration', 'ui', 'web design', 'gallery', 'screenshots'],
+    },
+    {
         name: 'Related Repos',
         description:
             'Related Repos helps developers to discover open source projects that are related to each other. This can be useful to find alternative or complementary packages when building a full application. Data and results are updated daily.',
