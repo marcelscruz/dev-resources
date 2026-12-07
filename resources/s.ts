@@ -77,6 +77,14 @@ export const resources: Resource[] = [
         keywords: ['agent auth', 'ai agents', 'oauth', 'tool calling', 'mcp', 'sso', 'scim'],
     },
     {
+        name: 'Scanify',
+        description:
+            'Link safety API and MCP server for apps and AI agents: redirect chain, domain age, look-alike brand names, and an allow, review or block answer.',
+        categories: ['Security', 'AI'],
+        url: 'https://scanify.to',
+        keywords: ['url scanner', 'link checker', 'phishing detection', 'mcp', 'ai agents', 'api'],
+    },
+    {
         name: 'Schedul',
         description:
             'The content publishing & scheduling platform the most exclusive content creators use for Threads: a SaaS to Build and monetize your content on Threads.',
