@@ -1,5 +1,5 @@
 {
-"count": 1440,
+"count": 1441,
 "data": [
     {
         "name": "1001 Fonts",
@@ -2223,6 +2223,21 @@
             "marketplace",
             "hiring",
             "llm developer"
+        ]
+    },
+    {
+        "name": "BounceNot",
+        "description": "Email validation API for signup and onboarding. Check syntax, mail records and disposable domains, with batch checks and a free browser checker.",
+        "categories": [
+            "Email",
+            "Tooling"
+        ],
+        "url": "https://bouncenot.com/",
+        "keywords": [
+            "email validation",
+            "disposable email",
+            "signup",
+            "rest api"
         ]
     },
     {
