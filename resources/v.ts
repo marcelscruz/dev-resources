@@ -142,6 +142,14 @@ export const resources: Resource[] = [
         keywords: ['ai writing assistant', 'content marketing', 'content automation', 'content creation'],
     },
     {
+        name: 'VezAPI',
+        description:
+            'Developer APIs for image generation and editing, video workflows, and audio. Explore model inputs, credit pricing, and task callbacks.',
+        categories: ['AI', 'Image', 'Video'],
+        url: 'https://vezapi.com/',
+        keywords: ['media API', 'image generation', 'video generation', 'audio API', 'task callbacks'],
+    },
+    {
         name: 'Vibe Code Pipeline',
         description:
             'Vibe Code Pipeline is an interactive encyclopedia for AI agents, prompts, and vibe coding pipelines. Watch how agents loop, learn the patterns behind them, and build your own with confidence. Explore the catalog of 1006 agents and 1032 prompt templates, all designed to help you understand and create AI agents effectively.',
