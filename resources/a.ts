@@ -202,6 +202,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'artificial intelligence', 'developer', 'ai agent', 'marketplace', 'store', 'news', 'blogs'],
     },
     {
+        name: 'AI Apps That Work',
+        description:
+            'Paid Next.js starter for AI apps. Review outputs against your own examples, track model costs, and retest prompt changes.',
+        categories: ['AI', 'Template', 'Testing'],
+        url: 'https://aiappsthatwork.com',
+        keywords: ['next.js', 'starter kit', 'ai evals', 'model costs', 'claude code'],
+    },
+    {
         name: 'AI Best Tools',
         description: 'Discover the best AI tools in AIBest.tools',
         categories: ['AI', 'Tooling'],
