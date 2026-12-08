@@ -193,6 +193,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Highseat',
+        description:
+            'Cookieless web analytics with revenue on every breakdown, a typed npm package, a REST API with an OpenAPI file and an MCP server.',
+        categories: ['Analytics'],
+        url: 'https://highseat.com',
+        keywords: ['analytics', 'cookieless', 'privacy', 'revenue', 'funnels', 'mcp'],
+    },
+    {
         name: 'Himalayas',
         description:
             'Experience the remote ecosystem - find a remote job you love, research the fastest-growing remote companies, and hire experienced remote workers.',
