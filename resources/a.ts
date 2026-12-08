@@ -702,6 +702,12 @@ export const resources: Resource[] = [
         url: 'https://authenticjobs.com/',
     },
     {
+        name: 'AutoCoder.cc',
+        description: 'Turn ideas into full-stack apps with AI',
+        categories: ['AI'],
+        url: 'https://autocoder.cc',
+    },
+    {
         name: 'AUTOMATER.ai',
         description:
             'Tray app that tracks every AI coding agent you run: searchable past sessions, alerts when one is waiting on you, and usage across 9 providers.',
