@@ -1,5 +1,5 @@
 {
-"count": 1444,
+"count": 1445,
 "data": [
     {
         "name": "1001 Fonts",
@@ -1364,6 +1364,14 @@
             "Job"
         ],
         "url": "https://authenticjobs.com/"
+    },
+    {
+        "name": "AutoCoder.cc",
+        "description": "Turn ideas into full-stack apps with AI",
+        "categories": [
+            "AI"
+        ],
+        "url": "https://autocoder.cc"
     },
     {
         "name": "AUTOMATER.ai",
