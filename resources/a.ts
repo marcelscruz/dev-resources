@@ -184,7 +184,7 @@ export const resources: Resource[] = [
         name: 'agentsvc.io',
         description:
             '133 pay-per-call APIs for AI agents behind one REST API and remote MCP server: web scraping, search, PDF and OCR, email checks, crypto data.',
-        categories: ['AI', 'API', 'Tooling'],
+        categories: ['AI', 'Tooling'],
         url: 'https://agentsvc.io',
         keywords: ['mcp', 'x402', 'ai agents', 'api', 'web scraping', 'pay per call', 'usdc'],
     },
