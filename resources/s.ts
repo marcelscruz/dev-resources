@@ -732,9 +732,9 @@ export const resources: Resource[] = [
     {
         name: 'SnapApp',
         description:
-            'Native macOS menu-bar screenshot, annotation, redaction, and offline OCR app (available via Homebrew Cask and Mac App Store), paired with free zero-upload browser screenshot tools for redaction, bug reports, before/after diffs, and Retina compression.',
+            'Native macOS screenshot, annotation, PII redaction, and offline OCR app for bug reports and docs, installable via Homebrew Cask or Mac App Store.',
         categories: ['Screenshot', 'Tooling', 'Productivity'],
-        url: 'https://snapapp.im/',
+        url: 'https://snapapp.im',
         keywords: ['screenshot', 'macos', 'redaction', 'annotation', 'ocr', 'bug report', 'homebrew'],
     },
     {
