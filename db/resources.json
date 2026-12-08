@@ -1,5 +1,5 @@
 {
-"count": 1446,
+"count": 1447,
 "data": [
     {
         "name": "1001 Fonts",
@@ -8079,6 +8079,22 @@
             "pie charts",
             "javascript plots",
             "ajax plots"
+        ]
+    },
+    {
+        "name": "Highseat",
+        "description": "Cookieless web analytics with revenue on every breakdown, a typed npm package, a REST API with an OpenAPI file and an MCP server.",
+        "categories": [
+            "Analytics"
+        ],
+        "url": "https://highseat.com",
+        "keywords": [
+            "analytics",
+            "cookieless",
+            "privacy",
+            "revenue",
+            "funnels",
+            "mcp"
         ]
     },
     {
@@ -18465,9 +18481,9 @@
     },
     {
         "name": "Vitest",
-        "description": "VitePress is a Vite-powered static site generator. It provides fast, modern, and lightweight documentation sites with native ESM support and instant hot reload.",
+        "description": "Vitest is a Vite-native testing framework. It runs unit tests fast, supports ESM, TypeScript and JSX out of the box, and offers a Jest-compatible API.",
         "categories": [
-            "Documentation"
+            "Testing"
         ],
         "url": "https://vitest.dev/",
         "keywords": [
