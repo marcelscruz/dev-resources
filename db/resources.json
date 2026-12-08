@@ -1,5 +1,5 @@
 {
-"count": 1447,
+"count": 1448,
 "data": [
     {
         "name": "1001 Fonts",
@@ -15482,6 +15482,25 @@
             "Marketing"
         ],
         "url": "https://smsala.com/en/"
+    },
+    {
+        "name": "SnapApp",
+        "description": "Native macOS screenshot, annotation, PII redaction, and offline OCR app for bug reports and docs, installable via Homebrew Cask or Mac App Store.",
+        "categories": [
+            "Screenshot",
+            "Tooling",
+            "Productivity"
+        ],
+        "url": "https://snapapp.im",
+        "keywords": [
+            "screenshot",
+            "macos",
+            "redaction",
+            "annotation",
+            "ocr",
+            "bug report",
+            "homebrew"
+        ]
     },
     {
         "name": "snappify",
