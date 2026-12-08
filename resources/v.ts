@@ -264,8 +264,8 @@ export const resources: Resource[] = [
     {
         name: 'Vitest',
         description:
-            'VitePress is a Vite-powered static site generator. It provides fast, modern, and lightweight documentation sites with native ESM support and instant hot reload.',
-        categories: ['Documentation'],
+            'Vitest is a Vite-native testing framework. It runs unit tests fast, supports ESM, TypeScript and JSX out of the box, and offers a Jest-compatible API.',
+        categories: ['Testing'],
         url: 'https://vitest.dev/',
         keywords: ['unit testing', 'vite', 'vitest', 'test runner', 'javascript', 'typescript', 'esm', 'fast testing'],
     },
