@@ -450,6 +450,14 @@ export const resources: Resource[] = [
         keywords: ['static hosting', 'react', 'vite', 'github', 'cli', 'deployment', 'https'],
     },
     {
+        name: 'ShopAIPro',
+        description:
+            'Hosted API access for Codex CLI and coding tools, with paid five-hour plans, prepaid API credits, and public setup documentation.',
+        categories: ['AI'],
+        url: 'https://shopaipro.tech/en',
+        keywords: ['codex', 'cli', 'api', 'coding', 'llm'],
+    },
+    {
         name: 'ShopTalkShow',
         description: 'A weekly podcast about just building websites from Dave Rupert and Chris Coyier.',
         categories: ['Podcast', 'Programming'],
