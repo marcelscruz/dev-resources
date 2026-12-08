@@ -1,5 +1,5 @@
 {
-"count": 1445,
+"count": 1446,
 "data": [
     {
         "name": "1001 Fonts",
@@ -447,6 +447,25 @@
             "prompt library",
             "gpt image",
             "seedance"
+        ]
+    },
+    {
+        "name": "AgentDo",
+        "description": "Native Rust desktop AI workspace for Windows and macOS with a side-by-side Context Deck, 1-click repair for 22 local AI tools (Claude Code, OpenClaw, Cherry Studio, Cursor), 1-second SHA-256 config rollback, and offline AI Coding Wrapped.",
+        "categories": [
+            "AI",
+            "Tooling",
+            "Productivity"
+        ],
+        "url": "https://ad9.ai/en/",
+        "keywords": [
+            "ai workspace",
+            "claude code",
+            "coding agents",
+            "local ai",
+            "config rollback",
+            "developer tools",
+            "rust desktop app"
         ]
     },
     {
