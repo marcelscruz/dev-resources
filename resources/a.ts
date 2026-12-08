@@ -173,6 +173,22 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'AgentDo',
+        description:
+            'Native Rust desktop AI workspace for Windows and macOS with a side-by-side Context Deck, 1-click repair for 22 local AI tools (Claude Code, OpenClaw, Cherry Studio, Cursor), 1-second SHA-256 config rollback, and offline AI Coding Wrapped.',
+        categories: ['AI', 'Tooling', 'Productivity'],
+        url: 'https://ad9.ai/en/',
+        keywords: [
+            'ai workspace',
+            'claude code',
+            'coding agents',
+            'local ai',
+            'config rollback',
+            'developer tools',
+            'rust desktop app',
+        ],
+    },
+    {
         name: 'Agentik',
         description:
             'Hosted MCP gateway and REST API giving AI coding agents one connection to 3,500+ pay-per-call tools from 165 providers, price shown before each call.',
