@@ -379,6 +379,14 @@ export const resources: Resource[] = [
         keywords: ['minimal', 'design', 'ui', 'inspiration'],
     },
     {
+        name: 'Mint',
+        description:
+            'AI 3D model generator, CC0 1.0 GLB model library (8,573+ free downloadable models), REST API, and hosted MCP server for Three.js, Blender, and game developers.',
+        categories: ['AI', 'Design', 'Tooling'],
+        url: 'https://mint.gg/',
+        keywords: ['3d', 'glb', 'mcp', 'cc0', 'threejs', 'gamedev', 'ai'],
+    },
+    {
         name: 'Mirage Cloud IA',
         description:
             'Mirage Cloud is an AI platform with 12 specialised agents that automate accounting, HR, finance and sales for French SMEs.',
