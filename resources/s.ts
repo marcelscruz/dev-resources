@@ -730,6 +730,14 @@ export const resources: Resource[] = [
         url: 'https://smsala.com/en/',
     },
     {
+        name: 'SnapApp',
+        description:
+            'Native macOS screenshot, annotation, PII redaction, and offline OCR app for bug reports and docs, installable via Homebrew Cask or Mac App Store.',
+        categories: ['Screenshot', 'Tooling', 'Productivity'],
+        url: 'https://snapapp.im',
+        keywords: ['screenshot', 'macos', 'redaction', 'annotation', 'ocr', 'bug report', 'homebrew'],
+    },
+    {
         name: 'snappify',
         description: 'Snappify helps you to create beautiful code snippets with ease.',
         categories: ['Code Snippet'],
