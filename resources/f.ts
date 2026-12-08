@@ -22,6 +22,14 @@ export const resources: Resource[] = [
         url: 'https://famewall.io/',
     },
     {
+        name: 'FastAgent',
+        description:
+            'Durable TypeScript AI agent runtime with built-in HITL approvals, isolated sandboxes, MCP, AG-UI/A2A protocols, and $0-idle scale to zero.',
+        categories: ['AI', 'Library', 'Open Source'],
+        url: 'https://fastagent.sh',
+        keywords: ['ai-agent', 'typescript', 'mcp', 'human-in-the-loop', 'sandbox'],
+    },
+    {
         name: 'Fathom',
         description:
             'Fathom Analytics is simple, GDPR + CCPA + PECR compliant website analytics tool, no cookie notice required. No tracking or storing personal data of your users.',
