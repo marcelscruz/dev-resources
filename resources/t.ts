@@ -57,6 +57,14 @@ export const resources: Resource[] = [
         keywords: ['coding agents', 'agent orchestration', 'project management', 'self-hosted', 'open source'],
     },
     {
+        name: "Taro's Tarot Card Data",
+        description:
+            'Free CC BY 4.0 dataset, CORS-open REST API, npm/PyPI packages, and MCP server for all 78 tarot cards with public-domain 1909 Rider-Waite-Smith card images.',
+        categories: ['Library', 'Open Source', 'Image'],
+        url: 'https://tarostarot.com/tarot-card-data',
+        keywords: ['tarot', 'dataset', 'json', 'csv', 'api', 'mcp', 'open-data', 'cards'],
+    },
+    {
         name: 'Tatask',
         description:
             'Break down your biggest goals into actionable tasks. Tatask is the zen productivity app from the future.',
