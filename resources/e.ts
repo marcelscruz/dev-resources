@@ -31,6 +31,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'chat', 'image generator', 'gpt', 'audio transcription', 'templates'],
     },
     {
+        name: 'EasyDown Video Downloader API',
+        description:
+            'Paid REST API for parsing supported public video and image posts into normalized media metadata and download candidates.',
+        categories: ['API', 'Video'],
+        url: 'https://easydown.org/docs/en/api',
+        keywords: ['video downloader API', 'public media', 'REST API'],
+    },
+    {
         name: 'Easypanel',
         description:
             'Self-hosted app and database deployment dashboard: run Docker and Compose, connect Git, manage SSL, backups and logs on servers you control.',
