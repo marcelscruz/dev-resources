@@ -181,6 +181,14 @@ export const resources: Resource[] = [
         keywords: ['mcp', 'mcp gateway', 'claude code', 'codex', 'cursor', 'ai agents', 'tool calling', 'api'],
     },
     {
+        name: 'agentsvc.io',
+        description:
+            '133 pay-per-call APIs for AI agents behind one REST API and remote MCP server: web scraping, search, PDF and OCR, email checks, crypto data.',
+        categories: ['AI', 'API', 'Tooling'],
+        url: 'https://agentsvc.io',
+        keywords: ['mcp', 'x402', 'ai agents', 'api', 'web scraping', 'pay per call', 'usdc'],
+    },
+    {
         name: 'Ahrefs',
         description:
             "You don't have to be an SEO pro to rank higher and get more traffic. Join Ahrefs – we're a powerful but easy to learn SEO toolset with a passionate community.",
