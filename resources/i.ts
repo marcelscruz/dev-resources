@@ -192,6 +192,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'IMBA Wallet Agent API',
+        description:
+            'Ed25519-signed REST API (OpenAPI 3.0.3) and MIT-licensed MCP servers enabling developers and AI agents to issue USDT-funded virtual Visa/Mastercard cards, purchase travel eSIMs (150+ countries), buy digital gift cards, and run KYT checks.',
+        categories: ['API Building', 'AI'],
+        url: 'https://api-docs.imbawallet.com',
+        keywords: ['api', 'mcp', 'openapi', 'ed25519', 'payments', 'virtual cards', 'esim', 'ai agents'],
+    },
+    {
         name: 'Img.Upscaler',
         description: 'Upscale and enhance your image by using the latest AI technology. Support batch process.',
         categories: ['AI', 'Image'],
