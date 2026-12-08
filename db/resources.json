@@ -1,5 +1,5 @@
 {
-"count": 1448,
+"count": 1449,
 "data": [
     {
         "name": "1001 Fonts",
@@ -10822,6 +10822,25 @@
             "design",
             "ui",
             "inspiration"
+        ]
+    },
+    {
+        "name": "Mint",
+        "description": "AI 3D model generator, CC0 1.0 GLB model library (8,573+ free downloadable models), REST API, and hosted MCP server for Three.js, Blender, and game developers.",
+        "categories": [
+            "AI",
+            "Design",
+            "Tooling"
+        ],
+        "url": "https://mint.gg/",
+        "keywords": [
+            "3d",
+            "glb",
+            "mcp",
+            "cc0",
+            "threejs",
+            "gamedev",
+            "ai"
         ]
     },
     {
