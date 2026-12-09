@@ -1,5 +1,5 @@
 {
-"count": 1451,
+"count": 1452,
 "data": [
     {
         "name": "1001 Fonts",
@@ -13994,6 +13994,26 @@
             "developer tools",
             "sdk",
             "saas"
+        ]
+    },
+    {
+        "name": "Reqode",
+        "description": "Reqode gives AI coding agents connected requirements and architecture context to build whole features, then helps teams verify implementation against specs.",
+        "categories": [
+            "Tooling"
+        ],
+        "url": "https://reqode.com",
+        "keywords": [
+            "requirements management",
+            "AI coding agents",
+            "specifications",
+            "software architecture",
+            "MCP",
+            "traceability",
+            "code verification",
+            "test management",
+            "change requests",
+            "software engineering"
         ]
     },
     {
