@@ -718,6 +718,14 @@ export const resources: Resource[] = [
         url: 'https://authenticjobs.com/',
     },
     {
+        name: 'AutoCat Dev Tools',
+        description:
+            '26 free browser tools for daily dev work: JSON, regex, JWT, cron, CSV to JSON, SQL, QR, image compression, diff and calculators.',
+        categories: ['Tooling', 'Productivity'],
+        url: 'https://autocatsol.com/dev/',
+        keywords: ['json formatter', 'regex', 'jwt', 'cron', 'csv', 'sql', 'image compressor', 'diff', 'calculator'],
+    },
+    {
         name: 'AutoCoder.cc',
         description: 'Turn ideas into full-stack apps with AI',
         categories: ['AI'],
