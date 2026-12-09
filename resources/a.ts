@@ -718,6 +718,23 @@ export const resources: Resource[] = [
         url: 'https://authenticjobs.com/',
     },
     {
+        name: 'AutoCat Developer Tools',
+        description:
+            'Developer-only view of the AutoCat tool set: eleven single-file browser tools for the work of building and debugging software — JSON formatter and validator, regex tester, JWT decoder, Base64 and URL encoder, five-field cron parser, CSV to JSON converter, SQL formatter, UUID and SHA hash tool, Unix timestamp converter, text diff checker and Markdown preview. Each tool is one HTML file that runs in the tab and uploads nothing; no account, no usage limit, and every page states its own limits.',
+        categories: ['Tooling', 'Productivity', 'Open Source'],
+        url: 'https://autocatsol.com/dev-tools/',
+        keywords: [
+            'json formatter',
+            'regex tester',
+            'jwt decoder',
+            'cron parser',
+            'csv to json',
+            'sql formatter',
+            'unix timestamp',
+            'diff checker',
+        ],
+    },
+    {
         name: 'AutoCoder.cc',
         description: 'Turn ideas into full-stack apps with AI',
         categories: ['AI'],
