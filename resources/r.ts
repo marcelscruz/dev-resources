@@ -373,6 +373,25 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Reqode',
+        description:
+            'Reqode gives AI coding agents connected requirements and architecture context to build whole features, then helps teams verify implementation against specs.',
+        categories: ['Tooling'],
+        url: 'https://reqode.com',
+        keywords: [
+            'requirements management',
+            'AI coding agents',
+            'specifications',
+            'software architecture',
+            'MCP',
+            'traceability',
+            'code verification',
+            'test management',
+            'change requests',
+            'software engineering',
+        ],
+    },
+    {
         name: 'Requestly',
         categories: ['API Building', 'Tooling'],
         description: 'Build and test APIs faster. Lightweight Git-friendly API client built for modern developers.',
