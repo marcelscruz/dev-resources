@@ -114,6 +114,14 @@ export const resources: Resource[] = [
         url: 'https://hemingwayapp.com/',
     },
     {
+        name: 'Hemmingway Cloud',
+        description:
+            'OpenAI-compatible LLM inference API serving Qwen4-35B (1M context, 1,500 tok/s) and Hemmingway-1.5 writing models with zero data retention.',
+        categories: ['AI', 'API Building', 'Cloud Computing'],
+        url: 'https://cloud.hemmingway.io',
+        keywords: ['ai', 'llm', 'openai-compatible', 'inference', 'api', 'qwen4'],
+    },
+    {
         name: 'Hero Patterns',
         description: 'Zondicons.',
         categories: ['Illustration'],
