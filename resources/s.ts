@@ -77,6 +77,14 @@ export const resources: Resource[] = [
         keywords: ['agent auth', 'ai agents', 'oauth', 'tool calling', 'mcp', 'sso', 'scim'],
     },
     {
+        name: 'Scavenger Security Labs',
+        description:
+            'Hosted Remote MCP (https://api.leanupjs.org/mcp) with 6 Base USDC x402 security audit tools for packages, URLs, wallets, EVM hooks, tokens, and Solana.',
+        categories: ['Security', 'AI', 'Web3'],
+        url: 'https://api.leanupjs.org',
+        keywords: ['mcp', 'x402', 'security', 'supply chain', 'evm', 'solana', 'base usdc'],
+    },
+    {
         name: 'Schedul',
         description:
             'The content publishing & scheduling platform the most exclusive content creators use for Threads: a SaaS to Build and monetize your content on Threads.',
