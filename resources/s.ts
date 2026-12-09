@@ -159,6 +159,14 @@ export const resources: Resource[] = [
         url: 'https://scrimba.com/',
     },
     {
+        name: 'SealedInbox',
+        description:
+            'Free receive-only temporary email inbox for testing verification codes and end-to-end encrypted one-time secret notes with client-side URL-fragment keys.',
+        categories: ['Email', 'Security', 'Testing'],
+        url: 'https://sealedinbox.eu',
+        keywords: ['temporary email', 'disposable inbox', 'one-time note', 'e2ee', 'testing', 'privacy'],
+    },
+    {
         name: 'Search Atlas',
         description:
             'Drive more traffic and revenue with the SearchAtlas SEO Software platform! Get better results from your SEO campaigns with cutting-edge marketing and SEO tools.',
