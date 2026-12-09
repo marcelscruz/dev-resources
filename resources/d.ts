@@ -425,6 +425,14 @@ export const resources: Resource[] = [
         url: 'https://divjoy.com/',
     },
     {
+        name: 'DMARC-Checker',
+        description:
+            'Client-side SPF, DKIM, and DMARC DNS checker running via DNS-over-HTTPS directly in the browser without registration or server-side query logging.',
+        categories: ['Email', 'Security', 'Domain'],
+        url: 'https://dmarc.moersbergerit.de',
+        keywords: ['dmarc', 'spf', 'dkim', 'dns', 'email security', 'doh'],
+    },
+    {
         name: 'docs-to-rag',
         description:
             'Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader.',
