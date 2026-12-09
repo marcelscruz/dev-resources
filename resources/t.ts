@@ -358,6 +358,13 @@ export const resources: Resource[] = [
         keywords: ['seo', 'technical seo', 'site audit', 'mcp', 'seo api', 'keyword research'],
     },
     {
+        name: 'The Social Scheduler',
+        description: 'AI Social Media Dashboard',
+        categories: ['Social Media', 'Marketing', 'AI'],
+        url: 'https://thesocialscheduler.com/',
+        keywords: ['social', 'social media scheduler', 'ai social media', 'marketing automation'],
+    },
+    {
         name: 'Themeselection',
         description:
             'Selected high quality, modern design, professional and easy-to-use Free Admin Dashboard Template, HTML Themes and UI Kits to create your applications faster.',
