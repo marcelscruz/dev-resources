@@ -409,6 +409,14 @@ export const resources: Resource[] = [
         url: 'https://tinyseed.com/',
     },
     {
+        name: 'Tivrin',
+        description:
+            'Tech job platform with 520,000+ live roles across 28 markets, 10,800+ remote jobs, ATS autofill extension, interview prep, and zero-auth MCP/OpenAPI.',
+        categories: ['Job', 'Remote', 'Interview'],
+        url: 'https://tivrin.com/',
+        keywords: ['jobs', 'remote', 'interview prep', 'visa sponsorship', 'salary', 'mcp', 'chrome extension'],
+    },
+    {
         name: 'tl;dr Marketing',
         description:
             'Get the latest breaking news and trends about SEO, paid media and social media without all the fluff.',
