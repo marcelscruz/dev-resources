@@ -129,6 +129,13 @@ export const resources: Resource[] = [
         url: 'https://onsen.io/',
     },
     {
+        name: 'Onyxcine PDF API',
+        description: 'HTML, Markdown, and JSON-to-PDF and OG card API on Chromium, with 50 free renders monthly.',
+        categories: ['API Building', 'Screenshot', 'Tooling'],
+        url: 'https://onyxcine.com/pdf',
+        keywords: ['pdf', 'html-to-pdf', 'screenshot', 'og-image', 'markdown'],
+    },
+    {
         name: 'Open Doodles',
         description: 'A library of sketchy illustrations of people free for personal and commercial use.',
         categories: ['Illustration'],
