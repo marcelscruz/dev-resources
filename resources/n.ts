@@ -192,6 +192,27 @@ export const resources: Resource[] = [
         keywords: ['serverless', 'cloud', 'development', 'framework'],
     },
     {
+        name: 'NiuProxy',
+        description:
+            'NiuProxy provides reliable residential, ISP, mobile, and datacenter proxies for web scraping, AI agents, automation, SEO, and data collection.',
+        categories: ['Scraping'],
+        url: 'https://niuproxy.com',
+        keywords: [
+            'proxy',
+            'proxies',
+            'residential proxy',
+            'web scraping',
+            'AI agents',
+            'automation',
+            'data collection',
+            'SEO',
+            'ISP proxy',
+            'mobile proxy',
+            'datacenter proxy',
+            'API',
+        ],
+    },
+    {
         name: 'No Code Website Builder',
         description:
             'A marketplace for premium no-code website, web app, and mobile app templates built on platforms like Webflow, Framer, Bubble, Lovable, Replit and more.',
