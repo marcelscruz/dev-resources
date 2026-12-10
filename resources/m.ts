@@ -498,6 +498,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Monoscope',
+        description:
+            'Open-source observability that autofixes and autoimproves your systems: logs, traces, metrics and API payloads in your own S3 bucket.',
+        categories: ['Logging', 'Performance', 'OpenSource'],
+        url: 'https://monoscopehq.com',
+        keywords: ['observability', 'opentelemetry', 'apm', 'tracing', 'monitoring', 'ai sre', 'mcp'],
+    },
+    {
         name: 'MonsterONE',
         description:
             'MonsterONE offers access to 420K+ premium digital items like web themes, templates, graphics, and more—all with a single subscription. Pay once, access all!',
