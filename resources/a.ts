@@ -35,6 +35,14 @@ export const resources: Resource[] = [
         url: 'https://a11yweekly.com/',
     },
     {
+        name: 'A7s',
+        description:
+            'Lightweight (<2 KB) Rust + ClickHouse web analytics for the AI agent era, separating human visitors from AI crawlers with revenue attribution, GSC SEO radars, and a 41-tool MCP server.',
+        categories: ['Analytics', 'AI', 'SEO'],
+        url: 'https://a7s.ai',
+        keywords: ['analytics', 'ai crawlers', 'mcp', 'seo', 'revenue attribution'],
+    },
+    {
         name: 'aaask',
         description: 'aaask is the best way to collect feedback from your team on autopilot',
         categories: ['AI', 'Productivity'],
