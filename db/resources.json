@@ -1,5 +1,5 @@
 {
-"count": 1455,
+"count": 1456,
 "data": [
     {
         "name": "1001 Fonts",
@@ -11502,6 +11502,28 @@
             "cloud",
             "development",
             "framework"
+        ]
+    },
+    {
+        "name": "NiuProxy",
+        "description": "NiuProxy provides reliable residential, ISP, mobile, and datacenter proxies for web scraping, AI agents, automation, SEO, and data collection.",
+        "categories": [
+            "Scraping"
+        ],
+        "url": "https://niuproxy.com",
+        "keywords": [
+            "proxy",
+            "proxies",
+            "residential proxy",
+            "web scraping",
+            "AI agents",
+            "automation",
+            "data collection",
+            "SEO",
+            "ISP proxy",
+            "mobile proxy",
+            "datacenter proxy",
+            "API"
         ]
     },
     {
