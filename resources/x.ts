@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'X-APIKEY',
+        description:
+            'Unified OpenAI-compatible AI gateway (19 live LLMs), XVoice multilingual TTS/STT audio studio, and ComfyUI /v1/xcomfy workflows under a self-serve pay-as-you-go wallet.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://x-apikey.com/',
+        keywords: ['llm api', 'ai gateway', 'openai', 'tts', 'comfyui', 'developer tools'],
+    },
+    {
         name: 'XDA-Developers',
         description:
             'XDA Developers is a mobile software development community launched on 20 December 2002. Although discussion primarily revolves around Android, members also talk about many other operating systems and mobile development topics.',
