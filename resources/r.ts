@@ -541,6 +541,14 @@ export const resources: Resource[] = [
         url: 'https://www.jetbrains.com/rider/',
     },
     {
+        name: 'Rixl',
+        description:
+            'Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs.',
+        categories: ['Video', 'Image', 'Storage'],
+        url: 'https://rixl.com',
+        keywords: ['video', 'image', 'hls', 'transcoding', 'media api', 'cdn', 'sdk'],
+    },
+    {
         name: 'Roadmap SH',
         description: 'Step by step guides and paths to learn different tools or technologies',
         categories: ['Learn', 'Programming'],
