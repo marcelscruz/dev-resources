@@ -358,6 +358,14 @@ export const resources: Resource[] = [
         url: 'https://circumicons.com/',
     },
     {
+        name: 'CitedPulse',
+        description:
+            'AI search visibility and technical GEO audit tool for developers and SaaS teams, with a free AI crawler robots.txt and llms.txt checker across GPTBot, OAI-SearchBot, PerplexityBot, and ClaudeBot.',
+        categories: ['SEO', 'Analytics', 'Tooling'],
+        url: 'https://citedpulse.com',
+        keywords: ['geo', 'ai search', 'robots.txt', 'llms.txt', 'ai crawler', 'seo'],
+    },
+    {
         name: 'Citevant',
         description:
             'Track your brand in AI search answers and reach out to publishers cited by ChatGPT, Gemini, Google AI Overviews, Perplexity and Claude.',
