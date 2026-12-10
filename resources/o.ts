@@ -60,6 +60,14 @@ export const resources: Resource[] = [
         keywords: ['android', 'android emulator', 'adb', 'macos', 'mcp', 'layout inspector', 'talkback', 'rtl'],
     },
     {
+        name: 'OLEG x402 Tools',
+        description:
+            'Pay-per-call Base USDC (x402 v2) developer verification API and remote MCP server for DNS/TLS, webhook security, JSON Schema, SEO, x402 compliance probing, and GitHub repo health audits.',
+        categories: ['AI', 'API Building', 'Security'],
+        url: 'https://x402.fored.id/',
+        keywords: ['x402', 'mcp', 'security', 'dns', 'tls', 'seo', 'webhook', 'api'],
+    },
+    {
         name: 'Omnara',
         description: 'The open-source API for production-ready AI agents',
         categories: ['AI', 'Open Source', 'Serverless'],
