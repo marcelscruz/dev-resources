@@ -697,6 +697,14 @@ export const resources: Resource[] = [
         keywords: ['url shortener', 'link', 'link shortener'],
     },
     {
+        name: 'TrueDraft CAD',
+        description:
+            'Open-source browser 2D/3D floor plan CAD studio with AI sketch tracing, architectural blueprint PDF, AutoCAD DXF, and watertight 3D-print STL exports.',
+        categories: ['Design', 'Open Source', 'AI'],
+        url: 'https://www.truedraftcad.com/',
+        keywords: ['cad', 'floor plan', 'open source', 'dxf', 'stl', '3d printing', 'architecture', 'threejs'],
+    },
+    {
         name: 'Truelist',
         description:
             'Truelist is a subscription-based email verification platform that provides unlimited email validation for sales and marketing lists.',
