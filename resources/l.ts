@@ -47,7 +47,7 @@ export const resources: Resource[] = [
     {
         name: 'Lantern Works',
         description:
-            'GPU cloud rental prices compared across tracked providers, with source links and check dates. Free JSON API and a free, read-only MCP server for agents.',
+            'GPU cloud rental prices compared across tracked providers, with source links and check dates. Free JSON API plus MCP (local read-only; hosted adds watches).',
         categories: ['AI', 'Cloud Computing'],
         url: 'https://thelanternworks.com',
         keywords: ['gpu', 'gpu cloud', 'gpu pricing', 'mcp', 'ai agents', 'h100'],
