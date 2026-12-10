@@ -109,6 +109,14 @@ export const resources: Resource[] = [
         url: 'https://www.mailgun.com/',
     },
     {
+        name: 'Mailtrap',
+        description:
+            'Email API and SMTP for transactional and bulk email, with official SDKs, webhooks, email logs and inbound email.',
+        categories: ['Email'],
+        url: 'https://mailtrap.io/',
+        keywords: ['email api', 'smtp', 'transactional email', 'bulk email', 'webhooks', 'sdk'],
+    },
+    {
         name: 'MailVeri',
         description:
             'MailVeri cleans email lists in bulk and in real time: deep SMTP, catch-all, disposable and role detection. $59 per 100K, credits never expire, 1,000 free credits.',
