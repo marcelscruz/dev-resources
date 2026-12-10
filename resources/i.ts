@@ -278,6 +278,14 @@ export const resources: Resource[] = [
         keywords: ['books', 'ebooks', 'audio-books', 'directory', 'indiehacker', 'indie', 'read'],
     },
     {
+        name: 'InStockFetch',
+        description:
+            'REST API and hosted MCP tools for Target US inventory by ZIP code, product search, prices, reviews, and store lookup.',
+        categories: ['Tooling', 'AI'],
+        url: 'https://instockfetch.com/',
+        keywords: ['api', 'mcp', 'inventory', 'retail', 'ecommerce'],
+    },
+    {
         name: 'Insomnia',
         description: 'Design & Debug APIs like a human, not a robot.',
         categories: ['API Building'],
