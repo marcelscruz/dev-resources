@@ -912,6 +912,14 @@ export const resources: Resource[] = [
         keywords: ['marketing'],
     },
     {
+        name: 'SpecPeek',
+        description:
+            'Local-first Chrome CSS and design inspector for extracting Tailwind CSS, React JSX, and design tokens with WCAG 2.2 contrast checks and pixel overlay QA.',
+        categories: ['Extension', 'UI', 'Tooling'],
+        url: 'https://specpeek.packdemo.com',
+        keywords: ['chrome extension', 'css inspector', 'design tokens', 'tailwind css', 'wcag', 'oklch'],
+    },
+    {
         name: 'SpecQuill',
         description:
             'Chrome and Edge side-panel UI inspector that extracts OKLCH design tokens, checks WCAG 2.1 contrast, and exports clean Tailwind CSS v4 and React JSX.',
