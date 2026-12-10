@@ -21,6 +21,14 @@ export const resources: Resource[] = [
         url: 'https://getodin.ai/',
     },
     {
+        name: 'OLEG x402 Tools',
+        description:
+            'Pay-per-call Base USDC (x402 v2) developer verification API and remote MCP server for DNS/TLS, webhook security, JSON Schema, SEO, x402 compliance probing, and GitHub repo health audits.',
+        categories: ['AI', 'API Building', 'Security'],
+        url: 'https://x402.fored.id/',
+        keywords: ['x402', 'mcp', 'security', 'dns', 'tls', 'seo', 'webhook', 'api'],
+    },
+    {
         name: 'Odown',
         description:
             'Simple website uptime monitoring tool to monitor your websites and APIs combined with public status pages',
