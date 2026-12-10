@@ -1,5 +1,5 @@
 {
-"count": 1458,
+"count": 1460,
 "data": [
     {
         "name": "1001 Fonts",
@@ -171,6 +171,23 @@
             "Newsletter"
         ],
         "url": "https://a11yweekly.com/"
+    },
+    {
+        "name": "A7s",
+        "description": "Lightweight (<2 KB) Rust + ClickHouse web analytics for the AI agent era, separating human visitors from AI crawlers with revenue attribution, GSC SEO radars, and a 41-tool MCP server.",
+        "categories": [
+            "Analytics",
+            "AI",
+            "SEO"
+        ],
+        "url": "https://a7s.ai",
+        "keywords": [
+            "analytics",
+            "ai crawlers",
+            "mcp",
+            "seo",
+            "revenue attribution"
+        ]
     },
     {
         "name": "aaask",
@@ -10464,6 +10481,22 @@
             "Marketing"
         ],
         "url": "https://www.mailgun.com/"
+    },
+    {
+        "name": "Mailtrap",
+        "description": "Email API and SMTP for transactional and bulk email, with official SDKs, webhooks, email logs and inbound email.",
+        "categories": [
+            "Email"
+        ],
+        "url": "https://mailtrap.io/",
+        "keywords": [
+            "email api",
+            "smtp",
+            "transactional email",
+            "bulk email",
+            "webhooks",
+            "sdk"
+        ]
     },
     {
         "name": "MailVeri",
