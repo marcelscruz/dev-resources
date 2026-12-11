@@ -512,6 +512,14 @@ export const resources: Resource[] = [
         url: 'https://simpleanalytics.com/',
     },
     {
+        name: 'Simple But How',
+        description:
+            'Ad-free typography reference and web toolkit featuring open-licence alternatives to 112 commercial typefaces with glyph specimens, live CSS font testers, and a 1,011-symbol Unicode/HTML/CSS copy table.',
+        categories: ['Font', 'Design', 'Tooling'],
+        url: 'https://www.simplebuthow.com/',
+        keywords: ['fonts', 'typography', 'open source fonts', 'unicode', 'css'],
+    },
+    {
         name: 'Simple Icons',
         description: '1493 Free SVG icons for popular brands.',
         categories: ['Icon'],
