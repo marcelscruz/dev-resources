@@ -66,6 +66,14 @@ export const resources: Resource[] = [
         keywords: ['AI Interview Assistance', 'Assessments', 'AI'],
     },
     {
+        name: 'NeoMundi',
+        description:
+            'Measure AI behavior during instrumented runs and generate verifiable evidence for technical reviews and audits.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://neomundi.io/',
+        keywords: ['llm observability', 'ai measurement', 'evidence packs', 'ai governance'],
+    },
+    {
         name: 'NerdKit',
         description:
             'Zero-upload browser developer tools for inspecting Parquet files, visualizing PostgreSQL EXPLAIN plans, redacting HAR secrets, and debugging JWT/WebAuthn payloads locally.',
