@@ -592,6 +592,14 @@ export const resources: Resource[] = [
         keywords: ['postgresql', 'backup', 'recovery', 'restore testing', 'database'],
     },
     {
+        name: 'Rubk',
+        description:
+            'Use one API key to call language models through OpenAI-compatible or Gemini endpoints and check per-model prices in a public catalog.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://rubk.ai',
+        keywords: ['llm', 'api gateway', 'openai-compatible', 'gemini'],
+    },
+    {
         name: 'RubyMine',
         description:
             'The Ruby and Rails IDE with first-class support for Ruby and Rails, JavaScript and CoffeeScript, ERB and HAML, CSS, Sass and Less, and more.',
