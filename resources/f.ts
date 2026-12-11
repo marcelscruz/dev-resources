@@ -509,6 +509,14 @@ export const resources: Resource[] = [
         url: 'https://www.framer.com',
     },
     {
+        name: 'FrameSprite',
+        description:
+            'Create 2D game sprites with AI or animate one character image. Export transparent PNG frames, GIFs, or sprite sheets for Unity, Godot, and Cocos.',
+        categories: ['AI', 'Animation', 'Image'],
+        url: 'https://www.framesprite.com/',
+        keywords: ['sprite', '2d game', 'sprite sheet', 'animation', 'pixel art', 'unity', 'godot'],
+    },
+    {
         name: 'Free Faces',
         description:
             'This website is a curated collection of typefaces that are available under a variety of free licences somewhere on the interwebs.',
