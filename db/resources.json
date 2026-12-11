@@ -1,5 +1,5 @@
 {
-"count": 1462,
+"count": 1463,
 "data": [
     {
         "name": "1001 Fonts",
@@ -17459,6 +17459,14 @@
             "ads tracking",
             "google analytics"
         ]
+    },
+    {
+        "name": "Trackr",
+        "description": "Our Mac activity tracker shows local active/idle history from keyboard and pointer activity. No screenshots or typed-content capture. Requires macOS 11+.",
+        "categories": [
+            "Productivity"
+        ],
+        "url": "https://trackr.bar/"
     },
     {
         "name": "Trails",
