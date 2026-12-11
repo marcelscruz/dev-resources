@@ -107,6 +107,14 @@ export const resources: Resource[] = [
         url: 'https://hatchful.shopify.com/',
     },
     {
+        name: 'Health Vietnam AI & Medical API',
+        description:
+            'Free, zero-auth multilingual medical search API, knowledge graph, remote MCP server, A2A v1.0 agent, and 16 stateless clinical calculators across 8 languages.',
+        categories: ['AI', 'API Building'],
+        url: 'https://healthvietnam.com/en/ai-agent',
+        keywords: ['medical api', 'health api', 'mcp server', 'a2a', 'clinical calculators', 'openapi'],
+    },
+    {
         name: 'Hemingway App',
         description:
             'Hemingway App makes your writing bold and clear. The app highlights lengthy, complex sentences and common errors.',
