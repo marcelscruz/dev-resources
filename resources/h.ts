@@ -309,6 +309,14 @@ export const resources: Resource[] = [
         url: 'https://htmlreference.io/',
     },
     {
+        name: 'HTML Viewer',
+        description:
+            'Preview HTML in the browser. Paste HTML code or open an .html file and see the rendered page side by side with syntax-highlighted source code.',
+        categories: ['Editor', 'Tooling'],
+        url: 'https://htmlviewer.tools/',
+        keywords: ['html', 'html preview', 'html viewer', 'live preview', 'online editor'],
+    },
+    {
         name: 'HTML5 Accessibility',
         description: 'Get the current accessibility support status of HTML5 features across major browsers',
         categories: ['Accessibility'],
