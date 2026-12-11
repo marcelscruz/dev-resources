@@ -528,6 +528,27 @@ export const resources: Resource[] = [
         keywords: ['api gateway', 'llm api', 'claude code', 'codex', 'gemini cli', 'ai coding'],
     },
     {
+        name: 'Code Specimen',
+        description:
+            'Free browser extension for Chrome and Firefox. Hover over any element to see and copy its font, colours, spacing and CSS. No account, no tracking.',
+        categories: ['Browser'],
+        url: 'https://codespecimen.com/',
+        keywords: [
+            'browser extension',
+            'css inspector',
+            'font finder',
+            'color picker',
+            'eyedropper',
+            'typography',
+            'color palette',
+            'contrast checker',
+            'design tokens',
+            'tailwind css',
+            'web design',
+            'devtools alternative',
+        ],
+    },
+    {
         name: 'Code to go',
         description: 'Javascript code to go: Find updated snippets for common JavaScript use cases.',
         categories: ['Code Snippet', 'Programming'],
