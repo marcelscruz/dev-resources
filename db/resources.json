@@ -1,5 +1,5 @@
 {
-"count": 1468,
+"count": 1469,
 "data": [
     {
         "name": "1001 Fonts",
@@ -11402,6 +11402,21 @@
             "AI Interview Assistance",
             "Assessments",
             "AI"
+        ]
+    },
+    {
+        "name": "NeoMundi",
+        "description": "Measure AI behavior during instrumented runs and generate verifiable evidence for technical reviews and audits.",
+        "categories": [
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://neomundi.io/",
+        "keywords": [
+            "llm observability",
+            "ai measurement",
+            "evidence packs",
+            "ai governance"
         ]
     },
     {
