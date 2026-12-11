@@ -200,6 +200,27 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'EU B2B Compliance',
+        description:
+            'Deterministic EU/FR 2026 B2B compliance API, Remote MCP & A2A agent: 1-call Supplier KYB (INSEE + VIES Art. 138 + IBAN) and Factur-X PDF/A-3 EN 16931 audits.',
+        categories: ['API Building', 'Legal', 'Tooling'],
+        url: 'https://compliance.bltech.tech',
+        keywords: [
+            'factur-x',
+            'en16931',
+            'eu vat',
+            'vies',
+            'siren',
+            'siret',
+            'insee',
+            'iban',
+            'kyb',
+            'e-invoicing',
+            'mcp server',
+            'a2a',
+        ],
+    },
+    {
         name: 'EveryInfra',
         description:
             'One API key for structured data from 90 platforms (RedNote, Douyin, TikTok, Amazon and more), web search and CAPTCHA solving via REST, MCP or SDK.',
