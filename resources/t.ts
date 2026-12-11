@@ -538,6 +538,13 @@ export const resources: Resource[] = [
         keywords: ['website tracking', 'conversion tracking', 'ads tracking', 'google analytics'],
     },
     {
+        name: 'Trackr',
+        description:
+            'Our Mac activity tracker shows local active/idle history from keyboard and pointer activity. No screenshots or typed-content capture. Requires macOS 11+.',
+        categories: ['Productivity'],
+        url: 'https://trackr.bar/',
+    },
+    {
         name: 'Trails',
         description: 'The easiest way to document your process',
         categories: ['Documentation', 'Productivity', 'AI'],
