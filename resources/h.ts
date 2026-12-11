@@ -366,6 +366,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'writing', 'human', 'text'],
     },
     {
+        name: 'HyperFrames',
+        description:
+            'Open-source video framework: write videos as HTML, CSS and JavaScript and render them to MP4 from a CLI or an AI coding agent.',
+        categories: ['Video', 'Animation', 'Open Source'],
+        url: 'https://hyperframes.heygen.com',
+        keywords: ['video', 'html to video', 'mp4', 'animation', 'gsap', 'cli', 'ai agents', 'claude code'],
+    },
+    {
         name: 'Hypertune',
         description:
             'Type-safe feature flags, A/B testing, analytics and app configuration, with Git-style version control and local, synchronous, in-memory flag evaluation.',
