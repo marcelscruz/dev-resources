@@ -721,6 +721,14 @@ export const resources: Resource[] = [
         keywords: ['coding agent', 'developer tool', 'rust', 'cli', 'tui', 'open source'],
     },
     {
+        name: 'Tweenslop Maker',
+        description:
+            'Free browser Canvas and Web Audio studio for making looping GIFs, short MP4 promo clips, sticker animations, and CC0 WAV beat loops with no login.',
+        categories: ['Animation', 'Video', 'Audio'],
+        url: 'https://tweenslopmaker.com',
+        keywords: ['gif maker', 'canvas animation', 'web audio', 'video loops', 'wav beats', 'browser tool'],
+    },
+    {
         name: 'Tweet Detective',
         description:
             'Discover the power of AI detection on Twitter. Our tool uses advanced algorithms to analyze and reveal AI-generated content',
