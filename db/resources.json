@@ -1,5 +1,5 @@
 {
-"count": 1461,
+"count": 1462,
 "data": [
     {
         "name": "1001 Fonts",
@@ -8307,6 +8307,22 @@
             "Cheatsheet"
         ],
         "url": "https://htmlreference.io/"
+    },
+    {
+        "name": "HTML Viewer",
+        "description": "Preview HTML in the browser. Paste HTML code or open an .html file and see the rendered page side by side with syntax-highlighted source code.",
+        "categories": [
+            "Editor",
+            "Tooling"
+        ],
+        "url": "https://htmlviewer.tools/",
+        "keywords": [
+            "html",
+            "html preview",
+            "html viewer",
+            "live preview",
+            "online editor"
+        ]
     },
     {
         "name": "HTML5 Accessibility",
