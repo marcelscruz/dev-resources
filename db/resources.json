@@ -1,5 +1,5 @@
 {
-"count": 1463,
+"count": 1465,
 "data": [
     {
         "name": "1001 Fonts",
@@ -3385,6 +3385,28 @@
             "codex",
             "gemini cli",
             "ai coding"
+        ]
+    },
+    {
+        "name": "Code Specimen",
+        "description": "Free browser extension for Chrome and Firefox. Hover over any element to see and copy its font, colours, spacing and CSS. No account, no tracking.",
+        "categories": [
+            "Browser"
+        ],
+        "url": "https://codespecimen.com/",
+        "keywords": [
+            "browser extension",
+            "css inspector",
+            "font finder",
+            "color picker",
+            "eyedropper",
+            "typography",
+            "color palette",
+            "contrast checker",
+            "design tokens",
+            "tailwind css",
+            "web design",
+            "devtools alternative"
         ]
     },
     {
@@ -17286,6 +17308,21 @@
             "Extension"
         ],
         "url": "https://toastlog.com/"
+    },
+    {
+        "name": "TokenBar",
+        "description": "Our Mac menu bar app shows supported AI usage signals, reset times and coding-agent activity. Coverage varies by provider; cost estimates are not invoices.",
+        "categories": [
+            "Tooling"
+        ],
+        "url": "https://tokenbar.site/",
+        "keywords": [
+            "macOS",
+            "AI usage",
+            "coding agents",
+            "menu bar",
+            "token usage"
+        ]
     },
     {
         "name": "TokenCalc AI",
