@@ -830,4 +830,3 @@ export const resources: Resource[] = [
         ],
     },
 ]
-
