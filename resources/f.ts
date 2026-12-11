@@ -101,14 +101,7 @@ export const resources: Resource[] = [
             'FilesOkay is a free online toolkit to convert, compress and edit files, with a Cloud workspace, REST API and MCP server for bigger workloads.',
         categories: ['Productivity', 'Tooling', 'Video'],
         url: 'https://filesokay.com/en',
-        keywords: [
-            'file conversion',
-            'file compression',
-            'pdf',
-            'video compression',
-            'rest api',
-            'mcp server',
-        ],
+        keywords: ['file conversion', 'file compression', 'pdf', 'video compression', 'rest api', 'mcp server'],
     },
     {
         name: 'FinetuneFast',
