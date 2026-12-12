@@ -10,6 +10,14 @@ export const resources: Resource[] = [
         keywords: ['file manager', 'image browser', 'color filter', 'designer tool', 'design file organization'],
     },
     {
+        name: 'EarlyStageStartups.com',
+        description:
+            "Join a startup while it's still early. EarlyStageStartups.com lists open jobs at pre-seed, seed, and Series A startups.",
+        categories: ['Job'],
+        url: 'https://earlystagestartups.com',
+        keywords: ['jobs', 'startups', 'careers', 'recruiting'],
+    },
+    {
         name: 'EASEOUT',
         description:
             'Coding tutorials about CSS, HTML, JavaScript, and articles about design creativity & modern web development technology.',
