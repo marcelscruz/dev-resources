@@ -237,6 +237,14 @@ export const resources: Resource[] = [
         keywords: ['tailwind', 'ui components', 'ui kits', 'icon'],
     },
     {
+        name: 'Flownato',
+        description:
+            'See how real mobile apps like Swiggy, BookMyShow and Cleartrip handle onboarding, checkout and search, one screen at a time.',
+        categories: ['Inspiration'],
+        url: 'https://www.flownato.com',
+        keywords: ['design', 'ui', 'ux', 'mobile app design', 'user flows', 'app screenshots', 'figma', 'mcp'],
+    },
+    {
         name: 'Fluid UI',
         description:
             'Free lifetime account. Simple to learn, quick to master. Design interactive prototypes for Android, iOS, web and desktop in minutes.',
