@@ -526,6 +526,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'API.market',
+        description:
+            'Marketplace to find, test and subscribe to 2,400+ APIs and AI models with one key, plus an MCP gateway that gives AI agents the catalog.',
+        categories: ['API Building', 'AI'],
+        url: 'https://api.market',
+        keywords: ['api marketplace', 'apis', 'ai models', 'mcp', 'api key', 'rapidapi alternative'],
+    },
+    {
         name: 'APIClaw',
         description:
             'OpenAI-compatible API gateway for coding agents: one key for Claude, GPT, DeepSeek, Qwen, Kimi and GLM on flat monthly plans, no per-token billing.',
