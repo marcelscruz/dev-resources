@@ -330,6 +330,14 @@ export const resources: Resource[] = [
         url: 'https://www.remove.bg/',
     },
     {
+        name: 'RemoveZero',
+        description:
+            'Server-side AI background removal API and free web editor with e-commerce/ID presets, edge defringe, 2D EDT sticker outlines, and 4x6 print sheets.',
+        categories: ['Image', 'AI', 'API Building'],
+        url: 'https://removezero.com',
+        keywords: ['background removal', 'image processing', 'cutout', 'ecommerce', 'api'],
+    },
+    {
         name: 'Render',
         description:
             'Render is a unified platform to build and run all your apps and websites with free SSL, global CDN, private networks and auto deploys from Git.',
