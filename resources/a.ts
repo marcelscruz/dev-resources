@@ -728,9 +728,9 @@ export const resources: Resource[] = [
     {
         name: 'AutoCat Developer Tools',
         description:
-            'Developer-only view of the AutoCat tool set: eleven single-file browser tools for the work of building and debugging software — JSON formatter and validator, regex tester, JWT decoder, Base64 and URL encoder, five-field cron parser, CSV to JSON converter, SQL formatter, UUID and SHA hash tool, Unix timestamp converter, text diff checker and Markdown preview. Each tool is one HTML file that runs in the tab and uploads nothing; no account, no usage limit, and every page states its own limits.',
+            'Thirty-two browser tools for building and debugging software: JSON, regex, JWT, cron, SQL, diff, contrast and PDF. Each is one HTML file, nothing uploaded.',
         categories: ['Tooling', 'Productivity', 'Open Source'],
-        url: 'https://autocatsol.com/dev-tools/',
+        url: 'https://autocatsol.com/dev/',
         keywords: [
             'json formatter',
             'regex tester',
@@ -740,6 +740,10 @@ export const resources: Resource[] = [
             'sql formatter',
             'unix timestamp',
             'diff checker',
+            'color contrast',
+            'pdf merge',
+            'uuid generator',
+            'base64 encoder',
         ],
     },
     {
