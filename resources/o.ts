@@ -318,6 +318,14 @@ export const resources: Resource[] = [
         keywords: ['gitHub', 'osint', 'open source', 'repo search'],
     },
     {
+        name: 'OursMeme',
+        description:
+            'Perpetual futures data, OpenAPI 3.1, and hosted MCP endpoints for BTC, ETH, and 24/7 Gold on BNB Chain Testnet with 0-Fee or Low-Fee market modes.',
+        categories: ['AI', 'Blockchain', 'Web3'],
+        url: 'https://ours.meme/',
+        keywords: ['mcp', 'perp dex', 'bnb chain', 'openapi', 'ai agents'],
+    },
+    {
         name: 'Out Plane',
         description:
             'A cloud for AI coding agents and the apps they build: free Hangars for agents, app hosting in Germany, managed PostgreSQL and S3 compatible buckets.',
