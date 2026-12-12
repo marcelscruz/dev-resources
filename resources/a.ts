@@ -410,6 +410,14 @@ export const resources: Resource[] = [
         keywords: ['icons', 'svg icons', 'open source icons'],
     },
     {
+        name: 'AllRatesToday',
+        description:
+            'Exchange rate API with official central bank and tax authority rates, historical data, SDKs and an MCP server for AI agents.',
+        categories: ['API Building'],
+        url: 'https://allratestoday.com/',
+        keywords: ['exchange rates', 'currency api', 'central bank rates', 'forex', 'mcp'],
+    },
+    {
         name: 'ally.js',
         description:
             'JavaScript library to help modern web applications with accessibility concerns by making accessibility simpler.',
