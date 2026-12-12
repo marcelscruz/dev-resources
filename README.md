@@ -2402,6 +2402,7 @@
 ### <a name="scraping">Scraping</a>
 | &nbsp;&nbsp;&nbsp;&nbsp; | Name | Description | Keywords |
 |---|---|---|---|
+ <img src="https://www.google.com/s2/favicons?domain=https://amzdownloader.com/&sz=128" width="16" /> | [AMZ Downloader](https://amzdownloader.com/) | Add Amazon listing images, grouped variant images, and videos to developer workflows through REST extraction jobs and hosted MCP. | amazon, product media, image extraction, rest api, mcp |
  <img src="https://www.google.com/s2/favicons?domain=https://webscraper.apexflowlabs.com&sz=128" width="16" /> | [Apex Flow Web Scraper](https://webscraper.apexflowlabs.com) | Firecrawl-compatible web scraping API and MCP server: scrape pages to clean Markdown, crawl and map sites, search the web with page content and track page changes. | web scraping, scraping api, crawler, markdown, mcp, firecrawl, ai agents, rag |
  <img src="https://www.google.com/s2/favicons?domain=https://www.browsersolver.com/&sz=128" width="16" /> | [BrowserSolver](https://www.browsersolver.com/) | Web unlocker API that fetches pages behind Cloudflare and DataDome, with JS rendering, crawling and screenshots. | web unlocker, anti-bot, cloudflare, headless browser, web scraping api |
  <img src="https://www.google.com/s2/favicons?domain=https://www.crawlraven.com/&sz=128" width="16" /> | [CrawlRaven](https://www.crawlraven.com/) | Professional SEO audits with 200+ checks and prioritized fixes | marketing, seo audit, technical seo, site crawler |

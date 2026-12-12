@@ -1,5 +1,5 @@
 {
-"count": 1471,
+"count": 1472,
 "data": [
     {
         "name": "1001 Fonts",
@@ -917,6 +917,21 @@
             "wordpress",
             "plugins",
             "accessibility"
+        ]
+    },
+    {
+        "name": "AMZ Downloader",
+        "description": "Add Amazon listing images, grouped variant images, and videos to developer workflows through REST extraction jobs and hosted MCP.",
+        "categories": [
+            "Scraping"
+        ],
+        "url": "https://amzdownloader.com/",
+        "keywords": [
+            "amazon",
+            "product media",
+            "image extraction",
+            "rest api",
+            "mcp"
         ]
     },
     {
