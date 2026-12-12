@@ -424,6 +424,14 @@ export const resources: Resource[] = [
         keywords: ['woocommerce', 'wordpress', 'plugins', 'accessibility'],
     },
     {
+        name: 'AMZ Downloader',
+        description:
+            'Add Amazon listing images, grouped variant images, and videos to developer workflows through REST extraction jobs and hosted MCP.',
+        categories: ['Scraping'],
+        url: 'https://amzdownloader.com/',
+        keywords: ['amazon', 'product media', 'image extraction', 'rest api', 'mcp'],
+    },
+    {
         name: 'Angular DevTools',
         description:
             'Angular DevTools extends Chrome DevTools adding Angular specific debugging and profiling capabilities. You can use Angular DevTools to understand the structure of your application and preview the state of the directive and the component instances. To get insights into the execution of the application, you can use the profiler tab, which shows you the individual change detection cycles, what triggered them, and how much time Angular spent in them.',
