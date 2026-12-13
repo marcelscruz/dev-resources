@@ -1550,6 +1550,23 @@ export const resources: Resource[] = [
         url: 'https://js.cytoscape.org/',
     },
     {
+        name: 'CZC Tools',
+        description:
+            '15 free browser-local developer, image, and PDF tools: JSON tree/JSONPath, unified diff, SVG/PNG QR, multi-size ICO, EXIF strip, and PDF utilities. No signup.',
+        categories: ['Tooling', 'Productivity'],
+        url: 'https://czcai.cc/tools/en/',
+        keywords: [
+            'developer tools',
+            'json formatter',
+            'text diff',
+            'qr generator',
+            'pdf tools',
+            'image tools',
+            'privacy',
+            'browser utilities',
+        ],
+    },
+    {
         name: 'Código ao Ponto',
         description:
             'Free browser-based developer tools with no signup: Brazilian test data generators and validators (CPF, CNPJ, RG, CNH), JWT, hash, Base64, UUID and JSON tools.',
