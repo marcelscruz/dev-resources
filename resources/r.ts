@@ -549,6 +549,14 @@ export const resources: Resource[] = [
         url: 'https://www.jetbrains.com/rider/',
     },
     {
+        name: 'Rival Ads',
+        description:
+            'Tracks competitor ads across Meta, Google, TikTok and LinkedIn, archives every creative, and diffs weekly changes with an AI strategy read.',
+        categories: ['Marketing'],
+        url: 'https://rivalads.io',
+        keywords: ['competitor ads', 'ad intelligence', 'ad spy', 'Meta ads', 'Google ads'],
+    },
+    {
         name: 'Rixl',
         description:
             'Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs.',
