@@ -1,5 +1,5 @@
 {
-"count": 1477,
+"count": 1478,
 "data": [
     {
         "name": "1001 Fonts",
@@ -15857,6 +15857,24 @@
             "automatic draft",
             "autoamtic label",
             "smart inbox"
+        ]
+    },
+    {
+        "name": "Slashtype",
+        "description": "Native Swift macOS menu-bar text expander with multi-Mac cloud snippet sync and one-click import from TextExpander, Alfred, Espanso, and Raycast.",
+        "categories": [
+            "Productivity",
+            "Tooling"
+        ],
+        "url": "https://slashtype.co",
+        "keywords": [
+            "macos",
+            "text expander",
+            "snippets",
+            "productivity",
+            "alfred",
+            "raycast",
+            "espanso"
         ]
     },
     {
