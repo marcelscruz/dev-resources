@@ -1378,7 +1378,7 @@ export const resources: Resource[] = [
     {
         name: 'Cripay',
         description:
-            'Non-custodial crypto payment API for developers: accept USDT, USDC and BTC on 9 networks with a REST API, checkout or payment links, paid to your wallet.',
+            'Crypto payment API for developers: accept USDT, USDC and BTC on 9 networks with a REST API, checkout or payment links, paid to your wallet.',
         categories: ['Web3', 'Blockchain'],
         url: 'https://cripay.app',
         keywords: [
