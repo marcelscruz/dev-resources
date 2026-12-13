@@ -1,5 +1,5 @@
 {
-"count": 1480,
+"count": 1481,
 "data": [
     {
         "name": "1001 Fonts",
@@ -13783,6 +13783,24 @@
         "keywords": [
             "random color",
             "color generator"
+        ]
+    },
+    {
+        "name": "RandomPalette",
+        "description": "Free browser-local 2-10 color palette generator with WCAG contrast, image color picker, and CSS/Tailwind v4 OKLCH export.",
+        "categories": [
+            "Color",
+            "Design",
+            "Accessibility"
+        ],
+        "url": "https://randompalette.com/",
+        "keywords": [
+            "color palette",
+            "tailwind",
+            "oklch",
+            "wcag",
+            "css",
+            "contrast"
         ]
     },
     {
