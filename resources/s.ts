@@ -1252,6 +1252,14 @@ export const resources: Resource[] = [
         url: 'https://www.svgbackgrounds.com/',
     },
     {
+        name: 'SVG Design Factory',
+        description:
+            'Free commercial-use SVG and DXF cut files, 3D icons, 300 DPI transparent PNGs, and 25+ browser-based SVG pre-flight tools with zero signup.',
+        categories: ['Icon', 'Illustration', 'Design'],
+        url: 'https://svgdesignfactory.com/',
+        keywords: ['svg', 'dxf', 'icons', '3d icons', 'vector', 'illustrations', 'cricut'],
+    },
+    {
         name: 'SVG Repo',
         description:
             'Search, explore and edit the best-fitting free icons or vectors for your projects using a wide variety vector library.',
