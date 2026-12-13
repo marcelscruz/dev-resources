@@ -1161,6 +1161,22 @@ export const resources: Resource[] = [
         url: 'https://www.sublimetext.com/',
     },
     {
+        name: 'SubmitMyStartup',
+        description:
+            'An MCP server, planner and API that find where to submit your startup: free startup directories, launch sites and Product Hunt alternatives.',
+        categories: ['Startup'],
+        url: 'https://submitmystartup.com/',
+        keywords: [
+            'mcp server',
+            'startup directories',
+            'launch directories',
+            'product hunt alternatives',
+            'saas directories',
+            'submit your startup',
+            'ai tools for founders',
+        ],
+    },
+    {
         name: 'Supabase',
         description:
             'Create a backend in less than 2 minutes. Start your project with a Postgres Database, Authentication, instant APIs, and realtime subscriptions.',
