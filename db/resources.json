@@ -1,5 +1,5 @@
 {
-"count": 1482,
+"count": 1483,
 "data": [
     {
         "name": "1001 Fonts",
@@ -3970,6 +3970,26 @@
             "Color"
         ],
         "url": "https://colormind.io/"
+    },
+    {
+        "name": "ColorQueue",
+        "description": "Free zero-signup browser color studio with 183+ tools: palette generator, WCAG + APCA contrast checker with OKLCH Auto-Fix, 4K gradients, and WebGPU shaders.",
+        "categories": [
+            "Color",
+            "Accessibility",
+            "Design"
+        ],
+        "url": "https://colorqueue.com/",
+        "keywords": [
+            "color",
+            "palette",
+            "oklch",
+            "apca",
+            "wcag",
+            "contrast",
+            "gradients",
+            "shaders"
+        ]
     },
     {
         "name": "colors.lol",
