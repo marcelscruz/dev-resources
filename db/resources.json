@@ -1,5 +1,5 @@
 {
-"count": 1476,
+"count": 1477,
 "data": [
     {
         "name": "1001 Fonts",
@@ -16558,6 +16558,23 @@
             "Programming"
         ],
         "url": "https://www.sublimetext.com/"
+    },
+    {
+        "name": "SubmitMyStartup",
+        "description": "An MCP server, planner and API that find where to submit your startup: free startup directories, launch sites and Product Hunt alternatives.",
+        "categories": [
+            "Startup"
+        ],
+        "url": "https://submitmystartup.com/",
+        "keywords": [
+            "mcp server",
+            "startup directories",
+            "launch directories",
+            "product hunt alternatives",
+            "saas directories",
+            "submit your startup",
+            "ai tools for founders"
+        ]
     },
     {
         "name": "Supabase",
