@@ -806,6 +806,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Fruit AI Relay',
+        description:
+            'AI model API relay for developers in mainland China: one key for Claude, GPT, Gemini and DeepSeek, with OpenAI- and Anthropic-compatible endpoints and pay-per-token billing.',
+        categories: ['AI', 'API Building'],
+        url: 'https://www.cscxigua.com/',
+        keywords: ['api', 'llm', 'claude', 'gpt', 'gemini', 'deepseek', 'openai compatible', 'anthropic', 'relay', 'proxy'],
+    },
+    {
         name: 'Frontendor',
         description:
             'Reusable HTML templates and blocks to help you build beautiful and professional landing pages quickly and easily by COPY-PASTE.',
