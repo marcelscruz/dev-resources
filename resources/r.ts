@@ -43,6 +43,14 @@ export const resources: Resource[] = [
         keywords: ['random color', 'color generator'],
     },
     {
+        name: 'RandomPalette',
+        description:
+            'Free browser-local 2-10 color palette generator with WCAG contrast, image color picker, and CSS/Tailwind v4 OKLCH export.',
+        categories: ['Color', 'Design', 'Accessibility'],
+        url: 'https://randompalette.com/',
+        keywords: ['color palette', 'tailwind', 'oklch', 'wcag', 'css', 'contrast'],
+    },
+    {
         name: 'RankWizard',
         description:
             'RankWizard is a programmatic SEO writer that writes your content for you. All you need is keywords and we will deliver your content in minutes.',
