@@ -272,6 +272,14 @@ export const resources: Resource[] = [
         url: 'https://explainshell.com/',
     },
     {
+        name: 'ExploitFirst',
+        description:
+            'Vulnerability intelligence directory and SBOM scanner indexing 420k+ CVEs with CISA KEV status, FIRST EPSS scores, OSV fixes, CI/CD CLI and MCP server.',
+        categories: ['Security', 'Tooling', 'AI'],
+        url: 'https://cve.novaerp.vn',
+        keywords: ['cve', 'cisa kev', 'epss', 'sbom', 'osv', 'vulnerability scanner', 'devsecops', 'mcp server'],
+    },
+    {
         name: 'ExtendsClass',
         description:
             'Test realistic data generator supports JSON, CSV, SQL, and XML formats, along with an API mocking tool.',
