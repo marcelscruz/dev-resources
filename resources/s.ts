@@ -697,6 +697,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Slashtype',
+        description:
+            'Native Swift macOS menu-bar text expander with multi-Mac cloud snippet sync and one-click import from TextExpander, Alfred, Espanso, and Raycast.',
+        categories: ['Productivity', 'Tooling'],
+        url: 'https://slashtype.co',
+        keywords: ['macos', 'text expander', 'snippets', 'productivity', 'alfred', 'raycast', 'espanso'],
+    },
+    {
         name: 'Slate',
         description: 'Automation platform for SEO, Web and Content Teams',
         categories: ['Marketing', 'SEO', 'AI'],
