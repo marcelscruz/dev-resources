@@ -1,5 +1,5 @@
 {
-"count": 1475,
+"count": 1476,
 "data": [
     {
         "name": "1001 Fonts",
@@ -14563,6 +14563,21 @@
             "Programming"
         ],
         "url": "https://www.jetbrains.com/rider/"
+    },
+    {
+        "name": "Rival Ads",
+        "description": "Tracks competitor ads across Meta, Google, TikTok and LinkedIn, archives every creative, and diffs weekly changes with an AI strategy read.",
+        "categories": [
+            "Marketing"
+        ],
+        "url": "https://rivalads.io",
+        "keywords": [
+            "competitor ads",
+            "ad intelligence",
+            "ad spy",
+            "Meta ads",
+            "Google ads"
+        ]
     },
     {
         "name": "Rixl",
