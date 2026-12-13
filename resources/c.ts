@@ -964,6 +964,14 @@ export const resources: Resource[] = [
         url: 'https://colormind.io/',
     },
     {
+        name: 'ColorQueue',
+        description:
+            'Free zero-signup browser color studio with 183+ tools: palette generator, WCAG + APCA contrast checker with OKLCH Auto-Fix, 4K gradients, and WebGPU shaders.',
+        categories: ['Color', 'Accessibility', 'Design'],
+        url: 'https://colorqueue.com/',
+        keywords: ['color', 'palette', 'oklch', 'apca', 'wcag', 'contrast', 'gradients', 'shaders'],
+    },
+    {
         name: 'colors.lol',
         description: 'A fun way to discover interesting color combinations.',
         categories: ['Color'],
