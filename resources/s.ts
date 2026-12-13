@@ -442,6 +442,14 @@ export const resources: Resource[] = [
         url: 'https://shipped.club',
     },
     {
+        name: 'ShipReady Metrics',
+        description:
+            'Read-only readiness scanner that checks AI-built and vibe-coded apps for security and vulnerability gaps and ranks the top fixes to make next.',
+        categories: ['Security', 'AI'],
+        url: 'https://shipreadymetrics.com',
+        keywords: ['security', 'vulnerability', 'code-scanning', 'devsecops', 'readiness'],
+    },
+    {
         name: 'Shipvela',
         description:
             'Host static websites and React/Vite frontends from GitHub or the CLI, with custom domains and managed HTTPS.',
