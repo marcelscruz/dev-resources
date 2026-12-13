@@ -815,6 +815,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Typescriptz',
+        description:
+            'Free browser-based technical SEO diagnostics: Google SERP pixel previewer, robots.txt & AI crawler tester, JSON-LD validator, and sitemap checker.',
+        categories: ['SEO', 'Tooling', 'Performance'],
+        url: 'https://typescriptz.com',
+        keywords: ['seo', 'robots.txt', 'json-ld', 'schema', 'serp', 'sitemap', 'developer tools'],
+    },
+    {
         name: 'Typing Words GIF',
         description: 'Free online typing text GIF maker — type words and export animated GIF, no login.',
         categories: ['Image'],
