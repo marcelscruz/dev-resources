@@ -1555,7 +1555,16 @@ export const resources: Resource[] = [
             '15 free browser-local developer, image, and PDF tools: JSON tree/JSONPath, unified diff, SVG/PNG QR, multi-size ICO, EXIF strip, and PDF utilities. No signup.',
         categories: ['Tooling', 'Productivity'],
         url: 'https://czcai.cc/tools/en/',
-        keywords: ['developer tools', 'json formatter', 'text diff', 'qr generator', 'pdf tools', 'image tools', 'privacy', 'browser utilities'],
+        keywords: [
+            'developer tools',
+            'json formatter',
+            'text diff',
+            'qr generator',
+            'pdf tools',
+            'image tools',
+            'privacy',
+            'browser utilities',
+        ],
     },
     {
         name: 'Código ao Ponto',
