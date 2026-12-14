@@ -1,5 +1,5 @@
 {
-"count": 1488,
+"count": 1485,
 "data": [
     {
         "name": "1001 Fonts",
@@ -1716,25 +1716,6 @@
             "Funding Application Tool",
             "Automated Document Generation",
             "Tender Consulting Services"
-        ]
-    },
-    {
-        "name": "barcodegen.net",
-        "description": "Free online barcode generator and image API for 35 symbologies: Code 128, EAN-13, UPC-A, QR Code, Data Matrix, PDF417. No API key, signup or watermark.",
-        "categories": [
-            "API Building",
-            "Image",
-            "Tooling"
-        ],
-        "url": "https://www.barcodegen.net/",
-        "keywords": [
-            "barcode",
-            "qr code",
-            "ean-13",
-            "upc-a",
-            "code 128",
-            "image api",
-            "svg"
         ]
     },
     {
@@ -10942,23 +10923,6 @@
         "url": "https://github.com/themeselection/materio-mui-react-nextjs-admin-template-free"
     },
     {
-        "name": "Materix",
-        "description": "Curated directory of AI tools for game developers, organized by task, asset type and engine, with guides and practical workflows.",
-        "categories": [
-            "AI",
-            "Learn",
-            "Tooling"
-        ],
-        "url": "https://materix.org/",
-        "keywords": [
-            "game development",
-            "ai tools directory",
-            "unity",
-            "godot",
-            "unreal"
-        ]
-    },
-    {
         "name": "Matomo",
         "description": "Matomo",
         "categories": [
@@ -16817,25 +16781,6 @@
             "Image"
         ],
         "url": "https://www.svgbackgrounds.com/"
-    },
-    {
-        "name": "SVG Design Factory",
-        "description": "Free commercial-use SVG and DXF cut files, 3D icons, 300 DPI transparent PNGs, and 25+ browser-based SVG pre-flight tools with zero signup.",
-        "categories": [
-            "Icon",
-            "Illustration",
-            "Design"
-        ],
-        "url": "https://svgdesignfactory.com/",
-        "keywords": [
-            "svg",
-            "dxf",
-            "icons",
-            "3d icons",
-            "vector",
-            "illustrations",
-            "cricut"
-        ]
     },
     {
         "name": "SVG Repo",
