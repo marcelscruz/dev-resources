@@ -9,6 +9,14 @@ export const resources: Resource[] = [
         url: 'https://www.xda-developers.com/',
     },
     {
+        name: 'XFeedAPI',
+        description:
+            'Read public X (Twitter) list timelines, search posts, and fetch up to 50 posts by ID per request via REST or a hosted MCP server.',
+        categories: ['Social Media', 'Tooling'],
+        url: 'https://xfeedapi.com/',
+        keywords: ['twitter api', 'x lists', 'batch lookup', 'mcp'],
+    },
+    {
         name: 'XiuRouter',
         description:
             'One API for GPT, Claude, and Gemini with native protocol routes, scoped keys, usage records, and transparent usage-based pricing.',
