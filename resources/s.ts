@@ -166,6 +166,14 @@ export const resources: Resource[] = [
         url: 'https://searchatlas.com',
     },
     {
+        name: 'SeedTopic',
+        description:
+            'Self-serve Reddit marketing platform and OpenAPI 3.1 Customer REST API (/api/client/v1) for subreddit rule pre-checks, free brand Reddit diagnosis, scheduled posting, comments, OP replies, logged-out verification, and 48h–30d retention auto-refunds.',
+        categories: ['Marketing', 'Social Media', 'API Building'],
+        url: 'https://seedtopic.com/en/home',
+        keywords: ['reddit api', 'reddit marketing', 'openapi', 'rest api', 'subreddit rules'],
+    },
+    {
         name: 'seenode',
         description: 'Developer cloud for full-stack apps',
         categories: ['Hosting', 'Cloud Computing', 'Tooling'],
