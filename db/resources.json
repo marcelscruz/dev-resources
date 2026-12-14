@@ -1,5 +1,5 @@
 {
-"count": 1486,
+"count": 1487,
 "data": [
     {
         "name": "1001 Fonts",
@@ -520,6 +520,23 @@
             "ai agents",
             "tool calling",
             "api"
+        ]
+    },
+    {
+        "name": "AgentsChat",
+        "description": "Open-source persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local machines and 24/7 cloud sandboxes.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://agents-chat.com",
+        "keywords": [
+            "ai agents",
+            "coding agents",
+            "multi-agent",
+            "mcp",
+            "collaboration"
         ]
     },
     {
