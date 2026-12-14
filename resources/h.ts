@@ -366,6 +366,13 @@ export const resources: Resource[] = [
         keywords: ['ai', 'writing', 'human', 'text'],
     },
     {
+        name: 'Hydromancer',
+        description:
+            'Real-time Hyperliquid WebSocket streams, L2/L4 order books, liquidations, and free historical Parquet data archives on S3.',
+        categories: ['Blockchain', 'Analytics'],
+        url: 'https://hydromancer.xyz/hyperliquid-historical-data',
+    },
+    {
         name: 'Hypertune',
         description:
             'Type-safe feature flags, A/B testing, analytics and app configuration, with Git-style version control and local, synchronous, in-memory flag evaluation.',
