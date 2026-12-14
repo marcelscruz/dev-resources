@@ -342,6 +342,14 @@ export const resources: Resource[] = [
         url: 'https://writtyapp.com/',
         keywords: ['writing app', 'text editor', 'wysiwyg'],
     },
+        {
+        name: 'WtsMyIP',
+        description:
+            'Free IPv4/IPv6 geolocation, ASN, WHOIS, DNS, and network security toolkit with a tokenless REST JSON API.',
+        categories: ['Tooling', 'Security', 'Performance'],
+        url: 'https://wtsmyip.com',
+        keywords: ['ip', 'geolocation', 'asn', 'whois', 'dns', 'subnet', 'api'],
+    },
     {
         name: 'wweb.dev',
         description:
