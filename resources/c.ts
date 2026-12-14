@@ -1055,6 +1055,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'CompBond',
+        description:
+            'Free zero-auth public REST & Streamable HTTP MCP API plus 11 CC BY 4.0 datasets (OpenAPI 3.1, JSON Schemas, SHA-256) for US 50-state workers\' comp rates, surety bond limits, and live .gov regulatory proxies.',
+        categories: ['API Building', 'AI', 'Open Source'],
+        url: 'https://compbond.com/',
+        keywords: ['public api', 'open data', 'mcp', 'openapi', 'json schema', 'datasets', 'compliance'],
+    },
+    {
         name: 'Compot',
         description:
             'Design and develop SwiftUI apps faster with Compot – a growing library of crafted SwiftUI components and templates ready to copy and use in your iOS apps.',
