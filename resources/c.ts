@@ -785,6 +785,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'CoderPlan',
+        description:
+            'Pay-as-you-go API platform for coding agents such as Claude Code, Cursor, Codex CLI and Gemini CLI, with cache-optimized pricing, per-request usage records and refundable credits that never expire.',
+        categories: ['AI', 'Tooling', 'Programming'],
+        url: 'https://coderplan.ai',
+        keywords: ['claude code', 'codex cli', 'api platform', 'usage-based pricing', 'vibe coding'],
+    },
+    {
         name: 'CodeSandbox',
         description:
             'CodeSandbox is an online code editor and prototyping tool that makes creating and sharing web apps faster.',
