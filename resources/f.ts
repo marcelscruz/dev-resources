@@ -9,6 +9,14 @@ export const resources: Resource[] = [
         url: 'https://f5bot.com/',
     },
     {
+        name: 'FacturNorm',
+        description:
+            'EU EN 16931, XRechnung, ZUGFeRD, Factur-X, and Peppol validation API, OpenAPI 3.1 spec, Postman collection, and browser viewer.',
+        categories: ['API Building', 'Testing', 'Tooling'],
+        url: 'https://facturnorm.com/en',
+        keywords: ['einvoice', 'en16931', 'factur-x', 'xrechnung', 'zugferd', 'openapi', 'postman'],
+    },
+    {
         name: 'FairPact AI',
         description: 'Scan contracts & find gotchas before signing',
         categories: ['Legal', 'Productivity', 'AI'],
