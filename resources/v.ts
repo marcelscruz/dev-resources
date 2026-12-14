@@ -102,8 +102,7 @@ export const resources: Resource[] = [
         name: 'Velocity',
         description: 'On-demand feedback for Figma prototypes',
         categories: ['UX', 'Prototyping', 'Testing'],
-        url:
-            'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
+        url: 'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
         keywords: ['feedback', 'figma', 'plugin', 'design review'],
     },
     {
@@ -140,6 +139,14 @@ export const resources: Resource[] = [
         categories: ['Writing', 'Marketing', 'Productivity'],
         url: 'https://www.vesta-app.com/',
         keywords: ['ai writing assistant', 'content marketing', 'content automation', 'content creation'],
+    },
+    {
+        name: 'VfxSmith',
+        description:
+            'AI-powered pixel art VFX studio for 2D game developers with 245 free MIT starter effects, live palette and layer editing, Godot 4 & Unity 2D exports, and a remote MCP server.',
+        categories: ['AI', 'Animation', 'Tooling'],
+        url: 'https://vfxsmith.com/',
+        keywords: ['pixel art', 'game vfx', 'sprite sheets', 'godot', 'unity 2d', 'mcp server', '2d animation'],
     },
     {
         name: 'Vibe Code Pipeline',
