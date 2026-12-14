@@ -1,5 +1,5 @@
 {
-"count": 1484,
+"count": 1485,
 "data": [
     {
         "name": "1001 Fonts",
@@ -11789,6 +11789,24 @@
             "mobile proxy",
             "datacenter proxy",
             "API"
+        ]
+    },
+    {
+        "name": "NNZen",
+        "description": "Live OpenRouter AI model pricing, TTFT/throughput telemetry, and exact-ID Arena leaderboard rankings across 1,200+ models with a free read-only API and MCP server.",
+        "categories": [
+            "AI",
+            "API Building",
+            "Tooling"
+        ],
+        "url": "https://nnzen.com",
+        "keywords": [
+            "ai",
+            "llm",
+            "openrouter",
+            "benchmarks",
+            "mcp",
+            "pricing"
         ]
     },
     {
