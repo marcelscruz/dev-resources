@@ -221,6 +221,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'NNZen',
+        description:
+            'Live OpenRouter AI model pricing, TTFT/throughput telemetry, and exact-ID Arena leaderboard rankings across 1,200+ models with a free read-only API and MCP server.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://nnzen.com',
+        keywords: ['ai', 'llm', 'openrouter', 'benchmarks', 'mcp', 'pricing'],
+    },
+    {
         name: 'No Code Website Builder',
         description:
             'A marketplace for premium no-code website, web app, and mobile app templates built on platforms like Webflow, Framer, Bubble, Lovable, Replit and more.',
