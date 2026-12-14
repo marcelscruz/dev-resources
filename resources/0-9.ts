@@ -25,6 +25,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: '11book',
+        description:
+            'Paid multi-model API gateway: Claude and GPT model families over OpenAI-compatible and Anthropic Messages protocols, with prepaid USD billing, request-level usage details and credits that never expire.',
+        categories: ['AI', 'Tooling', 'Programming'],
+        url: 'https://11book.ai',
+        keywords: ['claude code', 'api gateway', 'openai-compatible', 'anthropic-compatible', 'multi-model'],
+    },
+    {
         name: '12happy',
         description:
             'Uptime monitoring and status pages for websites and APIs, with a public API and an open-source MCP server. Free plan with 50 monitors.',
