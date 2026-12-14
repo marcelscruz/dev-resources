@@ -591,8 +591,7 @@ export const resources: Resource[] = [
     },
     {
         name: 'TranscriptFetch',
-        description:
-            'The transcript API for social media video. Get transcripts at scale from YouTube, TikTok or Instagram.',
+        description: 'One transcript API for YouTube, TikTok and Instagram',
         categories: ['Video'],
         url: 'https://transcriptfetch.com',
         keywords: [
