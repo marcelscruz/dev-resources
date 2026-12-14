@@ -167,6 +167,23 @@ export const resources: Resource[] = [
         keywords: ['accessibility', 'a11y', 'testing'],
     },
     {
+        name: 'TermiGram',
+        description:
+            'SSH terminal and SFTP inside Telegram. Save servers, switch workspaces and manage remote files from your phone.',
+        categories: ['Terminal'],
+        url: 'https://termigram.com',
+        keywords: [
+            'ssh',
+            'sftp',
+            'telegram',
+            'terminal',
+            'server management',
+            'remote files',
+            'saved servers',
+            'workspaces',
+        ],
+    },
+    {
         name: 'Test API',
         description:
             'Use Test API for RESTful API testing. This Postman alternative tests REST APIs online with support for all HTTP methods, custom headers, and real-time response visualization.',
