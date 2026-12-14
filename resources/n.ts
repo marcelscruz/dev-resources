@@ -295,6 +295,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'NOS Workspace',
+        description:
+            'Paste HTML, edit text on the rendered page, and share one link. For reports, presentations, portfolios and front-end prototypes.',
+        categories: ['Productivity'],
+        url: 'https://nos-workspace.com',
+        keywords: ['html', 'html editor', 'reports', 'presentations', 'portfolios', 'link sharing'],
+    },
+    {
         name: 'Notepad++',
         description:
             'Notepad++ is a text and source code editor for use with Microsoft Windows. It supports tabbed editing, which allows working with multiple open files in a single window.',
