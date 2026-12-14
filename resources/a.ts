@@ -417,6 +417,14 @@ export const resources: Resource[] = [
         url: 'https://allyjs.io/',
     },
     {
+        name: 'Alook',
+        description:
+            'Open-source multi-agent collaboration workspace connecting developers and local coding agents (Claude Code, Codex, Cursor, OpenCode, Pi, Grok, Antigravity) in shared channels, threads, and DMs.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://alook.ai',
+        keywords: ['ai agents', 'coding agents', 'multi-agent', 'collaboration', 'open source'],
+    },
+    {
         name: 'AmazingPlugins',
         description: 'A house of plugins for WooCommerce. Small, sharp, free tools for real store problems.',
         categories: ['CMS'],
