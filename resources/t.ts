@@ -114,6 +114,14 @@ export const resources: Resource[] = [
         keywords: ['career', 'recruitment', 'it team sourcing', 'software development agencies'],
     },
     {
+        name: 'TeleTraff',
+        description:
+            'Web-first Telegram automation platform with a public REST API and hosted Streamable HTTP MCP server for Claude, Cursor, and AI agents — covering audience parsing, AI neurocommenting, outreach, warmup, and fleet monitoring.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://teletraff.com/',
+        keywords: ['telegram api', 'mcp server', 'telegram automation', 'ai agents', 'rest api', 'outreach', 'parsing'],
+    },
+    {
         name: 'Temp Mail Agency',
         description:
             'Free disposable email service for QA and AI agents with automatic OTP extraction, zero-signup REST API, hosted MCP server, and 8 free DNS/SPF/DMARC email tools.',
