@@ -205,6 +205,14 @@ export const resources: Resource[] = [
         keywords: ['mcp', 'mcp gateway', 'claude code', 'codex', 'cursor', 'ai agents', 'tool calling', 'api'],
     },
     {
+        name: 'AgentsChat',
+        description:
+            'Open-source persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local machines and 24/7 cloud sandboxes.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://agents-chat.com',
+        keywords: ['ai agents', 'coding agents', 'multi-agent', 'mcp', 'collaboration'],
+    },
+    {
         name: 'Ahrefs',
         description:
             "You don't have to be an SEO pro to rank higher and get more traffic. Join Ahrefs – we're a powerful but easy to learn SEO toolset with a passionate community.",
