@@ -102,6 +102,14 @@ export const resources: Resource[] = [
         url: 'https://onlineminitools.com/',
     },
     {
+        name: 'OnlineCompiler.io',
+        description:
+            'Online compiler for 46 languages, free with no account, plus a REST API that runs code and grades it against test cases.',
+        categories: ['Editor', 'Programming', 'Tooling'],
+        url: 'https://onlinecompiler.io',
+        keywords: ['online compiler', 'online ide', 'code execution api', 'code judge', 'autograder'],
+    },
+    {
         name: 'OnlineWebFonts',
         description: 'Fonts and icons for your next project.',
         categories: ['Icon', 'Font'],
