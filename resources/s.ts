@@ -18,6 +18,23 @@ export const resources: Resource[] = [
         keywords: ['design', 'ui', 'figma', 'free-figma-templates', 'uiKitsAndLibraries'],
     },
     {
+        name: 'SaaSCity',
+        description:
+            'Gamified directory of 1,700+ SaaS, startups and AI tools on a live city map. List free, launch every Monday, get a DR 66 dofollow backlink.',
+        categories: ['Marketing'],
+        url: 'https://saascity.io',
+        keywords: [
+            'saas directory',
+            'startup directory',
+            'ai tools directory',
+            'product launch',
+            'launch platform',
+            'backlinks',
+            'indie hackers',
+            'marketing',
+        ],
+    },
+    {
         name: 'SaaSCurate',
         description: 'SaaSCurate is a community-driven platform where SaaS founders launch and grow their products.',
         categories: ['Marketing', 'Startup'],
