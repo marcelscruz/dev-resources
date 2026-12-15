@@ -456,6 +456,14 @@ export const resources: Resource[] = [
         url: 'https://lukaszadam.com/illustrations',
     },
     {
+        name: 'LumioUI',
+        description:
+            'React Native and Expo UI library with 75 free MIT components, 3,072 icons and screen templates, installed as source with Reanimated motion.',
+        categories: ['UI', 'Animation', 'Icon'],
+        url: 'https://lumioui.com',
+        keywords: ['react native', 'expo', 'ui library', 'components', 'reanimated', 'nativewind'],
+    },
+    {
         name: 'Luqum',
         description:
             'Luqum is a Python library for parsing Lucene query expressions and converting them into structured Elasticsearch DSL queries. It helps developers safely interpret, transform, and analyze Lucene style search syntax without hand rolling parsers.',
