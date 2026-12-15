@@ -278,6 +278,14 @@ export const resources: Resource[] = [
         url: 'https://devchallenges.io/',
     },
     {
+        name: 'DevData Kit',
+        description:
+            'Browser-local developer workbench for JSON viewer/diff, SQL ERD/cron, JWT/regex debugging, responsive HTML email building, and Consent Mode v2 GTM audits.',
+        categories: ['Tooling', 'Analytics', 'Email'],
+        url: 'https://devdata.windseed.app',
+        keywords: ['json', 'sql', 'jwt', 'regex', 'html email', 'gtm', 'consent mode', 'datalayer'],
+    },
+    {
         name: 'DevDocs',
         description:
             'Fast, offline, and free documentation browser for developers. Search 100+ docs in one web app including HTML, CSS, JavaScript, PHP, Ruby, Python, Go, C, C++, and many more.',
