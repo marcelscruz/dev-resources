@@ -1,5 +1,5 @@
 {
-"count": 1497,
+"count": 1499,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5353,6 +5353,26 @@
         "url": "https://devchallenges.io/"
     },
     {
+        "name": "DevData Kit",
+        "description": "Browser-local developer workbench for JSON viewer/diff, SQL ERD/cron, JWT/regex debugging, responsive HTML email building, and Consent Mode v2 GTM audits.",
+        "categories": [
+            "Tooling",
+            "Analytics",
+            "Email"
+        ],
+        "url": "https://devdata.windseed.app",
+        "keywords": [
+            "json",
+            "sql",
+            "jwt",
+            "regex",
+            "html email",
+            "gtm",
+            "consent mode",
+            "datalayer"
+        ]
+    },
+    {
         "name": "DevDocs",
         "description": "Fast, offline, and free documentation browser for developers. Search 100+ docs in one web app including HTML, CSS, JavaScript, PHP, Ruby, Python, Go, C, C++, and many more.",
         "categories": [
@@ -9520,6 +9540,25 @@
             "remote work",
             "jobs",
             "employment"
+        ]
+    },
+    {
+        "name": "Jobs Every Hour",
+        "description": "Search about 850,000 open jobs from 25,000 employers' own career pages, free, with a free JSON jobs API (no key) and a remote MCP server for AI assistants.",
+        "categories": [
+            "Job",
+            "Remote",
+            "Resume"
+        ],
+        "url": "https://jobseveryhour.com",
+        "keywords": [
+            "jobs",
+            "job search",
+            "remote jobs",
+            "jobs api",
+            "mcp",
+            "salaries",
+            "resume builder"
         ]
     },
     {
