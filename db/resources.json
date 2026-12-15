@@ -1,5 +1,5 @@
 {
-"count": 1500,
+"count": 1501,
 "data": [
     {
         "name": "1001 Fonts",
@@ -10669,6 +10669,24 @@
             "Illustration"
         ],
         "url": "https://lukaszadam.com/illustrations"
+    },
+    {
+        "name": "LumioUI",
+        "description": "React Native and Expo UI library with 75 free MIT components, 3,072 icons and screen templates, installed as source with Reanimated motion.",
+        "categories": [
+            "UI",
+            "Animation",
+            "Icon"
+        ],
+        "url": "https://lumioui.com",
+        "keywords": [
+            "react native",
+            "expo",
+            "ui library",
+            "components",
+            "reanimated",
+            "nativewind"
+        ]
     },
     {
         "name": "Luqum",
