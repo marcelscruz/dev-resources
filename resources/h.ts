@@ -331,6 +331,14 @@ export const resources: Resource[] = [
         keywords: ['html5', 'css3', 'responsive', 'site template', 'website template'],
     },
     {
+        name: 'HtmlDrag',
+        description:
+            'Browser-based visual HTML and email editor for existing or AI-generated code, with canvas editing, targeted AI refinement, and 100+ free web tools.',
+        categories: ['Editor', 'Email', 'Tooling'],
+        url: 'https://htmldrag.com/',
+        keywords: ['html editor', 'visual html editor', 'email html', 'ai html', 'web tools'],
+    },
+    {
         name: 'HTMLrev',
         description:
             'HTMLrev showcases free HTML, Bootstrap, Tailwind templates for website, landing page, coming soon, blog, portfolio, ecommerce and dashboard.',
