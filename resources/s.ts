@@ -18,6 +18,14 @@ export const resources: Resource[] = [
         keywords: ['design', 'ui', 'figma', 'free-figma-templates', 'uiKitsAndLibraries'],
     },
     {
+        name: 'SaaS Facts',
+        description:
+            'Open dataset and free API of SaaS pricing, plans and security facts, each with the vendor’s own quote and source link.',
+        categories: ['AI', 'Database'],
+        url: 'https://saasfacts.org',
+        keywords: ['saas', 'pricing', 'dataset', 'api', 'mcp', 'open data'],
+    },
+    {
         name: 'SaaSCity',
         description:
             'Gamified directory of 1,700+ SaaS, startups and AI tools on a live city map. List free, launch every Monday, get a DR 66 dofollow backlink.',
