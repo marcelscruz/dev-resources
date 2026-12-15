@@ -495,6 +495,13 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'FormGuard',
+        description:
+            'Free script and API that checks email, phone and URL fields in web forms, plus free email and DNS tools (SPF, DMARC, blacklist, MX lookup).',
+        categories: ['Email', 'Tooling'],
+        url: 'https://formguard.org/',
+    },
+    {
         name: 'FoundRole',
         description:
             'AI-powered job search platform for developers: an AI job search engine, a built-in Kanban application tracker, and an open-source MCP server to search live listings from Claude and ChatGPT.',
