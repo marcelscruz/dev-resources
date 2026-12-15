@@ -331,6 +331,14 @@ export const resources: Resource[] = [
         url: 'https://pixabay.com/',
     },
     {
+        name: 'Pixel Hotbar',
+        description:
+            'Choose from 100 pixel icons and export a Godot 4.3+ hotbar of up to eight slots with the selected PNGs and licenses.',
+        categories: ['Icon', 'UI'],
+        url: 'https://agents.reseorch-ai.com/pixel-hotbar',
+        keywords: ['godot', 'pixel art', 'hotbar', 'game development'],
+    },
+    {
         name: 'Pixel Love',
         description: 'Download 15,000 icons in 6 distictive styles made for professionals.',
         categories: ['Icon'],
