@@ -1,5 +1,5 @@
 {
-"count": 1494,
+"count": 1496,
 "data": [
     {
         "name": "1001 Fonts",
@@ -10546,6 +10546,20 @@
         "url": "https://logrocket.com/"
     },
     {
+        "name": "LokiProxy",
+        "description": "LokiProxy offers free trials, Residential Proxies from $0.48/GB, and Unlimited Proxies at $10/hour for flexible, reliable data scraping.",
+        "categories": [
+            "Scraping"
+        ],
+        "url": "https://www.lokiproxy.com/",
+        "keywords": [
+            "lokiproxy",
+            "residential proxies",
+            "unlimited proxies",
+            "data scraping"
+        ]
+    },
+    {
         "name": "Looka",
         "description": "Make a logo and build a brand you love with Looka.",
         "categories": [
@@ -14995,6 +15009,24 @@
             "figma",
             "free-figma-templates",
             "uiKitsAndLibraries"
+        ]
+    },
+    {
+        "name": "SaaSCity",
+        "description": "Gamified directory of 1,700+ SaaS, startups and AI tools on a live city map. List free, launch every Monday, get a DR 66 dofollow backlink.",
+        "categories": [
+            "Marketing"
+        ],
+        "url": "https://saascity.io",
+        "keywords": [
+            "saas directory",
+            "startup directory",
+            "ai tools directory",
+            "product launch",
+            "launch platform",
+            "backlinks",
+            "indie hackers",
+            "marketing"
         ]
     },
     {
