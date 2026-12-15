@@ -372,6 +372,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'IPFly',
+        description:
+            'IP geolocation API for IPv4 and IPv6. Suggest a local currency at checkout or group traffic by country with batch lookups.',
+        categories: ['Tooling', 'Analytics'],
+        url: 'https://ipfly.world/',
+        keywords: ['ip geolocation', 'geoip', 'ipv4', 'ipv6', 'time zone', 'currency', 'batch lookup'],
+    },
+    {
         name: 'IPKit',
         description:
             "Free IP lookup with location, ASN/ISP and VPN/proxy/Tor signals, plus the caller\\'s own IP, as JSON. No API key for basic use.",
