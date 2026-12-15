@@ -1,5 +1,5 @@
 {
-"count": 1499,
+"count": 1500,
 "data": [
     {
         "name": "1001 Fonts",
@@ -13302,6 +13302,21 @@
             "Illustration"
         ],
         "url": "https://pixabay.com/"
+    },
+    {
+        "name": "Pixel Hotbar",
+        "description": "Choose from 100 pixel icons and export a Godot 4.3+ hotbar of up to eight slots with the selected PNGs and licenses.",
+        "categories": [
+            "Icon",
+            "UI"
+        ],
+        "url": "https://agents.reseorch-ai.com/pixel-hotbar",
+        "keywords": [
+            "godot",
+            "pixel art",
+            "hotbar",
+            "game development"
+        ]
     },
     {
         "name": "Pixel Love",
