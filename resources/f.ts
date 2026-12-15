@@ -496,7 +496,8 @@ export const resources: Resource[] = [
     },
     {
         name: 'FormGuard',
-        description: 'Free script and API that checks email, phone and URL fields in web forms, plus free email and DNS tools (SPF, DMARC, blacklist, MX lookup).',
+        description:
+            'Free script and API that checks email, phone and URL fields in web forms, plus free email and DNS tools (SPF, DMARC, blacklist, MX lookup).',
         categories: ['Email', 'Tooling'],
         url: 'https://formguard.org/',
     },
