@@ -1,5 +1,5 @@
 {
-"count": 1487,
+"count": 1489,
 "data": [
     {
         "name": "1001 Fonts",
@@ -1495,6 +1495,26 @@
             "AI"
         ],
         "url": "https://autocoder.cc"
+    },
+    {
+        "name": "AutoHorse",
+        "description": "Edge-cached GitHub README SVG stat cards, no-OAuth 2026 GitHub Wrapped receipts, and 9 browser-local developer utilities with no signup.",
+        "categories": [
+            "Tooling",
+            "Productivity",
+            "Open Source"
+        ],
+        "url": "https://autohorse.top",
+        "keywords": [
+            "github stats",
+            "svg cards",
+            "readme",
+            "developer tools",
+            "json",
+            "jwt",
+            "cron",
+            "regex"
+        ]
     },
     {
         "name": "AUTOMATER.ai",
@@ -17825,6 +17845,22 @@
             "Freelance"
         ],
         "url": "https://www.toptal.com/"
+    },
+    {
+        "name": "TovaHub",
+        "description": "Provision Linux VPS instances via API for apps and background jobs. Fund a USD balance with USDC or USDT on supported networks before ordering.",
+        "categories": [
+            "Cloud Computing",
+            "Hosting"
+        ],
+        "url": "https://tovahub.com/",
+        "keywords": [
+            "vps",
+            "linux",
+            "api",
+            "usdc",
+            "usdt"
+        ]
     },
     {
         "name": "Trackee",
