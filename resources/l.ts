@@ -408,6 +408,14 @@ export const resources: Resource[] = [
         url: 'https://logrocket.com/',
     },
     {
+        name: 'LokiProxy',
+        description:
+            'LokiProxy offers free trials, Residential Proxies from $0.48/GB, and Unlimited Proxies at $10/hour for flexible, reliable data scraping.',
+        categories: ['Scraping'],
+        url: 'https://www.lokiproxy.com/',
+        keywords: ['lokiproxy', 'residential proxies', 'unlimited proxies', 'data scraping'],
+    },
+    {
         name: 'Looka',
         description: 'Make a logo and build a brand you love with Looka.',
         categories: ['Logo'],
