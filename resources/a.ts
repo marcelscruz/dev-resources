@@ -773,6 +773,14 @@ export const resources: Resource[] = [
         url: 'https://autocoder.cc',
     },
     {
+        name: 'AutoHorse',
+        description:
+            'Edge-cached GitHub README SVG stat cards, no-OAuth 2026 GitHub Wrapped receipts, and 13 browser-local developer utilities with no signup.',
+        categories: ['Tooling', 'Productivity', 'Open Source'],
+        url: 'https://autohorse.top',
+        keywords: ['github stats', 'svg cards', 'readme', 'developer tools', 'json', 'jwt', 'cron', 'regex'],
+    },
+    {
         name: 'AUTOMATER.ai',
         description:
             'Tray app that tracks every AI coding agent you run: searchable past sessions, alerts when one is waiting on you, and usage across 9 providers.',
