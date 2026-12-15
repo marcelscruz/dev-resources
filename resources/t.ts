@@ -549,6 +549,14 @@ export const resources: Resource[] = [
         url: 'https://www.toptal.com/',
     },
     {
+        name: 'TovaHub',
+        description:
+            'Provision Linux VPS instances via API for apps and background jobs. Fund a USD balance with USDC or USDT on supported networks before ordering.',
+        categories: ['Cloud Computing', 'Hosting'],
+        url: 'https://tovahub.com/',
+        keywords: ['vps', 'linux', 'api', 'usdc', 'usdt'],
+    },
+    {
         name: 'Trackee',
         description: 'SEO & AI visibility, in one API',
         categories: ['SEO', 'Marketing', 'Analytics'],
