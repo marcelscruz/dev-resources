@@ -352,6 +352,14 @@ export const resources: Resource[] = [
         keywords: ['chrome reader mode', 'reader mode chrome', 'chrome reading mode', 'reader mode in chrome'],
     },
     {
+        name: 'Chrome Secret Menus',
+        description:
+            'Guide to the hidden chrome:// pages in Chrome and Chromium browsers, what each one does, and which ones help with debugging.',
+        categories: ['Browser', 'Cheatsheet', 'Tooling'],
+        url: 'https://github.com/sparkyrider/chrome-secret-menus',
+        keywords: ['chrome', 'chromium', 'chrome urls', 'chrome flags', 'net-internals', 'debugging'],
+    },
+    {
         name: 'Circum Icons',
         description: 'Consistent open source icons as SVG for React, Vue and Svelte.',
         categories: ['Icon'],
