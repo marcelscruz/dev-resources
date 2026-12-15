@@ -525,6 +525,14 @@ export const resources: Resource[] = [
         url: 'https://www.framer.com',
     },
     {
+        name: 'FramesField',
+        description:
+            'Verified API pricing, commercial licensing, browser-local studio calculators, zero-auth JSON API, and MCP server covering 107 AI video, image, audio, and 3D models.',
+        categories: ['AI', 'Documentation', 'Tooling'],
+        url: 'https://framesfield.com',
+        keywords: ['ai', 'api pricing', 'ai video', 'licensing', 'mcp', 'json api'],
+    },
+    {
         name: 'FrameSprite',
         description:
             'Create 2D game sprites with AI or animate one character image. Export transparent PNG frames, GIFs, or sprite sheets for Unity, Godot, and Cocos.',
