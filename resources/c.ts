@@ -434,6 +434,14 @@ export const resources: Resource[] = [
         keywords: ['react', 'next.js', 'auth', 'user management', 'react auth', 'next.js auth', 'javascript auth'],
     },
     {
+        name: 'ClickJoy',
+        description:
+            'Free browser-local developer hub for Google AI plan pricing, agy CLI cheat sheets, 6-client MCP config conversion with secret masking, and API alerts.',
+        categories: ['AI', 'Cheatsheet', 'Tooling'],
+        url: 'https://clickjoy.app',
+        keywords: ['google ai', 'gemini', 'antigravity', 'agy cli', 'mcp', 'pricing', 'developer tools'],
+    },
+    {
         name: 'Clideo',
         description: 'Make a video by combining photos, videos, GIFs and music together — it',
         categories: ['Editor', 'Video'],
