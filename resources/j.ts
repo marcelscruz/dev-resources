@@ -102,6 +102,14 @@ export const resources: Resource[] = [
         keywords: ['remote jobs', 'remote work', 'jobs', 'employment'],
     },
     {
+        name: 'Jobs Every Hour',
+        description:
+            "Search about 850,000 open jobs from 25,000 employers' own career pages, free, with a free JSON jobs API (no key) and a remote MCP server for AI assistants.",
+        categories: ['Job', 'Remote', 'Resume'],
+        url: 'https://jobseveryhour.com',
+        keywords: ['jobs', 'job search', 'remote jobs', 'jobs api', 'mcp', 'salaries', 'resume builder'],
+    },
+    {
         name: 'Jobs in Javascript',
         description:
             'A job board for the Javascript industry. Filter by experience level or location. 100% free, no sign-up required.',
