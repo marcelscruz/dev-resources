@@ -775,7 +775,7 @@ export const resources: Resource[] = [
     {
         name: 'AutoHorse',
         description:
-            'Edge-cached GitHub README SVG stat cards, no-OAuth 2026 GitHub Wrapped receipts, and 13 browser-local developer utilities with no signup.',
+            'Edge-cached GitHub README SVG stat cards, no-OAuth 2026 GitHub Wrapped receipts, and 9 browser-local developer utilities with no signup.',
         categories: ['Tooling', 'Productivity', 'Open Source'],
         url: 'https://autohorse.top',
         keywords: ['github stats', 'svg cards', 'readme', 'developer tools', 'json', 'jwt', 'cron', 'regex'],
