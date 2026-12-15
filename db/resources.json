@@ -1,5 +1,5 @@
 {
-"count": 1491,
+"count": 1492,
 "data": [
     {
         "name": "1001 Fonts",
@@ -7057,6 +7057,24 @@
             "Website Builder"
         ],
         "url": "https://www.framer.com"
+    },
+    {
+        "name": "FramesField",
+        "description": "Verified API pricing, commercial licensing, browser-local studio calculators, zero-auth JSON API, and MCP server covering 107 AI video, image, audio, and 3D models.",
+        "categories": [
+            "AI",
+            "Documentation",
+            "Tooling"
+        ],
+        "url": "https://framesfield.com",
+        "keywords": [
+            "ai",
+            "api pricing",
+            "ai video",
+            "licensing",
+            "mcp",
+            "json api"
+        ]
     },
     {
         "name": "FrameSprite",
