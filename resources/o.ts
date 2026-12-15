@@ -200,6 +200,13 @@ export const resources: Resource[] = [
         url: 'https://openvim.com/',
     },
     {
+        name: 'OpenAny',
+        description:
+            'One API key for AI agents to call web search, SEO, social, e-commerce and crypto data APIs and AI models; pay per use.',
+        categories: ['AI'],
+        url: 'https://openany.si',
+    },
+    {
         name: 'OpenChakra',
         description: 'React JSX visual editor for Chakra UI.',
         categories: ['Prototyping', 'UI'],
