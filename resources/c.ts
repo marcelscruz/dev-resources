@@ -1076,6 +1076,14 @@ export const resources: Resource[] = [
         url: 'https://github.com/Developer-Y/cs-video-courses',
     },
     {
+        name: 'computer-use-mini',
+        description:
+            'Single zero-unsafe Rust MCP binary (~8 MB RAM, 21 tools) giving AI agents local desktop and signed-in Chrome control on Windows, Linux, and macOS.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://github.com/joenayer/computer-use-mini',
+        keywords: ['mcp', 'rust', 'computer use', 'desktop automation', 'chrome', 'ai agents'],
+    },
+    {
         name: 'Confetti Trigger',
         description:
             'A cross-platform background service that generates celebratory confetti animations triggered via HTTP API, enabling developers to add visual celebrations to automated workflows.',
