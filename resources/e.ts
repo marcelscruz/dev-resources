@@ -164,6 +164,14 @@ export const resources: Resource[] = [
         url: 'https://emberwork.com/',
     },
     {
+        name: 'EmpirioLabs AI',
+        description:
+            'Specialized AI model hosting for open, proprietary, and custom stacks, with an OpenAI-compatible API, GPU Cloud instances, MCP, and hosted agents.',
+        categories: ['AI', 'Cloud Computing', 'API Building'],
+        url: 'https://empiriolabs.ai',
+        keywords: ['ai api', 'model hosting', 'openai-compatible', 'gpu cloud', 'mcp', 'hosted agents', 'multimodal'],
+    },
+    {
         name: 'Encore',
         description:
             'The end-to-end backend development platform that automatically provisions all your cloud infrastructure, based on your business logic.',
