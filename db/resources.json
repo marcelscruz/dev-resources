@@ -1,5 +1,5 @@
 {
-"count": 1493,
+"count": 1494,
 "data": [
     {
         "name": "1001 Fonts",
@@ -6099,6 +6099,25 @@
             "Job"
         ],
         "url": "https://emberwork.com/"
+    },
+    {
+        "name": "EmpirioLabs AI",
+        "description": "Specialized AI model hosting for open, proprietary, and custom stacks, with an OpenAI-compatible API, GPU Cloud instances, MCP, and hosted agents.",
+        "categories": [
+            "AI",
+            "Cloud Computing",
+            "API Building"
+        ],
+        "url": "https://empiriolabs.ai",
+        "keywords": [
+            "ai api",
+            "model hosting",
+            "openai-compatible",
+            "gpu cloud",
+            "mcp",
+            "hosted agents",
+            "multimodal"
+        ]
     },
     {
         "name": "Encore",
