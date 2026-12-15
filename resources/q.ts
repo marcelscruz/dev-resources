@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'Qingchuan Meteo',
+        description:
+            'Free China 3,577-city weather & real-time NMC warnings API, 4 NWP models (ECMWF IFS/AIFS, GFS, GRAPES), 51-member ensemble, ERA5 archive, zero-dependency CLI & remote MCP server.',
+        categories: ['API Building', 'AI', 'Tooling'],
+        url: 'https://meteo.weishenai.cn/weather-api/',
+        keywords: ['weather api', 'china weather', 'weather warnings', 'ecmwf', 'era5', 'mcp', 'cli'],
+    },
+    {
         name: 'Qoddi.com',
         description:
             'Hosting Qoddi.com is a PaaS service similar to Heroku with a developer-centric approach and a free tier for developers and micro-services.',
