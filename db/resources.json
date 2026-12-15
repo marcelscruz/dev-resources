@@ -1,5 +1,5 @@
 {
-"count": 1496,
+"count": 1497,
 "data": [
     {
         "name": "1001 Fonts",
@@ -7035,6 +7035,15 @@
             "handlebars",
             "mcp"
         ]
+    },
+    {
+        "name": "FormGuard",
+        "description": "Free script and API that checks email, phone and URL fields in web forms, plus free email and DNS tools (SPF, DMARC, blacklist, MX lookup).",
+        "categories": [
+            "Email",
+            "Tooling"
+        ],
+        "url": "https://formguard.org/"
     },
     {
         "name": "FoundRole",
