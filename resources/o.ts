@@ -352,8 +352,8 @@ export const resources: Resource[] = [
             'Prepaid OpenAI-compatible AI API. One key reaches 100+ text, image, video and speech models at published per-model prices.',
         categories: ['AI', 'API Building'],
         url: 'https://outrun.to',
-        {
     },
+    {
         name: 'Over.fig',
         description: 'Compare Figma design to website in real time',
         categories: ['Extension', 'UI', 'Design'],
