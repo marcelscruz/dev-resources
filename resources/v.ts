@@ -33,6 +33,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Vaneform',
+        description:
+            'Website traffic estimates, domain intelligence, and bulk traffic REST API (up to 100 domains/call) plus a hosted MCP server with observation dates and confidence labels.',
+        categories: ['Analytics', 'Domain', 'SEO'],
+        url: 'https://vaneform.com',
+        keywords: ['website traffic', 'domain intelligence', 'seo', 'analytics', 'bulk api', 'mcp'],
+    },
+    {
         name: 'Vatis Tech',
         description:
             'Vatis Tech offers advanced speech-to-text technology, converting audio or video files into text with over 90% accuracy using proprietary deep-learning algorithms',
