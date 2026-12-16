@@ -1,5 +1,5 @@
 {
-"count": 1503,
+"count": 1505,
 "data": [
     {
         "name": "1001 Fonts",
@@ -520,6 +520,25 @@
             "ai agents",
             "tool calling",
             "api"
+        ]
+    },
+    {
+        "name": "Agentrail",
+        "description": "Apache-2.0 agent-readiness CLI (139 checks), GitHub Action, and self-hosted core to test how AI agents discover, read, and use sites, APIs, and MCP servers.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Testing"
+        ],
+        "url": "https://www.agentrail.co",
+        "keywords": [
+            "agent readiness",
+            "analytics",
+            "mcp",
+            "webmcp",
+            "llms.txt",
+            "cli",
+            "evals"
         ]
     },
     {
@@ -19065,6 +19084,24 @@
             "meta tag checker",
             "open graph checker",
             "accessibility checker"
+        ]
+    },
+    {
+        "name": "Vaneform",
+        "description": "Website traffic estimates, domain intelligence, and bulk traffic REST API (up to 100 domains/call) plus a hosted MCP server with observation dates and confidence labels.",
+        "categories": [
+            "Analytics",
+            "Domain",
+            "SEO"
+        ],
+        "url": "https://vaneform.com",
+        "keywords": [
+            "website traffic",
+            "domain intelligence",
+            "seo",
+            "analytics",
+            "bulk api",
+            "mcp"
         ]
     },
     {
