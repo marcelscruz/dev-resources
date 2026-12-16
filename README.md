@@ -1804,6 +1804,7 @@
  <img src="https://www.google.com/s2/favicons?domain=https://www.vesta-app.com/&sz=128" width="16" /> | [Vesta](https://www.vesta-app.com/) | Vesta generates content in your style across any of your marketing channels. | ai writing assistant, content marketing, content automation, content creation |
  <img src="https://www.google.com/s2/favicons?domain=https://websiteheadlines.com/&sz=128" width="16" /> | [Website Headlines (dotcom)](https://websiteheadlines.com/) | Website headline inspiration, categorized. | marketing, copy, copywriting, examples, conversion, cta, title, hero |
  <img src="https://www.google.com/s2/favicons?domain=https://widget.video/&sz=128" width="16" /> | [Widget.video](https://widget.video/) | Embed interactive video widgets to your landing page | saas, marketing, growth, sales |
+ <img src="https://www.google.com/s2/favicons?domain=https://zumpo.io&sz=128" width="16" /> | [Zumpo](https://zumpo.io) | Build a social publishing queue, review messages and track delivery across connected accounts with TypeScript and Python SDKs. | api, webhooks, scheduling, typescript, python, mcp |
 
 **[⬆ Back to Index](#index)**
 
@@ -2651,6 +2652,7 @@
  <img src="https://www.google.com/s2/favicons?domain=https://twitterapi.io&sz=128" width="16" /> | [TwitterAPI.io](https://twitterapi.io) | X (Twitter) data API for developers: search tweets, profiles, followers and timelines, real-time streams and webhooks, with MCP and AI SDK tools. | twitter, x, twitter api, tweets, social media data, mcp, webhooks |
  <img src="https://www.google.com/s2/favicons?domain=https://virlo.ai/&sz=128" width="16" /> | [Virlo](https://virlo.ai/) | Virlo helps content creators track viral trends on short form content platforms. | data, trends, short form content, content creators |
  <img src="https://www.google.com/s2/favicons?domain=https://xquik.com/&sz=128" width="16" /> | [Xquik](https://xquik.com/) | Hosted X data platform with REST, MCP, SDKs, monitoring, HMAC webhooks, and approval-gated automation. Not affiliated with X Corp. | twitter api, x api, social media automation, mcp, webhooks |
+ <img src="https://www.google.com/s2/favicons?domain=https://zumpo.io&sz=128" width="16" /> | [Zumpo](https://zumpo.io) | Build a social publishing queue, review messages and track delivery across connected accounts with TypeScript and Python SDKs. | api, webhooks, scheduling, typescript, python, mcp |
 
 **[⬆ Back to Index](#index)**
 
