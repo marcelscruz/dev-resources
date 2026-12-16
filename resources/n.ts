@@ -143,6 +143,14 @@ export const resources: Resource[] = [
         keywords: ['next.js', 'boilerplate', 'template', 'typescript', 'prisma', 'shadcn/ui'],
     },
     {
+        name: 'NextReset',
+        description:
+            'Independent Codex reset history and official AI incident reference, with a browser-local personal timer. No account eligibility check or guaranteed timing.',
+        categories: ['Productivity'],
+        url: 'https://nextreset.ai/',
+        keywords: ['Codex', 'reset history', 'AI incidents', 'developer reference'],
+    },
+    {
         name: 'NextUI',
         description: 'Beautiful, fast, modern React UI Library',
         categories: ['Library', 'Programming', 'UI'],
