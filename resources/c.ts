@@ -32,6 +32,14 @@ export const resources: Resource[] = [
         keywords: ['claude code', 'codex', 'mcp', 'ai agents', 'human in the loop', 'notifications', 'phone call'],
     },
     {
+        name: 'CancelYourSaaS',
+        description:
+            'Six free open-source MCP servers for AI agents: clip videos into shorts, make TikTok slideshows, write SEO articles, audit SEO and flag AI-sounding copy.',
+        categories: ['AI', 'Tooling', 'SEO'],
+        url: 'https://cancelyoursaas.com',
+        keywords: ['mcp', 'mcp server', 'claude', 'ai agents', 'video', 'seo', 'ai detector', 'content'],
+    },
+    {
         name: 'CandyIcons',
         description:
             'CandyIcons offers thousands of unique and amazing app icons that have not yet appeared elsewhere, saving you time in spotting the perfect icon for your product.',
