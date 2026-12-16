@@ -53,6 +53,14 @@ export const resources: Resource[] = [
         keywords: ['AI', 'photo editing', 'image editing', 'background remover'],
     },
     {
+        name: 'Magic Hour',
+        description:
+            'Browser-based AI video, image, and audio creation platform with a REST API, TypeScript/Python/Go/Rust SDKs, CLI, and MCP server for developers.',
+        categories: ['AI', 'Video', 'Image'],
+        url: 'https://magichour.ai',
+        keywords: ['ai video', 'image to video', 'lip sync', 'video generation api', 'sdk', 'mcp'],
+    },
+    {
         name: 'Magic Layers',
         description:
             'Separates a flat PNG or JPEG into layers: text, subject, decorations and background come back as named transparent PNG layers you can download and edit.',
