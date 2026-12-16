@@ -207,10 +207,10 @@ export const resources: Resource[] = [
     {
         name: 'Agentrail',
         description:
-            'Apache-2.0 agent-readiness CLI (139 checks), GitHub Action, and self-hosted platform for testing how AI agents discover, read, and use websites, docs, APIs, and MCP servers.',
-        categories: ['AI', 'Analytics', 'Open Source', 'Testing', 'Tooling'],
+            'Apache-2.0 agent-readiness CLI (139 checks), GitHub Action, and self-hosted core to test how AI agents discover, read, and use sites, APIs, and MCP servers.',
+        categories: ['AI', 'Open Source', 'Testing'],
         url: 'https://www.agentrail.co',
-        keywords: ['agent readiness', 'mcp', 'webmcp', 'llms.txt', 'cli', 'evals'],
+        keywords: ['agent readiness', 'analytics', 'mcp', 'webmcp', 'llms.txt', 'cli', 'evals'],
     },
     {
         name: 'AgentsChat',
