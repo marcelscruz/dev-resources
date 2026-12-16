@@ -205,6 +205,14 @@ export const resources: Resource[] = [
         keywords: ['mcp', 'mcp gateway', 'claude code', 'codex', 'cursor', 'ai agents', 'tool calling', 'api'],
     },
     {
+        name: 'Agentrail',
+        description:
+            'Apache-2.0 agent-readiness CLI (139 checks), GitHub Action, and self-hosted core to test how AI agents discover, read, and use sites, APIs, and MCP servers.',
+        categories: ['AI', 'Open Source', 'Testing'],
+        url: 'https://www.agentrail.co',
+        keywords: ['agent readiness', 'analytics', 'mcp', 'webmcp', 'llms.txt', 'cli', 'evals'],
+    },
+    {
         name: 'AgentsChat',
         description:
             'Open-source persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local machines and 24/7 cloud sandboxes.',
