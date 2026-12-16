@@ -280,6 +280,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'database', 'sql', 'natural language', 'analytics', 'dashboard'],
     },
     {
+        name: 'AI Icon Creator',
+        description:
+            'Make app icons from a short description or your own picture, in 20 curated styles, then download iOS, Android and web sizes.',
+        categories: ['Icon'],
+        url: 'https://aiiconcreator.com',
+        keywords: ['app icon', 'icon generator', 'ios', 'android', 'favicon'],
+    },
+    {
         name: 'AI Jobs',
         description: 'Find all AI (Artificial Intelligence) jobs in one place.',
         categories: ['AI', 'Job'],
