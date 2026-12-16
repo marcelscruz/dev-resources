@@ -80,6 +80,14 @@ export const resources: Resource[] = [
         keywords: ['dark mode', 'design', 'ui', 'inspiration'],
     },
     {
+        name: 'DarkAPI',
+        description:
+            'Connect an OpenAI-compatible client to chat, text embeddings and audio transcription through one pay-as-you-go API.',
+        categories: ['AI'],
+        url: 'https://darkapi.ai',
+        keywords: ['api', 'llm', 'chat', 'embeddings', 'transcription'],
+    },
+    {
         name: 'Darkmatter',
         description:
             'Open-source headless CMS with Git integration. Makes content editing easier in static site generators like Hugo, 11ty, Next.js, Astro, and more.',
