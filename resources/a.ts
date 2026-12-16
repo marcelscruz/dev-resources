@@ -760,6 +760,14 @@ export const resources: Resource[] = [
         keywords: ['website templates', 'free website templates'],
     },
     {
+        name: 'AU Compliance MCP & JSON API',
+        description:
+            'Free zero-auth MCP server and public CORS JSON API for Australian ATO Mod-89 ABN and 10% GST validation, Privacy Act APP 1.7-1.9 ADM checks, state call-recording laws, and seven open CSV/JSON AI benchmark datasets.',
+        categories: ['AI', 'API Building', 'Open Source', 'Tooling'],
+        url: 'https://theaiconsultancy.com.au/mcp-server/',
+        keywords: ['australia', 'abn', 'gst', 'privacy act', 'mcp', 'json api', 'open data'],
+    },
+    {
         name: 'Authentic Jobs',
         description: 'The leading job board for designers, developers, and creative pros.',
         categories: ['Job'],
