@@ -65,6 +65,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'ai agents', 'ai automation', 'ai software', 'ai tools'],
     },
     {
+        name: 'Raphael AI',
+        description:
+            'Browser-based AI image and video generator with background removal, outpainting (uncrop), and image-to-image editing; free standard tier with no sign-up required.',
+        categories: ['AI', 'Design', 'Image'],
+        url: 'https://raphael.app/',
+        keywords: ['ai image generator', 'ai video', 'background remover', 'outpainting', 'image editing'],
+    },
+    {
         name: 'RapidAPI',
         description:
             'Use RapidAPI to Find, Connect, & Share 1000s of APIs using our Multi-cloud platform. Improve Developer Experience with API Design, Testing, Monitoring, & More!',
