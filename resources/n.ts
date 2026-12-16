@@ -82,6 +82,14 @@ export const resources: Resource[] = [
         keywords: ['developer tools', 'parquet', 'postgresql', 'har', 'jwt', 'offline'],
     },
     {
+        name: 'NetAPI',
+        description:
+            'Domain data API and bulk downloads: daily lists of every registered domain in 1,400+ TLDs with DNS, IP, registrar and WHOIS dates, plus the domains newly registered and deleted in the last 24 hours.',
+        categories: ['Domain', 'Security'],
+        url: 'https://netapi.com',
+        keywords: ['domains', 'domain list', 'newly registered domains', 'deleted domains', 'whois', 'dns', 'reverse ip', 'api'],
+    },
+    {
         name: 'Netlify',
         description:
             'Deploy modern static websites with Netlify. Get CDN, Continuous deployment, 1-click HTTPS, and all the services you need. Get started for free.',
