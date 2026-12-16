@@ -66,6 +66,14 @@ export const resources: Resource[] = [
         keywords: ['AI Interview Assistance', 'Assessments', 'AI'],
     },
     {
+        name: 'NeoMundi',
+        description:
+            'Measure AI behavior during instrumented runs and generate verifiable evidence for technical reviews and audits.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://neomundi.io/',
+        keywords: ['llm observability', 'ai measurement', 'evidence packs', 'ai governance'],
+    },
+    {
         name: 'NerdKit',
         description:
             'Zero-upload browser developer tools for inspecting Parquet files, visualizing PostgreSQL EXPLAIN plans, redacting HAR secrets, and debugging JWT/WebAuthn payloads locally.',
@@ -135,6 +143,14 @@ export const resources: Resource[] = [
         keywords: ['next.js', 'boilerplate', 'template', 'typescript', 'prisma', 'shadcn/ui'],
     },
     {
+        name: 'NextReset',
+        description:
+            'Independent Codex reset history and official AI incident reference, with a browser-local personal timer. No account eligibility check or guaranteed timing.',
+        categories: ['Productivity'],
+        url: 'https://nextreset.ai/',
+        keywords: ['Codex', 'reset history', 'AI incidents', 'developer reference'],
+    },
+    {
         name: 'NextUI',
         description: 'Beautiful, fast, modern React UI Library',
         categories: ['Library', 'Programming', 'UI'],
@@ -190,6 +206,35 @@ export const resources: Resource[] = [
         categories: ['API Building'],
         url: 'https://nitric.io',
         keywords: ['serverless', 'cloud', 'development', 'framework'],
+    },
+    {
+        name: 'NiuProxy',
+        description:
+            'NiuProxy provides reliable residential, ISP, mobile, and datacenter proxies for web scraping, AI agents, automation, SEO, and data collection.',
+        categories: ['Scraping'],
+        url: 'https://niuproxy.com',
+        keywords: [
+            'proxy',
+            'proxies',
+            'residential proxy',
+            'web scraping',
+            'AI agents',
+            'automation',
+            'data collection',
+            'SEO',
+            'ISP proxy',
+            'mobile proxy',
+            'datacenter proxy',
+            'API',
+        ],
+    },
+    {
+        name: 'NNZen',
+        description:
+            'Live OpenRouter AI model pricing, TTFT/throughput telemetry, and exact-ID Arena leaderboard rankings across 1,200+ models with a free read-only API and MCP server.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://nnzen.com',
+        keywords: ['ai', 'llm', 'openrouter', 'benchmarks', 'mcp', 'pricing'],
     },
     {
         name: 'No Code Website Builder',
@@ -256,6 +301,14 @@ export const resources: Resource[] = [
             'react',
             'arcticicestudio',
         ],
+    },
+    {
+        name: 'NOS Workspace',
+        description:
+            'Paste HTML, edit text on the rendered page, and share one link. For reports, presentations, portfolios and front-end prototypes.',
+        categories: ['Productivity'],
+        url: 'https://nos-workspace.com',
+        keywords: ['html', 'html editor', 'reports', 'presentations', 'portfolios', 'link sharing'],
     },
     {
         name: 'Notepad++',

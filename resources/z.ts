@@ -46,6 +46,14 @@ export const resources: Resource[] = [
         keywords: ['monitoring', 'uptime', 'ssl', 'dns', 'domain expiry', 'dmarc', 'spf', 'dkim', 'status page'],
     },
     {
+        name: 'Zumpo',
+        description:
+            'Build a social publishing queue, review messages and track delivery across connected accounts with TypeScript and Python SDKs.',
+        categories: ['Social Media', 'Marketing'],
+        url: 'https://zumpo.io',
+        keywords: ['api', 'webhooks', 'scheduling', 'typescript', 'python', 'mcp'],
+    },
+    {
         name: 'Zuzia.app',
         description: 'AI-powered server monitoring and task automation for Linux and VPS.',
         categories: ['Tooling', 'Performance', 'AI'],

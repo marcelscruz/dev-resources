@@ -81,6 +81,14 @@ export const resources: Resource[] = [
         keywords: ['ai tools', 'ai tools navigation', 'ai tools directory'],
     },
     {
+        name: 'MailCheck',
+        description:
+            'Disposable email, alias and MX domain verification tool and public JSON API covering 95,000+ domains with OpenAPI spec and a free no-key tier.',
+        categories: ['Email', 'Security', 'API Building'],
+        url: 'https://mailcheck.moersbergerit.de',
+        keywords: ['disposable email', 'email validation', 'mx', 'anti-spam', 'api', 'openapi'],
+    },
+    {
         name: 'Mailchimp',
         description:
             'Mailchimp helps small businesses do big things, with the right tools and guidance every step of the way.',
@@ -99,6 +107,14 @@ export const resources: Resource[] = [
             'Powerful Transactional Email APIs that enable you to send, receive, and track emails, built with developers in mind.',
         categories: ['Email', 'Marketing'],
         url: 'https://www.mailgun.com/',
+    },
+    {
+        name: 'Mailtrap',
+        description:
+            'Email API and SMTP for transactional and bulk email, with official SDKs, webhooks, email logs and inbound email.',
+        categories: ['Email'],
+        url: 'https://mailtrap.io/',
+        keywords: ['email api', 'smtp', 'transactional email', 'bulk email', 'webhooks', 'sdk'],
     },
     {
         name: 'MailVeri',
@@ -256,14 +272,6 @@ export const resources: Resource[] = [
         url: 'https://github.com/themeselection/materio-mui-react-nextjs-admin-template-free',
     },
     {
-        name: 'Materix',
-        description:
-            'Curated directory of AI tools for game developers, organized by task, asset type and engine, with guides and practical workflows.',
-        categories: ['AI', 'Learn', 'Tooling'],
-        url: 'https://materix.org/',
-        keywords: ['game development', 'ai tools directory', 'unity', 'godot', 'unreal'],
-    },
-    {
         name: 'Matomo',
         description: 'Matomo',
         categories: ['Analytics'],
@@ -351,11 +359,40 @@ export const resources: Resource[] = [
         url: 'https://www.microsoft.com/en-us/sql-server',
     },
     {
+        name: 'MinifyAssets',
+        description:
+            'Free browser-based tools to minify, format, and validate CSS, JavaScript, HTML, JSON, and more — nothing leaves your browser.',
+        categories: ['Tooling'],
+        url: 'https://minifyassets.com/',
+        keywords: [
+            'css minifier',
+            'js minifier',
+            'html minifier',
+            'json formatter',
+            'code validator',
+            'developer tools',
+            'web development',
+            'base64 encoder',
+            'regex tester',
+            'uuid generator',
+            'online tools',
+            'free tools',
+        ],
+    },
+    {
         name: 'Minimal Gallery',
         description: 'Hand-picked website inspiration, tools, domains and more.',
         categories: ['Design', 'UI', 'Inspiration'],
         url: 'https://minimal.gallery/',
         keywords: ['minimal', 'design', 'ui', 'inspiration'],
+    },
+    {
+        name: 'Mint',
+        description:
+            'AI 3D model generator, CC0 1.0 GLB model library (8,573+ free downloadable models), REST API, and hosted MCP server for Three.js, Blender, and game developers.',
+        categories: ['AI', 'Design', 'Tooling'],
+        url: 'https://mint.gg/',
+        keywords: ['3d', 'glb', 'mcp', 'cc0', 'threejs', 'gamedev', 'ai'],
     },
     {
         name: 'Mirage Cloud IA',
@@ -512,6 +549,27 @@ export const resources: Resource[] = [
         categories: ['CDN', 'Logo', 'Image'],
         url: 'https://motomarks.io',
         keywords: ['automotive', 'car', 'manufacturer', 'logo', 'cdn'],
+    },
+    {
+        name: 'MoveKit',
+        description:
+            '588 looping 3D exercise animation videos, posters, and JSON metadata for fitness apps, with a keyless sample API, MCP server, and TypeScript SDK.',
+        categories: ['Video', 'Animation', 'Library'],
+        url: 'https://movekit.com',
+        keywords: [
+            'exercise',
+            'fitness',
+            'workout',
+            '3d',
+            'animations',
+            'videos',
+            'api',
+            'mcp',
+            'metadata',
+            'react-native',
+            'expo',
+            'flutter',
+        ],
     },
     {
         name: 'MyPerfectResume',

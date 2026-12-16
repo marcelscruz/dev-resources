@@ -160,6 +160,14 @@ export const resources: Resource[] = [
         keywords: ['email validation', 'email verification', 'disposable email detection', 'email validation api'],
     },
     {
+        name: 'HiCellTek',
+        description:
+            'Cellular protocol debugging, 3GPP Release 19 RRC/NAS ASN.1 hex decoder, and IMEI/TAC radio capability REST API for mobile and telecom developers.',
+        categories: ['Testing', 'Tooling', 'Logging'],
+        url: 'https://hicelltek.com/',
+        keywords: ['3gpp', '5g', 'lte', 'asn1', 'rrc', 'nas', 'imei api', 'tac lookup', 'android debugging'],
+    },
+    {
         name: 'High Compress',
         description:
             'HighCompress is an incredibly powerful tool that can compress images upto 95%. Make your website load faster, optimize your images and boost SEO.',
@@ -183,6 +191,14 @@ export const resources: Resource[] = [
             'javascript plots',
             'ajax plots',
         ],
+    },
+    {
+        name: 'Highseat',
+        description:
+            'Cookieless web analytics with revenue on every breakdown, a typed npm package, a REST API with an OpenAPI file and an MCP server.',
+        categories: ['Analytics'],
+        url: 'https://highseat.com',
+        keywords: ['analytics', 'cookieless', 'privacy', 'revenue', 'funnels', 'mcp'],
     },
     {
         name: 'Himalayas',
@@ -248,6 +264,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'HorizonX',
+        description:
+            'Premium UI and code library for vibe coders, designers, and developers, with Figma assets, components, coded templates, and interactive tools.',
+        categories: ['Library', 'UI', 'Design'],
+        url: 'https://horizonx.so',
+        keywords: ['ui components', 'design system', 'figma', 'react', 'tailwind css', 'vibe coding'],
+    },
+    {
         name: 'Hostinger Website Builder',
         description:
             'Create a website or an online store easily with Hostinger Website Builder (formerly Zyro). Choose from hundreds of designer-made templates and launch your website in minutes.',
@@ -285,6 +309,14 @@ export const resources: Resource[] = [
         url: 'https://htmlreference.io/',
     },
     {
+        name: 'HTML Viewer',
+        description:
+            'Preview HTML in the browser. Paste HTML code or open an .html file and see the rendered page side by side with syntax-highlighted source code.',
+        categories: ['Editor', 'Tooling'],
+        url: 'https://htmlviewer.tools/',
+        keywords: ['html', 'html preview', 'html viewer', 'live preview', 'online editor'],
+    },
+    {
         name: 'HTML5 Accessibility',
         description: 'Get the current accessibility support status of HTML5 features across major browsers',
         categories: ['Accessibility'],
@@ -297,6 +329,14 @@ export const resources: Resource[] = [
         categories: ['Template'],
         url: 'https://html5up.net/',
         keywords: ['html5', 'css3', 'responsive', 'site template', 'website template'],
+    },
+    {
+        name: 'HtmlDrag',
+        description:
+            'Browser-based visual HTML and email editor for existing or AI-generated code, with canvas editing, targeted AI refinement, and 100+ free web tools.',
+        categories: ['Editor', 'Email', 'Tooling'],
+        url: 'https://htmldrag.com/',
+        keywords: ['html editor', 'visual html editor', 'email html', 'ai html', 'web tools'],
     },
     {
         name: 'HTMLrev',
