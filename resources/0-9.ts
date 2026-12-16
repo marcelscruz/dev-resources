@@ -69,6 +69,14 @@ export const resources: Resource[] = [
         url: 'https://4dayweek.io/',
     },
     {
+        name: '500Toolbox',
+        description:
+            '500+ free online tools: PDF, image, converters, calculators and developer utilities. 467 run on your device, 51 on the server. No signup.',
+        categories: ['Tooling', 'Productivity'],
+        url: 'https://www.500toolbox.com/',
+        keywords: ['tools', 'developer tools', 'pdf', 'image', 'converters', 'calculators', 'utilities'],
+    },
+    {
         name: '5dive',
         description:
             'Open-source runtime that runs Claude Code, Codex and other coding CLIs as persistent agents on your own server, with a shared task queue and an org chart.',

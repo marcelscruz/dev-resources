@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'PackDemo',
+        description:
+            'Chrome extension for recording interactive click-through product demos with local PII masking and self-hosted HTML, MP4, WebM, and Markdown exports.',
+        categories: ['Extension', 'Documentation', 'Tooling'],
+        url: 'https://packdemo.com',
+        keywords: ['chrome extension', 'product demo', 'interactive demo', 'documentation', 'self-hosted'],
+    },
+    {
         name: 'PageGuard',
         description:
             'Free all-in-one website health scanner. Checks SEO, ADA/WCAG accessibility, Core Web Vitals performance, and best practices in one scan. Paid plans add automated monitoring and alerts.',
@@ -117,6 +125,14 @@ export const resources: Resource[] = [
             'Continuous testing platform that helps to speed up the app testing by enabling end to end continuous testing for enterprises.',
         categories: ['Testing'],
         url: 'https://www.pcloudy.com/',
+    },
+    {
+        name: 'PDFCraft',
+        description:
+            'Open-source (MIT) Python OCR library, REST API, and Remote MCP server that converts scanned PDFs into clean Markdown or EPUB and translates books across 22 languages while preserving tables, LaTeX math, and reading order.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://pdfcraft.ai',
+        keywords: ['pdf ocr', 'pdf to markdown', 'mcp server', 'rag', 'document parsing', 'python', 'open source'],
     },
     {
         name: 'pdforge',
@@ -253,6 +269,14 @@ export const resources: Resource[] = [
         keywords: ['Productivity', 'Copilot', 'easy snippet search'],
     },
     {
+        name: 'Pik',
+        description:
+            'Native macOS menu bar color picker to sample any pixel on screen, save palettes, check contrast, and copy CSS/HEX/RGB/OKLCH values.',
+        categories: ['Color', 'Design'],
+        url: 'https://actnow.dev/pik',
+        keywords: ['color picker', 'macos', 'palette', 'hex', 'oklch', 'css', 'contrast'],
+    },
+    {
         name: 'Pilot Protocol',
         description:
             'Overlay network for AI agents: permanent virtual addresses, encrypted UDP tunnels, NAT traversal, and a trust model — plus an app store of agent-native apps.',
@@ -307,11 +331,27 @@ export const resources: Resource[] = [
         url: 'https://pixabay.com/',
     },
     {
+        name: 'Pixel Hotbar',
+        description:
+            'Choose from 100 pixel icons and export a Godot 4.3+ hotbar of up to eight slots with the selected PNGs and licenses.',
+        categories: ['Icon', 'UI'],
+        url: 'https://agents.reseorch-ai.com/pixel-hotbar',
+        keywords: ['godot', 'pixel art', 'hotbar', 'game development'],
+    },
+    {
         name: 'Pixel Love',
         description: 'Download 15,000 icons in 6 distictive styles made for professionals.',
         categories: ['Icon'],
         url: 'https://www.pixellove.com/',
         keywords: ['icons', 'line icons', 'vector icons', 'iOS icons', 'Android icons'],
+    },
+    {
+        name: 'PixelFx Studio',
+        description:
+            "Free browser library and live customizer for 244 MIT-licensed pixel art game VFX (based on Patch\\'s open-source pixelfx). Recolor, mirror, and export transparent PNG sprite sheets with Aseprite-style JSON—no signup required.",
+        categories: ['Animation', 'Open Source', 'Tooling'],
+        url: 'https://pixelfx.io/',
+        keywords: ['pixel art', 'game vfx', 'sprite sheets', '2d animation', 'game assets', 'mit'],
     },
     {
         name: 'PixelVault',
@@ -370,6 +410,14 @@ export const resources: Resource[] = [
             'Build your IT toolkit with the skills you need to excel in your job, including security best practices, server infrastructure and virtualization. Explore our IT courses now.',
         categories: ['Learn', 'Programming'],
         url: 'https://www.pluralsight.com/',
+    },
+    {
+        name: 'PolyDraft',
+        description:
+            'An AI website builder with SEO and GEO on autopilot. Every week it recommends keywords your site can win, with the data behind each, and writes the content.',
+        categories: ['Website Builder', 'AI'],
+        url: 'https://polydraft.ai',
+        keywords: ['AI website builder', 'SEO', 'GEO', 'no-code'],
     },
     {
         name: 'Polypane',
@@ -436,6 +484,14 @@ export const resources: Resource[] = [
         categories: ['Interview', 'Learn', 'Code Challenge'],
         url: 'https://prachub.com',
         keywords: ['interview', 'coding interview', 'leetcode alternative', 'system design', 'sql', 'machine learning'],
+    },
+    {
+        name: 'PreviewShip',
+        description:
+            'Instant frontend preview hosting for HTML, Markdown, PDF, and static build folders (dist/build/out) with fixed shareable HTTPS URLs, version rollback, CLI, and MCP server.',
+        categories: ['Hosting', 'Tooling', 'Prototyping'],
+        url: 'https://previewship.com',
+        keywords: ['static hosting', 'html preview', 'mcp', 'cli', 'prototyping', 'frontend'],
     },
     {
         name: 'Prime',

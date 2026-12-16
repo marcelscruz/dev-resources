@@ -36,6 +36,14 @@ export const resources: Resource[] = [
         url: 'https://www.offen.dev/',
     },
     {
+        name: 'Offline GIF Editor',
+        description:
+            'Browser-local offline GIF, WebP, APNG, and MP4 toolkit for developers to compress README/PR demo recordings, inspect frames, remove backgrounds, and export sprite sheets with zero server uploads.',
+        categories: ['Image', 'Tooling'],
+        url: 'https://offlinegifeditor.com',
+        keywords: ['gif', 'webp', 'apng', 'sprite sheet', 'image optimization', 'offline'],
+    },
+    {
         name: 'OffSeq Threat Radar',
         description:
             'Scan SBOMs and lockfiles for known vulnerabilities, ranked by CISA KEV, EPSS and exploit data, with SARIF output, a GitHub Action, REST API and MCP server.',
@@ -50,6 +58,14 @@ export const resources: Resource[] = [
         categories: ['Testing', 'Tooling', 'Accessibility'],
         url: 'https://royan.se/work/oh-my-android/',
         keywords: ['android', 'android emulator', 'adb', 'macos', 'mcp', 'layout inspector', 'talkback', 'rtl'],
+    },
+    {
+        name: 'OLEG x402 Tools',
+        description:
+            'Pay-per-call Base USDC (x402 v2) developer verification API and remote MCP server for DNS/TLS, webhook security, JSON Schema, SEO, x402 compliance probing, and GitHub repo health audits.',
+        categories: ['AI', 'API Building', 'Security'],
+        url: 'https://x402.fored.id/',
+        keywords: ['x402', 'mcp', 'security', 'dns', 'tls', 'seo', 'webhook', 'api'],
     },
     {
         name: 'Omnara',
@@ -86,6 +102,14 @@ export const resources: Resource[] = [
         url: 'https://onlineminitools.com/',
     },
     {
+        name: 'OnlineCompiler.io',
+        description:
+            'Online compiler for 46 languages, free with no account, plus a REST API that runs code and grades it against test cases.',
+        categories: ['Editor', 'Programming', 'Tooling'],
+        url: 'https://onlinecompiler.io',
+        keywords: ['online compiler', 'online ide', 'code execution api', 'code judge', 'autograder'],
+    },
+    {
         name: 'OnlineWebFonts',
         description: 'Fonts and icons for your next project.',
         categories: ['Icon', 'Font'],
@@ -119,6 +143,13 @@ export const resources: Resource[] = [
             'Make beautiful hybrid mobile apps using HTML5, CSS and JavaScript. Works with or without any framework including Angular, Meteor, React and Vue. iOS and Android.',
         categories: ['Programming'],
         url: 'https://onsen.io/',
+    },
+    {
+        name: 'Onyxcine PDF API',
+        description: 'HTML, Markdown, and JSON-to-PDF and OG card API on Chromium, with 50 free renders monthly.',
+        categories: ['API Building', 'Screenshot', 'Tooling'],
+        url: 'https://onyxcine.com/pdf',
+        keywords: ['pdf', 'html-to-pdf', 'screenshot', 'og-image', 'markdown'],
     },
     {
         name: 'Open Doodles',

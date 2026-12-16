@@ -33,6 +33,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Vaneform',
+        description:
+            'Website traffic estimates, domain intelligence, and bulk traffic REST API (up to 100 domains/call) plus a hosted MCP server with observation dates and confidence labels.',
+        categories: ['Analytics', 'Domain', 'SEO'],
+        url: 'https://vaneform.com',
+        keywords: ['website traffic', 'domain intelligence', 'seo', 'analytics', 'bulk api', 'mcp'],
+    },
+    {
         name: 'Vatis Tech',
         description:
             'Vatis Tech offers advanced speech-to-text technology, converting audio or video files into text with over 90% accuracy using proprietary deep-learning algorithms',
@@ -142,6 +150,14 @@ export const resources: Resource[] = [
         keywords: ['ai writing assistant', 'content marketing', 'content automation', 'content creation'],
     },
     {
+        name: 'VfxSmith',
+        description:
+            'AI-powered pixel art VFX studio for 2D game developers with 245 free MIT starter effects, live palette and layer editing, Godot 4 & Unity 2D exports, and a remote MCP server.',
+        categories: ['AI', 'Animation', 'Tooling'],
+        url: 'https://vfxsmith.com/',
+        keywords: ['pixel art', 'game vfx', 'sprite sheets', 'godot', 'unity 2d', 'mcp server', '2d animation'],
+    },
+    {
         name: 'Vibe Code Pipeline',
         description:
             'Vibe Code Pipeline is an interactive encyclopedia for AI agents, prompts, and vibe coding pipelines. Watch how agents loop, learn the patterns behind them, and build your own with confidence. Explore the catalog of 1006 agents and 1032 prompt templates, all designed to help you understand and create AI agents effectively.',
@@ -225,6 +241,14 @@ export const resources: Resource[] = [
         url: 'https://virtualcoffee.io/podcast/',
     },
     {
+        name: 'VisaPath',
+        description:
+            'Free zero-login search across 8.77M+ direct-ATS remote and visa-sponsored software engineering jobs cross-matched against official 10-country government sponsor registers.',
+        categories: ['Job', 'Remote'],
+        url: 'https://visaspaths.com/visa-jobs/',
+        keywords: ['visa sponsorship', 'jobs', 'remote', 'relocation', 'h1b', 'skilled worker'],
+    },
+    {
         name: 'Visily',
         description:
             'Visily leverages AI to generate stunning app wireframes and prototypes from various inputs such as text prompts, hand-drawn sketches, and screenshots of existing applications or websites.',
@@ -256,8 +280,8 @@ export const resources: Resource[] = [
     {
         name: 'Vitest',
         description:
-            'VitePress is a Vite-powered static site generator. It provides fast, modern, and lightweight documentation sites with native ESM support and instant hot reload.',
-        categories: ['Documentation'],
+            'Vitest is a Vite-native testing framework. It runs unit tests fast, supports ESM, TypeScript and JSX out of the box, and offers a Jest-compatible API.',
+        categories: ['Testing'],
         url: 'https://vitest.dev/',
         keywords: ['unit testing', 'vite', 'vitest', 'test runner', 'javascript', 'typescript', 'esm', 'fast testing'],
     },

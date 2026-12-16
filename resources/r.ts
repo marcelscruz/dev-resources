@@ -43,6 +43,14 @@ export const resources: Resource[] = [
         keywords: ['random color', 'color generator'],
     },
     {
+        name: 'RandomPalette',
+        description:
+            'Free browser-local 2-10 color palette generator with WCAG contrast, image color picker, and CSS/Tailwind v4 OKLCH export.',
+        categories: ['Color', 'Design', 'Accessibility'],
+        url: 'https://randompalette.com/',
+        keywords: ['color palette', 'tailwind', 'oklch', 'wcag', 'css', 'contrast'],
+    },
+    {
         name: 'RankWizard',
         description:
             'RankWizard is a programmatic SEO writer that writes your content for you. All you need is keywords and we will deliver your content in minutes.',
@@ -257,6 +265,14 @@ export const resources: Resource[] = [
         keywords: ['ai search', 'enterprise search', 'ai assistant', 'knowledge management'],
     },
     {
+        name: 'Refto Explore',
+        description:
+            'Free, no-signup gallery of curated web and product interface screenshots organized by category and visual style for design and frontend inspiration.',
+        categories: ['Inspiration', 'UI'],
+        url: 'https://refto.one/explore',
+        keywords: ['design inspiration', 'ui', 'web design', 'gallery', 'screenshots'],
+    },
+    {
         name: 'Related Repos',
         description:
             'Related Repos helps developers to discover open source projects that are related to each other. This can be useful to find alternative or complementary packages when building a full application. Data and results are updated daily.',
@@ -322,6 +338,14 @@ export const resources: Resource[] = [
         url: 'https://www.remove.bg/',
     },
     {
+        name: 'RemoveZero',
+        description:
+            'Server-side AI background removal API and free web editor with e-commerce/ID presets, edge defringe, 2D EDT sticker outlines, and 4x6 print sheets.',
+        categories: ['Image', 'AI', 'API Building'],
+        url: 'https://removezero.com',
+        keywords: ['background removal', 'image processing', 'cutout', 'ecommerce', 'api'],
+    },
+    {
         name: 'Render',
         description:
             'Render is a unified platform to build and run all your apps and websites with free SSL, global CDN, private networks and auto deploys from Git.',
@@ -362,6 +386,25 @@ export const resources: Resource[] = [
             'developer tools',
             'sdk',
             'saas',
+        ],
+    },
+    {
+        name: 'Reqode',
+        description:
+            'Reqode gives AI coding agents connected requirements and architecture context to build whole features, then helps teams verify implementation against specs.',
+        categories: ['Tooling'],
+        url: 'https://reqode.com',
+        keywords: [
+            'requirements management',
+            'AI coding agents',
+            'specifications',
+            'software architecture',
+            'MCP',
+            'traceability',
+            'code verification',
+            'test management',
+            'change requests',
+            'software engineering',
         ],
     },
     {
@@ -512,6 +555,22 @@ export const resources: Resource[] = [
         description: 'Develop .NET, ASP.NET, .NET Core, Xamarin or Unity applications on Windows, Mac, Linux.',
         categories: ['Editor', 'Programming'],
         url: 'https://www.jetbrains.com/rider/',
+    },
+    {
+        name: 'Rival Ads',
+        description:
+            'Tracks competitor ads across Meta, Google, TikTok and LinkedIn, archives every creative, and diffs weekly changes with an AI strategy read.',
+        categories: ['Marketing'],
+        url: 'https://rivalads.io',
+        keywords: ['competitor ads', 'ad intelligence', 'ad spy', 'Meta ads', 'Google ads'],
+    },
+    {
+        name: 'Rixl',
+        description:
+            'Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs.',
+        categories: ['Video', 'Image', 'Storage'],
+        url: 'https://rixl.com',
+        keywords: ['video', 'image', 'hls', 'transcoding', 'media api', 'cdn', 'sdk'],
     },
     {
         name: 'Roadmap SH',

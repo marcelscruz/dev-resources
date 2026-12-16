@@ -408,6 +408,14 @@ export const resources: Resource[] = [
         url: 'https://logrocket.com/',
     },
     {
+        name: 'LokiProxy',
+        description:
+            'LokiProxy offers free trials, Residential Proxies from $0.48/GB, and Unlimited Proxies at $10/hour for flexible, reliable data scraping.',
+        categories: ['Scraping'],
+        url: 'https://www.lokiproxy.com/',
+        keywords: ['lokiproxy', 'residential proxies', 'unlimited proxies', 'data scraping'],
+    },
+    {
         name: 'Looka',
         description: 'Make a logo and build a brand you love with Looka.',
         categories: ['Logo'],
@@ -446,6 +454,14 @@ export const resources: Resource[] = [
             'Free Illustrations and Icons for everyone. Use them for anything you like. Free for commercial and personal use.',
         categories: ['Illustration'],
         url: 'https://lukaszadam.com/illustrations',
+    },
+    {
+        name: 'LumioUI',
+        description:
+            'React Native and Expo UI library with 75 free MIT components, 3,072 icons and screen templates, installed as source with Reanimated motion.',
+        categories: ['UI', 'Animation', 'Icon'],
+        url: 'https://lumioui.com',
+        keywords: ['react native', 'expo', 'ui library', 'components', 'reanimated', 'nativewind'],
     },
     {
         name: 'Luqum',

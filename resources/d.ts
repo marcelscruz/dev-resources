@@ -278,6 +278,14 @@ export const resources: Resource[] = [
         url: 'https://devchallenges.io/',
     },
     {
+        name: 'DevData Kit',
+        description:
+            'Browser-local developer workbench for JSON viewer/diff, SQL ERD/cron, JWT/regex debugging, responsive HTML email building, and Consent Mode v2 GTM audits.',
+        categories: ['Tooling', 'Analytics', 'Email'],
+        url: 'https://devdata.windseed.app',
+        keywords: ['json', 'sql', 'jwt', 'regex', 'html email', 'gtm', 'consent mode', 'datalayer'],
+    },
+    {
         name: 'DevDocs',
         description:
             'Fast, offline, and free documentation browser for developers. Search 100+ docs in one web app including HTML, CSS, JavaScript, PHP, Ruby, Python, Go, C, C++, and many more.',
@@ -333,12 +341,28 @@ export const resources: Resource[] = [
         keywords: ['HTML CSS Javascript Web Development Coding Design'],
     },
     {
+        name: 'Dezigma',
+        description:
+            'Find brand logos, interface icons and emoji for websites and apps. Download available SVG or PNG assets, or use the public API to look up assets and get direct file URLs.',
+        categories: ['Icon'],
+        url: 'https://dezigma.com/en/',
+        keywords: ['svg', 'brand logos', 'icons', 'emoji', 'frontend'],
+    },
+    {
         name: 'Dhiwise',
         description:
             'Build React and Flutter Apps at blazing fast speed without compromising on code-quality and developer-experience.',
         categories: ['AI', 'Code Generator', 'Productivity'],
         url: 'https://dhiwise.com/',
         keywords: ['android', 'kotlin', 'node.js', 'sql', 'no-sql', 'design to code'],
+    },
+    {
+        name: 'DidItReset',
+        description:
+            'Free web tracker of verified OpenAI Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.',
+        categories: ['AI', 'Productivity', 'Tooling'],
+        url: 'https://diditreset.com',
+        keywords: ['codex', 'openai', 'usage limits', 'rate limits', 'reset tracker'],
     },
     {
         name: 'dif',
@@ -407,6 +431,14 @@ export const resources: Resource[] = [
             "The React codebase generator. Divjoy handles all the integration details. From routing to React hooks, you'll have everything you need to build something great.",
         categories: ['Programming', 'Template'],
         url: 'https://divjoy.com/',
+    },
+    {
+        name: 'docs-to-rag',
+        description:
+            'Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader.',
+        categories: ['AI', 'Scraping', 'Open Source'],
+        url: 'https://github.com/librevlad/docs-to-rag',
+        keywords: ['rag', 'llm', 'chunking', 'markdown', 'crawler', 'chroma', 'embeddings', 'python'],
     },
     {
         name: 'Doculator',

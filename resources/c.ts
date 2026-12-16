@@ -24,6 +24,14 @@ export const resources: Resource[] = [
         url: 'https://www.cakeresume.com/',
     },
     {
+        name: 'CallMeMCP',
+        description:
+            'Let your agent call their human: Claude Code, Codex and other coding agents ring your phone for a decision and you answer by voice. iPhone and Android.',
+        categories: ['AI', 'Tooling', 'Productivity'],
+        url: 'https://callmemcp.com',
+        keywords: ['claude code', 'codex', 'mcp', 'ai agents', 'human in the loop', 'notifications', 'phone call'],
+    },
+    {
         name: 'CandyIcons',
         description:
             'CandyIcons offers thousands of unique and amazing app icons that have not yet appeared elsewhere, saving you time in spotting the perfect icon for your product.',
@@ -135,6 +143,14 @@ export const resources: Resource[] = [
         keywords: ['frontend', 'Javascript', 'Vue', 'React', 'Angular', 'Certification', 'coding challenge'],
         categories: ['Programming', 'Resume', 'Code Challenge'],
         url: 'https://certificates.dev/',
+    },
+    {
+        name: 'Chain Casebook',
+        description:
+            'Sourced Solidity security cases and a free upgrade approval worksheet for recording storage layouts, initialization evidence, and administrator assignments.',
+        categories: ['Web3', 'Security'],
+        url: 'https://neatkitlab.com',
+        keywords: ['solidity', 'contract upgrades', 'release reviews'],
     },
     {
         name: 'Chain.Love',
@@ -277,6 +293,14 @@ export const resources: Resource[] = [
         url: 'https://www.checklist.design/',
     },
     {
+        name: 'Chert',
+        description:
+            'Connect an agent to iMessage or give it a FaceTime line. Developers can use a hosted audio agent or route calls to their own LiveKit room.',
+        categories: ['AI', 'Audio', 'Video'],
+        url: 'https://chert.dev',
+        keywords: ['facetime', 'imessage', 'livekit'],
+    },
+    {
         name: 'Choc UI',
         description:
             'Choc UI is a set of accessible and reusable components that are commonly used in web applications.',
@@ -328,17 +352,33 @@ export const resources: Resource[] = [
         keywords: ['chrome reader mode', 'reader mode chrome', 'chrome reading mode', 'reader mode in chrome'],
     },
     {
+        name: 'Chrome Secret Menus',
+        description:
+            'Guide to the hidden chrome:// pages in Chrome and Chromium browsers, what each one does, and which ones help with debugging.',
+        categories: ['Browser', 'Cheatsheet', 'Tooling'],
+        url: 'https://github.com/sparkyrider/chrome-secret-menus',
+        keywords: ['chrome', 'chromium', 'chrome urls', 'chrome flags', 'net-internals', 'debugging'],
+    },
+    {
         name: 'Circum Icons',
         description: 'Consistent open source icons as SVG for React, Vue and Svelte.',
         categories: ['Icon'],
         url: 'https://circumicons.com/',
     },
     {
+        name: 'CitedPulse',
+        description:
+            'AI search visibility and technical GEO audit tool for developers and SaaS teams, with a free AI crawler robots.txt and llms.txt checker across GPTBot, OAI-SearchBot, PerplexityBot, and ClaudeBot.',
+        categories: ['SEO', 'Analytics', 'Tooling'],
+        url: 'https://citedpulse.com',
+        keywords: ['geo', 'ai search', 'robots.txt', 'llms.txt', 'ai crawler', 'seo'],
+    },
+    {
         name: 'CiteReady',
         description:
             'AI search readiness (GEO) auditor checking 10 AI crawlers, /llms.txt compliance, and Schema.org JSON-LD entity graphs.',
         categories: ['AI', 'SEO', 'Tooling'],
-        url: 'https://cite.shipbastion.com/',
+        url: 'https://shipbastion.com/?mode=geo',
         keywords: ['ai search', 'geo', 'llms.txt', 'schema.org', 'robots.txt', 'seo'],
     },
     {
@@ -504,6 +544,27 @@ export const resources: Resource[] = [
         keywords: ['api gateway', 'llm api', 'claude code', 'codex', 'gemini cli', 'ai coding'],
     },
     {
+        name: 'Code Specimen',
+        description:
+            'Free browser extension for Chrome and Firefox. Hover over any element to see and copy its font, colours, spacing and CSS. No account, no tracking.',
+        categories: ['Browser'],
+        url: 'https://codespecimen.com/',
+        keywords: [
+            'browser extension',
+            'css inspector',
+            'font finder',
+            'color picker',
+            'eyedropper',
+            'typography',
+            'color palette',
+            'contrast checker',
+            'design tokens',
+            'tailwind css',
+            'web design',
+            'devtools alternative',
+        ],
+    },
+    {
         name: 'Code to go',
         description: 'Javascript code to go: Find updated snippets for common JavaScript use cases.',
         categories: ['Code Snippet', 'Programming'],
@@ -609,6 +670,14 @@ export const resources: Resource[] = [
             'Codementor is the largest community for developer mentorship and an on-demand marketplace for software developers. Get instant coding help, build projects faster, and read programming tutorials from our community of developers.',
         categories: ['Freelance'],
         url: 'https://www.codementor.io/',
+    },
+    {
+        name: 'Codemia',
+        description:
+            'Practice system design, object-oriented design and coding interviews with AI feedback, an AI mock interviewer and courses.',
+        categories: ['Interview', 'Learn'],
+        url: 'https://codemia.io',
+        keywords: ['system design', 'interview prep', 'mock interview', 'ai interviewer'],
     },
     {
         name: 'CodeMyUI',
@@ -911,6 +980,14 @@ export const resources: Resource[] = [
         url: 'https://colormind.io/',
     },
     {
+        name: 'ColorQueue',
+        description:
+            'Free zero-signup browser color studio with 183+ tools: palette generator, WCAG + APCA contrast checker with OKLCH Auto-Fix, 4K gradients, and WebGPU shaders.',
+        categories: ['Color', 'Accessibility', 'Design'],
+        url: 'https://colorqueue.com/',
+        keywords: ['color', 'palette', 'oklch', 'apca', 'wcag', 'contrast', 'gradients', 'shaders'],
+    },
+    {
         name: 'colors.lol',
         description: 'A fun way to discover interesting color combinations.',
         categories: ['Color'],
@@ -1013,6 +1090,14 @@ export const resources: Resource[] = [
         description: 'List of Computer Science courses with video lectures.',
         categories: ['Learn', 'Programming'],
         url: 'https://github.com/Developer-Y/cs-video-courses',
+    },
+    {
+        name: 'computer-use-mini',
+        description:
+            'Single zero-unsafe Rust MCP binary (~8 MB RAM, 21 tools) giving AI agents local desktop and signed-in Chrome control on Windows, Linux, and macOS.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://github.com/joenayer/computer-use-mini',
+        keywords: ['mcp', 'rust', 'computer use', 'desktop automation', 'chrome', 'ai agents'],
     },
     {
         name: 'Confetti Trigger',
@@ -1323,6 +1408,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Crontinel',
+        description:
+            'Laravel schedule and queue monitoring. Catch silent cron, queue, and agent failures before users do.',
+        categories: ['Tooling'],
+        url: 'https://crontinel.com',
+        keywords: ['Laravel', 'cron', 'queue', 'monitoring', 'developer tools'],
+    },
+    {
         name: 'Cruip',
         description:
             'Cruip is a gallery of premium and free HTML, Vue.js and React landing page templates for startups and SaaS.',
@@ -1487,6 +1580,23 @@ export const resources: Resource[] = [
             'Graph theory / network library for analysis and visualisation - compatible with CommonJS/Node.js/Browserify/Webpack, AMD/Require.js, npm, Bower, jspm, Meteor/Atmosphere, jQuery, and plain JS/JavaScript.',
         categories: ['Library', 'Programming'],
         url: 'https://js.cytoscape.org/',
+    },
+    {
+        name: 'CZC Tools',
+        description:
+            '15 free browser-local developer, image, and PDF tools: JSON tree/JSONPath, unified diff, SVG/PNG QR, multi-size ICO, EXIF strip, and PDF utilities. No signup.',
+        categories: ['Tooling', 'Productivity'],
+        url: 'https://czcai.cc/tools/en/',
+        keywords: [
+            'developer tools',
+            'json formatter',
+            'text diff',
+            'qr generator',
+            'pdf tools',
+            'image tools',
+            'privacy',
+            'browser utilities',
+        ],
     },
     {
         name: 'Código ao Ponto',

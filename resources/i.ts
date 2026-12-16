@@ -2,11 +2,25 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'IconAI.art',
+        description:
+            'Create app icons from prompts or reference images. Compare styles, refine details with comments, and export PNGs and platform icon packs.',
+        categories: ['Icon'],
+        url: 'https://iconai.art/',
+    },
+    {
         name: 'Iconbuddy',
         description:
             'Search, download, customize, edit over 100k+ open source icons. Iconbuddy is a powerful icon search engine and manager. It helps you download icons in SVG, PNG, WEBP, JSX, VUE, Base64 formats.',
         categories: ['Icon'],
         url: 'https://iconbuddy.app',
+    },
+    {
+        name: 'Icondusk',
+        description:
+            'Free icons for websites, apps and presentations. Free SVG and PNG icons, free for commercial use, no signup and no attribution required.',
+        categories: ['Icon', 'Design'],
+        url: 'https://icondusk.com',
     },
     {
         name: 'Iconic',
@@ -138,6 +152,14 @@ export const resources: Resource[] = [
         url: 'https://www.artify.co/illustrations-figma',
     },
     {
+        name: 'iLoveDevTool',
+        description:
+            'Free online developer tools: code playgrounds for Python, PHP, Java, C++, and Go, plus JSON/XML converters, formatters, text diff, and regex testing.',
+        categories: ['Tooling', 'Programming', 'Editor'],
+        url: 'https://www.ilovedevtool.com/en-US',
+        keywords: ['developer tools', 'playground', 'online compiler', 'json', 'formatter', 'diff', 'regex'],
+    },
+    {
         name: 'Image to ASCII',
         description:
             'Convert images locally into ASCII art for READMEs and terminals. Copy text or Markdown; export TXT, PNG, SVG, HTML, or ANSI. Free, no signup.',
@@ -174,6 +196,14 @@ export const resources: Resource[] = [
         description: 'Upscale and enhance your image by using the latest AI technology. Support batch process.',
         categories: ['AI', 'Image'],
         url: 'https://imgupscaler.com',
+    },
+    {
+        name: 'InboxIt DevOps',
+        description:
+            'Create temporary inboxes for automated email tests and send transactional email through an API or SMTP.',
+        categories: ['Email', 'Testing'],
+        url: 'https://inboxit.wtf/devops/',
+        keywords: ['email testing', 'sandbox', 'smtp', 'transactional email'],
     },
     {
         name: 'inboxsink',

@@ -18,6 +18,23 @@ export const resources: Resource[] = [
         keywords: ['design', 'ui', 'figma', 'free-figma-templates', 'uiKitsAndLibraries'],
     },
     {
+        name: 'SaaSCity',
+        description:
+            'Gamified directory of 1,700+ SaaS, startups and AI tools on a live city map. List free, launch every Monday, get a DR 66 dofollow backlink.',
+        categories: ['Marketing'],
+        url: 'https://saascity.io',
+        keywords: [
+            'saas directory',
+            'startup directory',
+            'ai tools directory',
+            'product launch',
+            'launch platform',
+            'backlinks',
+            'indie hackers',
+            'marketing',
+        ],
+    },
+    {
         name: 'SaaSCurate',
         description: 'SaaSCurate is a community-driven platform where SaaS founders launch and grow their products.',
         categories: ['Marketing', 'Startup'],
@@ -45,6 +62,14 @@ export const resources: Resource[] = [
             'Safari is the best way to see the sites on iPhone, iPad, and Mac. Safari Technology Preview gives you an early look at upcoming web technologies in macOS and iOS.',
         categories: ['Browser'],
         url: 'https://developer.apple.com/safari/technology-preview/',
+    },
+    {
+        name: 'Saqr',
+        description:
+            'AI security testing for live web apps: agents run a penetration test from the outside and return each finding with proof and a fix prompt for your coding tool.',
+        categories: ['Security', 'Testing', 'AI'],
+        url: 'https://usesaqr.com',
+        keywords: ['ai security testing', 'penetration testing', 'pentest', 'web app security', 'vibe coding'],
     },
     {
         name: 'Say About Us',
@@ -434,6 +459,14 @@ export const resources: Resource[] = [
         url: 'https://shipped.club',
     },
     {
+        name: 'ShipReady Metrics',
+        description:
+            'Read-only readiness scanner that checks AI-built and vibe-coded apps for security and vulnerability gaps and ranks the top fixes to make next.',
+        categories: ['Security', 'AI'],
+        url: 'https://shipreadymetrics.com',
+        keywords: ['security', 'vulnerability', 'code-scanning', 'devsecops', 'readiness'],
+    },
+    {
         name: 'Shipvela',
         description:
             'Host static websites and React/Vite frontends from GitHub or the CLI, with custom domains and managed HTTPS.',
@@ -504,6 +537,14 @@ export const resources: Resource[] = [
         url: 'https://simpleanalytics.com/',
     },
     {
+        name: 'Simple But How',
+        description:
+            'Ad-free typography reference and web toolkit featuring open-licence alternatives to 112 commercial typefaces with glyph specimens, live CSS font testers, and a 1,011-symbol Unicode/HTML/CSS copy table.',
+        categories: ['Font', 'Design', 'Tooling'],
+        url: 'https://www.simplebuthow.com/',
+        keywords: ['fonts', 'typography', 'open source fonts', 'unicode', 'css'],
+    },
+    {
         name: 'Simple Icons',
         description: '1493 Free SVG icons for popular brands.',
         categories: ['Icon'],
@@ -557,6 +598,14 @@ export const resources: Resource[] = [
         categories: ['Extension'],
         url: 'https://sitepeel.dev/',
         keywords: ['developer tools', 'design tools', 'browser extension', 'web design', 'website cloner'],
+    },
+    {
+        name: 'SiteReady AI',
+        description:
+            'Stateless web scanner that runs automated WCAG 2.2 AA DOM checks, generates spec-compliant llms.txt v2.1 files, and builds public scorecards.',
+        categories: ['Accessibility', 'SEO', 'Testing'],
+        url: 'https://siteready.agiscorecard.com',
+        keywords: ['accessibility', 'a11y', 'wcag', 'llms.txt', 'ai agents', 'mcp', 'seo checker'],
     },
     {
         name: 'SiteSee',
@@ -665,6 +714,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Slashtype',
+        description:
+            'Native Swift macOS menu-bar text expander with multi-Mac cloud snippet sync and one-click import from TextExpander, Alfred, Espanso, and Raycast.',
+        categories: ['Productivity', 'Tooling'],
+        url: 'https://slashtype.co',
+        keywords: ['macos', 'text expander', 'snippets', 'productivity', 'alfred', 'raycast', 'espanso'],
+    },
+    {
         name: 'Slate',
         description: 'Automation platform for SEO, Web and Content Teams',
         categories: ['Marketing', 'SEO', 'AI'],
@@ -707,17 +764,25 @@ export const resources: Resource[] = [
         url: 'https://www.smashingmagazine.com/the-smashing-newsletter/',
     },
     {
+        name: 'SMSala',
+        description:
+            'SMSala is a global business messaging platform providing reliable SMS, Voice, WhatsApp, and communication solutions for businesses worldwide.',
+        categories: ['Marketing'],
+        url: 'https://smsala.com/en/',
+    },
+    {
+        name: 'SnapApp',
+        description:
+            'Native macOS screenshot, annotation, PII redaction, and offline OCR app for bug reports and docs, installable via Homebrew Cask or Mac App Store.',
+        categories: ['Screenshot', 'Tooling', 'Productivity'],
+        url: 'https://snapapp.im',
+        keywords: ['screenshot', 'macos', 'redaction', 'annotation', 'ocr', 'bug report', 'homebrew'],
+    },
+    {
         name: 'snappify',
         description: 'Snappify helps you to create beautiful code snippets with ease.',
         categories: ['Code Snippet'],
         url: 'https://snappify.io/',
-    },
-    {
-        name: 'SnappyKit',
-        description:
-            '40+ free browser-based image tools with a developer focus: favicon/ICO generation, image-to-Base64, image-to-PDF, plus 40+ conversion pairs (incl. HEIC), compression, resizing and EXIF cleanup. All processing runs client-side; files never leave the device.',
-        categories: ['Image', 'Design', 'Productivity'],
-        url: 'https://snappykit.site',
     },
     {
         name: 'Snipit',
@@ -802,6 +867,14 @@ export const resources: Resource[] = [
             'JavaScript',
             'C#',
         ],
+    },
+    {
+        name: 'SOMA AI Emission Factors',
+        description:
+            'Python package and MCP server that estimate the carbon, energy and water of AI API calls from token counts, with integrations for LiteLLM, LangChain, LlamaIndex, Haystack, OpenTelemetry, Langfuse and Helicone. Free for non-commercial use.',
+        categories: ['AI'],
+        url: 'https://somaai.earth/ai-footprint/developers',
+        keywords: ['ai carbon footprint', 'llm emissions', 'token carbon', 'mcp server', 'emission factors'],
     },
     {
         name: 'Soro',
@@ -935,6 +1008,14 @@ export const resources: Resource[] = [
             'Squarespace is the all-in-one solution for anyone looking to create a beautiful website. Domains, eCommerce, hosting, galleries, analytics, and 24/7 support all included.',
         categories: ['Website Builder'],
         url: 'https://www.squarespace.com/',
+    },
+    {
+        name: 'SqueezyBridge',
+        description:
+            'Drop-in Lemon Squeezy /v1/licenses/* compatibility bridge for Stripe Checkout and webhooks, with live curl sandbox, MIT spec, and self-hosted Worker kit.',
+        categories: ['API Building', 'Tooling', 'Open Source'],
+        url: 'https://tools.intellifin.org/squeezy-bridge',
+        keywords: ['lemon squeezy alternative', 'stripe licensing', 'cloudflare workers', 'license api', 'webhooks'],
     },
     {
         name: 'Squoosh',
@@ -1103,6 +1184,22 @@ export const resources: Resource[] = [
             "Sublime Text is a sophisticated text editor for code, markup and prose. You'll love the slick user interface, extraordinary features and amazing performance.",
         categories: ['Editor', 'Programming'],
         url: 'https://www.sublimetext.com/',
+    },
+    {
+        name: 'SubmitMyStartup',
+        description:
+            'An MCP server, planner and API that find where to submit your startup: free startup directories, launch sites and Product Hunt alternatives.',
+        categories: ['Startup'],
+        url: 'https://submitmystartup.com/',
+        keywords: [
+            'mcp server',
+            'startup directories',
+            'launch directories',
+            'product hunt alternatives',
+            'saas directories',
+            'submit your startup',
+            'ai tools for founders',
+        ],
     },
     {
         name: 'Supabase',

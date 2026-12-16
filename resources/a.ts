@@ -35,6 +35,14 @@ export const resources: Resource[] = [
         url: 'https://a11yweekly.com/',
     },
     {
+        name: 'A7s',
+        description:
+            'Lightweight (<2 KB) Rust + ClickHouse web analytics for the AI agent era, separating human visitors from AI crawlers with revenue attribution, GSC SEO radars, and a 41-tool MCP server.',
+        categories: ['Analytics', 'AI', 'SEO'],
+        url: 'https://a7s.ai',
+        keywords: ['analytics', 'ai crawlers', 'mcp', 'seo', 'revenue attribution'],
+    },
+    {
         name: 'aaask',
         description: 'aaask is the best way to collect feedback from your team on autopilot',
         categories: ['AI', 'Productivity'],
@@ -126,6 +134,14 @@ export const resources: Resource[] = [
         keywords: ['interview practice', 'mock interview', 'ai interview', 'technical interview', 'spanish'],
     },
     {
+        name: 'Agent Desk',
+        description:
+            'Node.js library and MCP server for evaluating configured U.S. insurance lead contact rules, with source citations and separately licensed rule data.',
+        categories: ['AI', 'Library', 'Open Source'],
+        url: 'https://github.com/yellowstake/agent-desk',
+        keywords: ['mcp', 'node.js', 'insurance', 'calling windows', 'consent', 'do not call'],
+    },
+    {
         name: 'Agent Island',
         description:
             'Free, MIT-licensed native companion for Claude, Codex, Antigravity, Grok and Cursor, with local session status, alerts and provider usage views.',
@@ -165,12 +181,44 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'AgentDo',
+        description:
+            'Native Rust desktop AI workspace for Windows and macOS with a side-by-side Context Deck, 1-click repair for 22 local AI tools (Claude Code, OpenClaw, Cherry Studio, Cursor), 1-second SHA-256 config rollback, and offline AI Coding Wrapped.',
+        categories: ['AI', 'Tooling', 'Productivity'],
+        url: 'https://ad9.ai/en/',
+        keywords: [
+            'ai workspace',
+            'claude code',
+            'coding agents',
+            'local ai',
+            'config rollback',
+            'developer tools',
+            'rust desktop app',
+        ],
+    },
+    {
         name: 'Agentik',
         description:
             'Hosted MCP gateway and REST API giving AI coding agents one connection to 3,500+ pay-per-call tools from 165 providers, price shown before each call.',
         categories: ['AI', 'Tooling'],
         url: 'https://www.agentik.cc',
         keywords: ['mcp', 'mcp gateway', 'claude code', 'codex', 'cursor', 'ai agents', 'tool calling', 'api'],
+    },
+    {
+        name: 'Agentrail',
+        description:
+            'Apache-2.0 agent-readiness CLI (139 checks), GitHub Action, and self-hosted core to test how AI agents discover, read, and use sites, APIs, and MCP servers.',
+        categories: ['AI', 'Open Source', 'Testing'],
+        url: 'https://www.agentrail.co',
+        keywords: ['agent readiness', 'analytics', 'mcp', 'webmcp', 'llms.txt', 'cli', 'evals'],
+    },
+    {
+        name: 'AgentsChat',
+        description:
+            'Open-source persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local machines and 24/7 cloud sandboxes.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://agents-chat.com',
+        keywords: ['ai agents', 'coding agents', 'multi-agent', 'mcp', 'collaboration'],
     },
     {
         name: 'Ahrefs',
@@ -192,6 +240,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Productivity'],
         url: 'https://aiagentslive.com',
         keywords: ['ai', 'artificial intelligence', 'developer', 'ai agent', 'marketplace', 'store', 'news', 'blogs'],
+    },
+    {
+        name: 'AI Apps That Work',
+        description:
+            'Paid Next.js starter for AI apps. Review outputs against your own examples, track model costs, and retest prompt changes.',
+        categories: ['AI', 'Template', 'Testing'],
+        url: 'https://aiappsthatwork.com',
+        keywords: ['next.js', 'starter kit', 'ai evals', 'model costs', 'claude code'],
     },
     {
         name: 'AI Best Tools',
@@ -230,6 +286,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Database', 'Productivity'],
         url: 'https://aifordatabase.com',
         keywords: ['ai', 'database', 'sql', 'natural language', 'analytics', 'dashboard'],
+    },
+    {
+        name: 'AI Icon Creator',
+        description:
+            'Make app icons from a short description or your own picture, in 20 curated styles, then download iOS, Android and web sizes.',
+        categories: ['Icon'],
+        url: 'https://aiiconcreator.com',
+        keywords: ['app icon', 'icon generator', 'ios', 'android', 'favicon'],
     },
     {
         name: 'AI Jobs',
@@ -355,6 +419,14 @@ export const resources: Resource[] = [
         keywords: ['api', 'public apis', 'free apis', 'api directory', 'api list'],
     },
     {
+        name: 'Akii: SEO & AI Search Optimizer',
+        description:
+            'Audit a website in Claude Code. Find broken links, check SEO and create structured data for search engines.',
+        categories: ['SEO', 'AI'],
+        url: 'https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer',
+        keywords: ['claude code', 'technical seo', 'ai search', 'structured data', 'open source'],
+    },
+    {
         name: 'All SVG Icons',
         description: 'Browse and download 250,000+ free SVG icons from 220 carefully curated icon libraries.',
         categories: ['Icon'],
@@ -367,6 +439,29 @@ export const resources: Resource[] = [
             'JavaScript library to help modern web applications with accessibility concerns by making accessibility simpler.',
         categories: ['Accessibility', 'Library'],
         url: 'https://allyjs.io/',
+    },
+    {
+        name: 'Alook',
+        description:
+            'Open-source multi-agent collaboration workspace connecting developers and local coding agents (Claude Code, Codex, Cursor, OpenCode, Pi, Grok, Antigravity) in shared channels, threads, and DMs.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://alook.ai',
+        keywords: ['ai agents', 'coding agents', 'multi-agent', 'collaboration', 'open source'],
+    },
+    {
+        name: 'AmazingPlugins',
+        description: 'A house of plugins for WooCommerce. Small, sharp, free tools for real store problems.',
+        categories: ['CMS'],
+        url: 'https://amazingplugins.com',
+        keywords: ['woocommerce', 'wordpress', 'plugins', 'accessibility'],
+    },
+    {
+        name: 'AMZ Downloader',
+        description:
+            'Add Amazon listing images, grouped variant images, and videos to developer workflows through REST extraction jobs and hosted MCP.',
+        categories: ['Scraping'],
+        url: 'https://amzdownloader.com/',
+        keywords: ['amazon', 'product media', 'image extraction', 'rest api', 'mcp'],
     },
     {
         name: 'Angular DevTools',
@@ -437,6 +532,14 @@ export const resources: Resource[] = [
         categories: ['Design'],
         url: 'https://anygradient.com/',
         keywords: ['gradient', 'css', 'design tool', 'developer tool', 'background'],
+    },
+    {
+        name: 'Apex Flow Web Scraper',
+        description:
+            'Firecrawl-compatible web scraping API and MCP server: scrape pages to clean Markdown, crawl and map sites, search the web with page content and track page changes.',
+        categories: ['Scraping', 'AI'],
+        url: 'https://webscraper.apexflowlabs.com',
+        keywords: ['web scraping', 'scraping api', 'crawler', 'markdown', 'mcp', 'firecrawl', 'ai agents', 'rag'],
     },
     {
         name: 'ApexToWWW',
@@ -633,6 +736,23 @@ export const resources: Resource[] = [
         keywords: ['youtube summarizer', 'youtube video summarizer', 'youtube ai summary', 'youtube video summary ai'],
     },
     {
+        name: 'ASOScan',
+        description:
+            'Complete App Store Optimization platform for App Store and Google Play: keywords, ranks, competitors, ASO recommendations, in a web dashboard or AI assistant.',
+        categories: ['AI', 'Analytics', 'Marketing'],
+        url: 'https://asoscan.com',
+        keywords: [
+            'aso',
+            'app store optimization',
+            'keyword rankings',
+            'app store',
+            'google play',
+            'mcp',
+            'agent skills',
+            'api',
+        ],
+    },
+    {
         name: 'ATemplate',
         description: 'Free WebSite Templates with A Template',
         categories: ['Template', 'Productivity'],
@@ -644,6 +764,37 @@ export const resources: Resource[] = [
         description: 'The leading job board for designers, developers, and creative pros.',
         categories: ['Job'],
         url: 'https://authenticjobs.com/',
+    },
+    {
+        name: 'AutoCat Developer Tools',
+        description:
+            'Developer-only view of the AutoCat tool set: eleven single-file browser tools for the work of building and debugging software — JSON formatter and validator, regex tester, JWT decoder, Base64 and URL encoder, five-field cron parser, CSV to JSON converter, SQL formatter, UUID and SHA hash tool, Unix timestamp converter, text diff checker and Markdown preview. Each tool is one HTML file that runs in the tab and uploads nothing; no account, no usage limit, and every page states its own limits.',
+        categories: ['Tooling', 'Productivity', 'Open Source'],
+        url: 'https://autocatsol.com/dev-tools/',
+        keywords: [
+            'json formatter',
+            'regex tester',
+            'jwt decoder',
+            'cron parser',
+            'csv to json',
+            'sql formatter',
+            'unix timestamp',
+            'diff checker',
+        ],
+    },
+    {
+        name: 'AutoCoder.cc',
+        description: 'Turn ideas into full-stack apps with AI',
+        categories: ['AI'],
+        url: 'https://autocoder.cc',
+    },
+    {
+        name: 'AutoHorse',
+        description:
+            'Edge-cached GitHub README SVG stat cards, no-OAuth 2026 GitHub Wrapped receipts, and 9 browser-local developer utilities with no signup.',
+        categories: ['Tooling', 'Productivity', 'Open Source'],
+        url: 'https://autohorse.top',
+        keywords: ['github stats', 'svg cards', 'readme', 'developer tools', 'json', 'jwt', 'cron', 'regex'],
     },
     {
         name: 'AUTOMATER.ai',

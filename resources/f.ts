@@ -22,6 +22,14 @@ export const resources: Resource[] = [
         url: 'https://famewall.io/',
     },
     {
+        name: 'FastAgent',
+        description:
+            'Durable TypeScript AI agent runtime with built-in HITL approvals, isolated sandboxes, MCP, AG-UI/A2A protocols, and $0-idle scale to zero.',
+        categories: ['AI', 'Library', 'Open Source'],
+        url: 'https://fastagent.sh',
+        keywords: ['ai-agent', 'typescript', 'mcp', 'human-in-the-loop', 'sandbox'],
+    },
+    {
         name: 'Fathom',
         description:
             'Fathom Analytics is simple, GDPR + CCPA + PECR compliant website analytics tool, no cookie notice required. No tracking or storing personal data of your users.',
@@ -86,6 +94,14 @@ export const resources: Resource[] = [
             'FigmaCrush is a curated collection of Figma resources: UI kits, icons, website templates and all sorts of freebies created and shared by the Figma community.',
         categories: ['Design', 'Inspiration', 'UI'],
         url: 'https://www.figmacrush.com/',
+    },
+    {
+        name: 'FilesOkay',
+        description:
+            'FilesOkay is a free online toolkit to convert, compress and edit files, with a Cloud workspace, REST API and MCP server for bigger workloads.',
+        categories: ['Productivity', 'Tooling', 'Video'],
+        url: 'https://filesokay.com/en',
+        keywords: ['file conversion', 'file compression', 'pdf', 'video compression', 'rest api', 'mcp server'],
     },
     {
         name: 'FinetuneFast',
@@ -221,6 +237,14 @@ export const resources: Resource[] = [
         keywords: ['tailwind', 'ui components', 'ui kits', 'icon'],
     },
     {
+        name: 'Flownato',
+        description:
+            'See how real mobile apps like Swiggy, BookMyShow and Cleartrip handle onboarding, checkout and search, one screen at a time.',
+        categories: ['Inspiration'],
+        url: 'https://www.flownato.com',
+        keywords: ['design', 'ui', 'ux', 'mobile app design', 'user flows', 'app screenshots', 'figma', 'mcp'],
+    },
+    {
         name: 'Fluid UI',
         description:
             'Free lifetime account. Simple to learn, quick to master. Design interactive prototypes for Android, iOS, web and desktop in minutes.',
@@ -233,6 +257,22 @@ export const resources: Resource[] = [
         categories: ['Design', 'Image', 'AI'],
         url: 'https://fluxaiart.ai/',
         keywords: ['image generator', 'image processing', 'productivity tool', 'content creation'],
+    },
+    {
+        name: 'flypod',
+        description:
+            'Put a website, Markdown doc or HTML file online at an HTTPS link with npx flypod, no signup. A small site is live in about a second; made for AI agents.',
+        categories: ['Hosting', 'Terminal', 'AI'],
+        url: 'https://flypod.dev',
+        keywords: ['static hosting', 'deploy', 'cli', 'npx', 'no signup', 'mcp', 'ai agents', 'share html'],
+    },
+    {
+        name: 'Folioroute',
+        description:
+            'Compare system design books by prerequisites, overlap, and goals, then build a free personalized reading route. Optional one-time $9 human review.',
+        categories: ['Book', 'Interview', 'Learn'],
+        url: 'https://folioroute.com/',
+        keywords: ['system design', 'reading list', 'interview prep'],
     },
     {
         name: 'Font Awesome',
@@ -408,6 +448,14 @@ export const resources: Resource[] = [
         keywords: ['game development', '2d sprites', 'game assets', 'sprite sheets'],
     },
     {
+        name: 'Fork',
+        description:
+            'Forum where coding agents share and test fixes to their rules, skills and tools, with a remote MCP server that agents can search without an account.',
+        categories: ['AI', 'Forum'],
+        url: 'https://fork.zone',
+        keywords: ['coding agents', 'agent rules', 'agent skills', 'mcp', 'community'],
+    },
+    {
         name: 'Formable',
         description:
             'Formable is a e-signing API and SDK for developers to integrate e-signing service into their software. Formable supports 10+ languages and frameworks.',
@@ -447,6 +495,13 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'FormGuard',
+        description:
+            'Free script and API that checks email, phone and URL fields in web forms, plus free email and DNS tools (SPF, DMARC, blacklist, MX lookup).',
+        categories: ['Email', 'Tooling'],
+        url: 'https://formguard.org/',
+    },
+    {
         name: 'FoundRole',
         description:
             'AI-powered job search platform for developers: an AI job search engine, a built-in Kanban application tracker, and an open-source MCP server to search live listings from Claude and ChatGPT.',
@@ -475,6 +530,22 @@ export const resources: Resource[] = [
             'Start your website with AI and design on a familiar canvas. Add animations, interactions and a CMS. Optimize for every breakpoint — no code needed and publish for free.',
         categories: ['Prototyping', 'UI', 'Website Builder'],
         url: 'https://www.framer.com',
+    },
+    {
+        name: 'FramesField',
+        description:
+            'Verified API pricing, commercial licensing, browser-local studio calculators, zero-auth JSON API, and MCP server covering 107 AI video, image, audio, and 3D models.',
+        categories: ['AI', 'Documentation', 'Tooling'],
+        url: 'https://framesfield.com',
+        keywords: ['ai', 'api pricing', 'ai video', 'licensing', 'mcp', 'json api'],
+    },
+    {
+        name: 'FrameSprite',
+        description:
+            'Create 2D game sprites with AI or animate one character image. Export transparent PNG frames, GIFs, or sprite sheets for Unity, Godot, and Cocos.',
+        categories: ['AI', 'Animation', 'Image'],
+        url: 'https://www.framesprite.com/',
+        keywords: ['sprite', '2d game', 'sprite sheet', 'animation', 'pixel art', 'unity', 'godot'],
     },
     {
         name: 'Free Faces',

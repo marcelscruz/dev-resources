@@ -10,6 +10,14 @@ export const resources: Resource[] = [
         keywords: ['file manager', 'image browser', 'color filter', 'designer tool', 'design file organization'],
     },
     {
+        name: 'EarlyStageStartups.com',
+        description:
+            "Join a startup while it's still early. EarlyStageStartups.com lists open jobs at pre-seed, seed, and Series A startups.",
+        categories: ['Job'],
+        url: 'https://earlystagestartups.com',
+        keywords: ['jobs', 'startups', 'careers', 'recruiting'],
+    },
+    {
         name: 'EASEOUT',
         description:
             'Coding tutorials about CSS, HTML, JavaScript, and articles about design creativity & modern web development technology.',
@@ -29,6 +37,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Writing'],
         url: 'https://easy-peasy.ai/',
         keywords: ['ai', 'chat', 'image generator', 'gpt', 'audio transcription', 'templates'],
+    },
+    {
+        name: 'Easypanel',
+        description:
+            'Self-hosted app and database deployment dashboard: run Docker and Compose, connect Git, manage SSL, backups and logs on servers you control.',
+        categories: ['Tooling'],
+        url: 'https://easypanel.io',
+        keywords: ['self-hosting', 'Docker', 'deployment', 'Compose', 'databases', 'SSL', 'DevOps', 'Git', 'backups'],
     },
     {
         name: 'Eclipse',
@@ -148,6 +164,14 @@ export const resources: Resource[] = [
         url: 'https://emberwork.com/',
     },
     {
+        name: 'EmpirioLabs AI',
+        description:
+            'Specialized AI model hosting for open, proprietary, and custom stacks, with an OpenAI-compatible API, GPU Cloud instances, MCP, and hosted agents.',
+        categories: ['AI', 'Cloud Computing', 'API Building'],
+        url: 'https://empiriolabs.ai',
+        keywords: ['ai api', 'model hosting', 'openai-compatible', 'gpu cloud', 'mcp', 'hosted agents', 'multimodal'],
+    },
+    {
         name: 'Encore',
         description:
             'The end-to-end backend development platform that automatically provisions all your cloud infrastructure, based on your business logic.',
@@ -172,6 +196,24 @@ export const resources: Resource[] = [
         description: 'Strap in and take your React applications to the next level.',
         categories: ['Learn', 'Programming'],
         url: 'https://epicreact.dev/',
+    },
+    {
+        name: 'EU & Nordic Open Data MCP',
+        description:
+            'Open-source MCP server giving AI agents read-only tools over official EU and Nordic open data: TED tenders, sanctions, VIES VAT, ECB FX and company registers.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://github.com/itulo/eu-nordic-open-data-mcp',
+        keywords: [
+            'mcp server',
+            'model context protocol',
+            'open data',
+            'eu',
+            'ted',
+            'sanctions',
+            'vat',
+            'ecb',
+            'ai agents',
+        ],
     },
     {
         name: 'EveryInfra',
@@ -215,10 +257,35 @@ export const resources: Resource[] = [
         url: 'https://exercism.io/',
     },
     {
+        name: 'Expired Auctions',
+        description:
+            'No Junk, Only the best! Find Expired Domain auctions worth bidding on. Top 100 domains curated and rated daily.',
+        categories: ['Domain'],
+        url: 'https://expiredauctions.com',
+        keywords: [
+            'domain',
+            'domains',
+            'domain names',
+            'expired auctions',
+            'expired domains',
+            'domain investing',
+            'domain lists',
+            'domain auctions',
+        ],
+    },
+    {
         name: 'explainshell',
         description: 'Match command-line arguments to their help text.',
         categories: ['Terminal'],
         url: 'https://explainshell.com/',
+    },
+    {
+        name: 'ExploitFirst',
+        description:
+            'Vulnerability triage directory and SBOM scanner combining CISA KEV, FIRST EPSS scores, OSV package fixes, Patch SLA calculator, CLI, and MCP server.',
+        categories: ['Security', 'Tooling', 'AI'],
+        url: 'https://cve.novaerp.vn',
+        keywords: ['cve', 'cisa kev', 'epss', 'sbom', 'osv', 'vulnerability scanner', 'devsecops', 'mcp server'],
     },
     {
         name: 'ExtendsClass',

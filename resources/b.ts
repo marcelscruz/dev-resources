@@ -45,14 +45,6 @@ export const resources: Resource[] = [
         ],
     },
     {
-        name: 'barcodegen.net',
-        description:
-            'Free online barcode generator and image API for 35 symbologies: Code 128, EAN-13, UPC-A, QR Code, Data Matrix, PDF417. No API key, signup or watermark.',
-        categories: ['API Building', 'Image', 'Tooling'],
-        url: 'https://www.barcodegen.net/',
-        keywords: ['barcode', 'qr code', 'ean-13', 'upc-a', 'code 128', 'image api', 'svg'],
-    },
-    {
         name: 'Barra',
         description: 'Website Toolbar Built to Improve Conversion rate by simplifying UX',
         categories: ['Marketing', 'UX', 'Analytics'],
@@ -87,6 +79,14 @@ export const resources: Resource[] = [
             'BCMS, a headless CMS provides flexible content modeling for creative projects in Next.js, Gatsby.js, and Nuxt.js.',
         categories: ['Productivity', 'Website Builder'],
         url: 'https://thebcms.com/',
+    },
+    {
+        name: 'Beamfar',
+        description:
+            'EU-hosted website uptime, SSL/DNS/SEO drift, and passive security monitoring with a read-only MCP server.',
+        categories: ['Performance', 'Security', 'SEO'],
+        url: 'https://beamfar.com',
+        keywords: ['uptime monitoring', 'website security', 'ssl', 'seo', 'mcp'],
     },
     {
         name: 'beampipe',
@@ -312,6 +312,14 @@ export const resources: Resource[] = [
         keywords: ['writer', 'ai', 'article', 'marketing'],
     },
     {
+        name: 'Blokbay',
+        description:
+            "Non-custodial crypto payment API and open source store plugins. Buyers pay in USDT, USDC, BTC, ETH or SOL straight to the merchant's wallet, 1% per payment.",
+        categories: ['Web3'],
+        url: 'https://blokbay.com/crypto-payment-gateway',
+        keywords: ['crypto payments', 'payment gateway', 'stablecoin', 'usdc', 'usdt', 'webhooks', 'woocommerce'],
+    },
+    {
         name: 'Blurbackground AI',
         description: 'Blurbackground.AI is a free online tool to edit background swiftly.',
         categories: ['AI', 'Image', 'Design'],
@@ -429,6 +437,14 @@ export const resources: Resource[] = [
         keywords: ['freelance marketplace', 'marketplace', 'hiring', 'llm developer'],
     },
     {
+        name: 'BounceNot',
+        description:
+            'Email validation API for signup and onboarding. Check syntax, mail records and disposable domains, with batch checks and a free browser checker.',
+        categories: ['Email', 'Tooling'],
+        url: 'https://bouncenot.com/',
+        keywords: ['email validation', 'disposable email', 'signup', 'rest api'],
+    },
+    {
         name: 'Boxicons',
         description:
             'Boxicons is a free collection of carefully crafted open source icons. Each icon is designed on a 24px grid with the material guidelines.',
@@ -533,6 +549,14 @@ export const resources: Resource[] = [
             'Instant access to 2000+ browsers and real iOS and Android devices for cross browser testing. Ship apps and websites that work for everyone, every time. Get Free Trial.',
         categories: ['Browser', 'Testing'],
         url: 'https://www.browserstack.com/',
+    },
+    {
+        name: 'Buddy.Works',
+        description:
+            'Agentic cloud for pipelines, deployments, visual tests and isolated Linux sandboxes for AI agents, driven from a UI, YAML, CLI, API or MCP server.',
+        categories: ['Cloud Computing', 'AI', 'Tooling'],
+        url: 'https://buddy.works',
+        keywords: ['ci/cd', 'pipelines', 'deployment', 'sandboxes', 'mcp', 'ai agents', 'visual testing', 'devops'],
     },
     {
         name: 'Build you SaaS',

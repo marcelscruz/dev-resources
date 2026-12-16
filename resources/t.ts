@@ -71,6 +71,14 @@ export const resources: Resource[] = [
         keywords: ['team collaboration', 'productivity tool', 'project management', 'knowledge base'],
     },
     {
+        name: 'Teapot Router',
+        description:
+            'Paid Anthropic- and OpenAI-compatible API gateway for coding agents, with prepaid billing and per-request cost records.',
+        categories: ['AI', 'Tooling', 'Programming'],
+        url: 'https://teapotrouter.com',
+        keywords: ['claude code', 'api gateway', 'openai-compatible', 'anthropic-compatible'],
+    },
+    {
         name: 'Tech Blogs',
         description: 'This is a list of Awesome Tech Blogs. Add yourself.',
         categories: ['Blog'],
@@ -114,6 +122,14 @@ export const resources: Resource[] = [
         keywords: ['temp mail', 'disposable email', 'otp', 'email testing', 'rest api', 'mcp', 'playwright'],
     },
     {
+        name: 'Tempboxy',
+        description:
+            'Free disposable .com and .edu.pl email inboxes, keyless JSON REST API, remote MCP server, and 8 email/DNS utilities for QA and automated OTP testing.',
+        categories: ['Email', 'Testing', 'Tooling'],
+        url: 'https://tempboxy.com',
+        keywords: ['temp mail', 'disposable email', 'otp', 'email testing', 'email api', 'mcp server', 'dns'],
+    },
+    {
         name: 'Templated',
         description:
             'Automate your images and PDFs with a simple API. Generate social media visuals, banners, PDFs and more with our API and no-code integrations.',
@@ -136,11 +152,36 @@ export const resources: Resource[] = [
         url: 'https://templatemo.com/',
     },
     {
+        name: 'TempMailo API',
+        description:
+            'REST API for temporary receive-only email addresses: create one, then read the mail it gets as JSON. For sign-up and end-to-end tests, with a free tier.',
+        categories: ['Email', 'Testing'],
+        url: 'https://tempmailo.co/api/',
+        keywords: ['temp mail', 'disposable email', 'email testing', 'e2e', 'rest api', 'webhooks'],
+    },
+    {
         name: 'Tenon',
         description: 'Accessibility as a Service.',
         categories: ['Accessibility'],
         url: 'https://tenon.io/',
         keywords: ['accessibility', 'a11y', 'testing'],
+    },
+    {
+        name: 'TermiGram',
+        description:
+            'SSH terminal and SFTP inside Telegram. Save servers, switch workspaces and manage remote files from your phone.',
+        categories: ['Terminal'],
+        url: 'https://termigram.com',
+        keywords: [
+            'ssh',
+            'sftp',
+            'telegram',
+            'terminal',
+            'server management',
+            'remote files',
+            'saved servers',
+            'workspaces',
+        ],
     },
     {
         name: 'Test API',
@@ -326,6 +367,21 @@ export const resources: Resource[] = [
         keywords: ['dns', 'ssl', 'dmarc', 'spf', 'whois', 'ip', 'network', 'mcp'],
     },
     {
+        name: 'The SEO Agent',
+        description:
+            'Autonomous SEO platform for developers and SaaS teams with a REST API and open-source MCP server for technical site audits, keyword planning, and CMS publishing.',
+        categories: ['SEO', 'AI', 'Tooling'],
+        url: 'https://www.theseoagent.ai/',
+        keywords: ['seo', 'technical seo', 'site audit', 'mcp', 'seo api', 'keyword research'],
+    },
+    {
+        name: 'The Social Scheduler',
+        description: 'AI Social Media Dashboard',
+        categories: ['Social Media', 'Marketing', 'AI'],
+        url: 'https://thesocialscheduler.com/',
+        keywords: ['social', 'social media scheduler', 'ai social media', 'marketing automation'],
+    },
+    {
         name: 'Themeselection',
         description:
             'Selected high quality, modern design, professional and easy-to-use Free Admin Dashboard Template, HTML Themes and UI Kits to create your applications faster.',
@@ -377,6 +433,14 @@ export const resources: Resource[] = [
         url: 'https://tinyseed.com/',
     },
     {
+        name: 'Tivrin',
+        description:
+            'Tech job platform with 520,000+ live roles across 28 markets, 10,800+ remote jobs, ATS autofill extension, interview prep, and zero-auth MCP/OpenAPI.',
+        categories: ['Job', 'Remote', 'Interview'],
+        url: 'https://tivrin.com/',
+        keywords: ['jobs', 'remote', 'interview prep', 'visa sponsorship', 'salary', 'mcp', 'chrome extension'],
+    },
+    {
         name: 'tl;dr Marketing',
         description:
             'Get the latest breaking news and trends about SEO, paid media and social media without all the fluff.',
@@ -389,6 +453,14 @@ export const resources: Resource[] = [
             'See errors, warnings, and logs as they happen on your site — without having to open the browser’s console. Find bugs you didn',
         categories: ['Browser', 'Extension'],
         url: 'https://toastlog.com/',
+    },
+    {
+        name: 'TokenBar',
+        description:
+            'Our Mac menu bar app shows supported AI usage signals, reset times and coding-agent activity. Coverage varies by provider; cost estimates are not invoices.',
+        categories: ['Tooling'],
+        url: 'https://tokenbar.site/',
+        keywords: ['macOS', 'AI usage', 'coding agents', 'menu bar', 'token usage'],
     },
     {
         name: 'TokenCalc AI',
@@ -477,6 +549,14 @@ export const resources: Resource[] = [
         url: 'https://www.toptal.com/',
     },
     {
+        name: 'TovaHub',
+        description:
+            'Provision Linux VPS instances via API for apps and background jobs. Fund a USD balance with USDC or USDT on supported networks before ordering.',
+        categories: ['Cloud Computing', 'Hosting'],
+        url: 'https://tovahub.com/',
+        keywords: ['vps', 'linux', 'api', 'usdc', 'usdt'],
+    },
+    {
         name: 'Trackee',
         description: 'SEO & AI visibility, in one API',
         categories: ['SEO', 'Marketing', 'Analytics'],
@@ -489,6 +569,13 @@ export const resources: Resource[] = [
         categories: ['Analytics', 'Marketing', 'Tooling'],
         url: 'https://trackingcoder.com/',
         keywords: ['website tracking', 'conversion tracking', 'ads tracking', 'google analytics'],
+    },
+    {
+        name: 'Trackr',
+        description:
+            'Our Mac activity tracker shows local active/idle history from keyboard and pointer activity. No screenshots or typed-content capture. Requires macOS 11+.',
+        categories: ['Productivity'],
+        url: 'https://trackr.bar/',
     },
     {
         name: 'Trails',
@@ -512,8 +599,7 @@ export const resources: Resource[] = [
     },
     {
         name: 'TranscriptFetch',
-        description:
-            'The transcript API for social media video. Get transcripts at scale from YouTube, TikTok or Instagram.',
+        description: 'One transcript API for YouTube, TikTok and Instagram',
         categories: ['Video'],
         url: 'https://transcriptfetch.com',
         keywords: [
@@ -658,6 +744,14 @@ export const resources: Resource[] = [
         keywords: ['developer tool', 'email validation', 'sales prospecting', 'email deliverability'],
     },
     {
+        name: 'TrustCaptcha',
+        description:
+            'Hosted CAPTCHA for forms and sign-ins with a proof-of-work widget and server-side token verification.',
+        categories: ['Security'],
+        url: 'https://www.trustcomponent.com/en/products/captcha',
+        keywords: ['captcha', 'forms', 'bot detection'],
+    },
+    {
         name: 'Tura',
         description:
             'Tura is a local, open-source coding agent for developers tired of vague claims, evidence-free token-saving tools, and agents that edit before understanding.',
@@ -743,6 +837,14 @@ export const resources: Resource[] = [
             'free typing website',
             'words per minute',
         ],
+    },
+    {
+        name: 'Typescriptz',
+        description:
+            'Free browser-based technical SEO diagnostics: Google SERP pixel previewer, robots.txt & AI crawler tester, JSON-LD validator, and sitemap checker.',
+        categories: ['SEO', 'Tooling', 'Performance'],
+        url: 'https://typescriptz.com',
+        keywords: ['seo', 'robots.txt', 'json-ld', 'schema', 'serp', 'sitemap', 'developer tools'],
     },
     {
         name: 'Typing Words GIF',
