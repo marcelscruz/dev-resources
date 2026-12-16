@@ -1,5 +1,5 @@
 {
-"count": 1501,
+"count": 1503,
 "data": [
     {
         "name": "1001 Fonts",
@@ -684,6 +684,21 @@
             "natural language",
             "analytics",
             "dashboard"
+        ]
+    },
+    {
+        "name": "AI Icon Creator",
+        "description": "Make app icons from a short description or your own picture, in 20 curated styles, then download iOS, Android and web sizes.",
+        "categories": [
+            "Icon"
+        ],
+        "url": "https://aiiconcreator.com",
+        "keywords": [
+            "app icon",
+            "icon generator",
+            "ios",
+            "android",
+            "favicon"
         ]
     },
     {
@@ -11861,6 +11876,20 @@
             "typescript",
             "prisma",
             "shadcn/ui"
+        ]
+    },
+    {
+        "name": "NextReset",
+        "description": "Independent Codex reset history and official AI incident reference, with a browser-local personal timer. No account eligibility check or guaranteed timing.",
+        "categories": [
+            "Productivity"
+        ],
+        "url": "https://nextreset.ai/",
+        "keywords": [
+            "Codex",
+            "reset history",
+            "AI incidents",
+            "developer reference"
         ]
     },
     {
