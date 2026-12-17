@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'B2B GEO & AI Search ROI Calculator',
+        description:
+            'Free B2B FinOps calculator modeling generative engine optimization (GEO), AI citation conversion lift, and search acquisition ROI without signup.',
+        categories: ['SEO', 'AI', 'Analytics'],
+        url: 'https://useaitools.me/tools/b2b-geo-ai-search-roi-calculator/',
+        keywords: ['geo', 'ai search', 'seo', 'roi calculator', 'b2b'],
+    },
+    {
         name: 'Backlink Checker',
         description:
             "With the world's biggest index of live backlinks (over 15 trillion), Ahrefs Backlink Checker will show you the most complete backlink profile for any website.",
