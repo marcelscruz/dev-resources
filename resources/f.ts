@@ -22,6 +22,14 @@ export const resources: Resource[] = [
         url: 'https://famewall.io/',
     },
     {
+        name: 'fast-gif89a-lut',
+        description:
+            'Zero-dependency TypeScript GIF89a encoder for browsers and Node.js using an exact 5-bit RGB LUT and async frame slicing.',
+        categories: ['Library', 'Open Source', 'Image'],
+        url: 'https://github.com/localhost-7890/fast-gif89a-lut',
+        keywords: ['gif', 'gif-encoder', 'canvas', 'typescript', 'zero-dependency', 'npm'],
+    },
+    {
         name: 'FastAgent',
         description:
             'Durable TypeScript AI agent runtime with built-in HITL approvals, isolated sandboxes, MCP, AG-UI/A2A protocols, and $0-idle scale to zero.',
