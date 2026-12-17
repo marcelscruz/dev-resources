@@ -186,6 +186,14 @@ export const resources: Resource[] = [
         keywords: ['image generation', 'professional photos'],
     },
     {
+        name: 'PhotoCloak',
+        description:
+            'Client-side browser EXIF, GPS, and camera metadata scrubber that strips sensitive image tags locally in RAM with zero server uploads.',
+        categories: ['Image', 'Security', 'Productivity'],
+        url: 'https://tryouraitools.com/tools/photocloak/',
+        keywords: ['exif', 'privacy', 'metadata', 'image', 'local-first'],
+    },
+    {
         name: 'PhotonConsole',
         description:
             'PhotonConsole is a cloud-based SMTP Relay and Email API platform built for developers, startups, SaaS businesses, and enterprises.',
