@@ -475,6 +475,14 @@ export const resources: Resource[] = [
         keywords: ['static hosting', 'react', 'vite', 'github', 'cli', 'deployment', 'https'],
     },
     {
+        name: 'Shopify XRechnung & ScriptTag Guard',
+        description:
+            'MIT-licensed Shopify Embedded App (zero storefront JS injection) generating German XRechnung 3.0 EN 16931 UBL XML and auditing March-2027 deprecated ScriptTags.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/shopify-xrechnung-scripttag-app',
+        keywords: ['shopify', 'xrechnung', 'en-16931', 'scripttag', 'e-invoicing', 'gdpr'],
+    },
+    {
         name: 'ShopTalkShow',
         description: 'A weekly podcast about just building websites from Dave Rupert and Chris Coyier.',
         categories: ['Podcast', 'Programming'],
