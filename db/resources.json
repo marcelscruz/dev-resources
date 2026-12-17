@@ -1,5 +1,5 @@
 {
-"count": 1506,
+"count": 1509,
 "data": [
     {
         "name": "1001 Fonts",
@@ -3356,6 +3356,26 @@
         ]
     },
     {
+        "name": "ClickHouse Loom",
+        "description": "Self-hosted, open-source server where a team\\'s coding agents share memory, a code index and document search, with lessons flagged when linked code changes.",
+        "categories": [
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://loom.clickhouse.com",
+        "keywords": [
+            "MCP",
+            "coding agents",
+            "agent memory",
+            "code index",
+            "Claude Code",
+            "Codex",
+            "Cursor",
+            "self-hosted",
+            "ClickHouse"
+        ]
+    },
+    {
         "name": "Clideo",
         "description": "Make a video by combining photos, videos, GIFs and music together — it",
         "categories": [
@@ -5521,6 +5541,28 @@
             "sql",
             "no-sql",
             "design to code"
+        ]
+    },
+    {
+        "name": "DHTMLX Planning Engine",
+        "description": "Headless scheduling and resource planning SDK for developers, with automatic scheduling, resource leveling, critical path analysis, and what-if scenarios.",
+        "categories": [
+            "Library"
+        ],
+        "url": "https://dhtmlx.com/docs/products/planning-engine/",
+        "keywords": [
+            "scheduling engine",
+            "resource planning",
+            "resource leveling",
+            "project scheduling",
+            "SDK",
+            "headless library",
+            "JavaScript",
+            "TypeScript",
+            "Rust",
+            ".NET",
+            "Java",
+            "WebAssembly"
         ]
     },
     {
@@ -12825,6 +12867,26 @@
             "interactive demo",
             "documentation",
             "self-hosted"
+        ]
+    },
+    {
+        "name": "PackOpt",
+        "description": "Deterministic pure-Rust 3D cartonization, 2027 carrier DIM-weight (UPS, FedEx, USPS, DHL, DPD, InPost, Nova Poshta), Pallet Ti-Hi, Zebra ZPL slip, and EU PPWR Art. 24 API and Remote MCP server with OpenAPI 3.1 spec and free developer tier.",
+        "categories": [
+            "API Building",
+            "Tooling"
+        ],
+        "url": "https://packopt.xyz",
+        "keywords": [
+            "api",
+            "mcp",
+            "rust",
+            "3d-bin-packing",
+            "cartonization",
+            "shipping",
+            "logistics",
+            "openapi",
+            "zpl"
         ]
     },
     {
