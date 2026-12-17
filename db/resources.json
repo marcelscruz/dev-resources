@@ -1,5 +1,5 @@
 {
-"count": 1511,
+"count": 1513,
 "data": [
     {
         "name": "1001 Fonts",
@@ -6043,6 +6043,22 @@
         ]
     },
     {
+        "name": "Easykerb",
+        "description": "Website accessibility checks in a real browser, with each problem marked on a screenshot, a fix, and a ready prompt for coding agents.",
+        "categories": [
+            "Accessibility",
+            "Testing"
+        ],
+        "url": "https://easykerb.com",
+        "keywords": [
+            "accessibility",
+            "a11y",
+            "wcag",
+            "axe-core",
+            "web testing"
+        ]
+    },
+    {
         "name": "Easypanel",
         "description": "Self-hosted app and database deployment dashboard: run Docker and Compose, connect Git, manage SSL, backups and logs on servers you control.",
         "categories": [
@@ -6456,6 +6472,24 @@
             "Marketing"
         ],
         "url": "https://famewall.io/"
+    },
+    {
+        "name": "fast-gif89a-lut",
+        "description": "Zero-dependency TypeScript GIF89a encoder for browsers and Node.js using an exact 5-bit RGB LUT and async frame slicing.",
+        "categories": [
+            "Library",
+            "Open Source",
+            "Image"
+        ],
+        "url": "https://github.com/localhost-7890/fast-gif89a-lut",
+        "keywords": [
+            "gif",
+            "gif-encoder",
+            "canvas",
+            "typescript",
+            "zero-dependency",
+            "npm"
+        ]
     },
     {
         "name": "FastAgent",
