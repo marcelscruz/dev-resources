@@ -170,6 +170,14 @@ export const resources: Resource[] = [
         keywords: ['git', 'cli', 'workflow', 'terminal', 'commit', 'golang'],
     },
     {
+        name: 'Glide',
+        description:
+            'Open-source local visual editor for Vite and Next.js that writes verified AST diffs back to JSX, Vue, Svelte, Astro, and HTML, with an 18-tool MCP server.',
+        categories: ['Editor', 'UI', 'Open Source'],
+        url: 'https://www.glidesrc.com',
+        keywords: ['visual editor', 'ast', 'vite', 'nextjs', 'react', 'vue', 'svelte', 'astro', 'tailwind', 'mcp'],
+    },
+    {
         name: 'GoatCounter',
         description:
             'GoatCounter is an open source web analytics platform available as a hosted service (free for non-commercial use) or self-hosted app.',
