@@ -524,6 +524,14 @@ export const resources: Resource[] = [
         keywords: ['ai status', 'mcp servers', 'ai news', 'uptime monitoring', 'openai status', 'anthropic status'],
     },
     {
+        name: 'PrivateByte',
+        description:
+            'Developer cloud uniting unmetered KVM VPS ($1.99/mo), multi-model LLM inference, 48 pay-as-you-go data APIs, and static ISP proxies.',
+        categories: ['Cloud Computing', 'Hosting', 'AI'],
+        url: 'https://privatebyte.com',
+        keywords: ['vps', 'kvm', 'llm api', 'scraping api', 'proxies', 'unmetered'],
+    },
+    {
         name: 'Product Hunt',
         description:
             'Product Hunt is a curation of the best new products, every day. Discover the latest mobile apps, websites, and technology products that everyone',
