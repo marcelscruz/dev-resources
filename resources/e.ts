@@ -224,6 +224,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'EU Trade Preflight API',
+        description:
+            'Open-source MIT validator for German XRechnung EN 16931 XML, EUDR GeoJSON polygons, and EU Battery DPP GS1 links.',
+        categories: ['API Building', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-trade-preflight-api',
+        keywords: ['xrechnung', 'en16931', 'eudr', 'battery passport', 'openapi', 'mcp'],
+    },
+    {
         name: 'EveryInfra',
         description:
             'One API key for structured data from 90 platforms (RedNote, Douyin, TikTok, Amazon and more), web search and CAPTCHA solving via REST, MCP or SDK.',
