@@ -278,6 +278,14 @@ export const resources: Resource[] = [
         url: 'https://matomo.org/',
     },
     {
+        name: 'MCP Security Token Auditor',
+        description:
+            'Zero-dependency MIT MCP server auditing agent MCP configs for least privilege, leaked secrets, and token waste.',
+        categories: ['AI', 'Security', 'Tooling'],
+        url: 'https://github.com/xiaomo945/mcp-security-token-auditor',
+        keywords: ['mcp', 'security', 'claude code', 'cursor', 'secret scanning', 'open source'],
+    },
+    {
         name: 'MDN Web Docs',
         description:
             'The MDN Web Docs site provides information about Open Web technologies including HTML, CSS, and APIs for both Web sites and progressive web apps. It also has some developer-oriented documentation for Mozilla products, such as Firefox Developer Tools.',
