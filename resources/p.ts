@@ -508,6 +508,14 @@ export const resources: Resource[] = [
         url: 'https://www.primefaces.org/',
     },
     {
+        name: 'PrintRatioKit',
+        description:
+            'Zero-upload browser tool that crops, resizes, and exports print-ready multi-ratio wall art and canvas deliverables at 300 DPI.',
+        categories: ['Image', 'Design', 'Productivity'],
+        url: 'https://tryouraitools.com/tools/printratiokit/',
+        keywords: ['print', 'aspect-ratio', '300-dpi', 'design', 'canvas'],
+    },
+    {
         name: 'Prisma',
         description:
             'Prisma ORM, Prisma Postgres (managed PostgreSQL with a free plan, no credit card, zero cold starts) and Prisma Compute hosting for TypeScript apps.',
