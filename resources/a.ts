@@ -165,8 +165,7 @@ export const resources: Resource[] = [
         keywords: ['ai', 'testing', 'qa', 'web', 'mobile', 'regression testing', 'natural language tests'],
     },
     {
-            {
-    
+        name: 'AgentAPIGate',
         description:
             'Unified REST and Streamable HTTP MCP gateway offering 300+ normalized real-time web search, news, B2B firmographic, ATS job, and e-commerce data APIs with pay-as-you-go pricing.',
         categories: ['AI', 'API Building', 'Scraping'],
@@ -174,7 +173,7 @@ export const resources: Resource[] = [
         keywords: ['mcp', 'ai agents', 'web data api', 'serp api', 'b2b enrichment', 'x402'],
     },
     {
-name: 'AgentCraft',
+        name: 'AgentCraft',
         description:
             'Free library of 5,101 Claude Code skills and 353 coding-agent system prompts, plus 2,444 AI image and video prompts shown with their real outputs.',
         categories: ['AI', 'Tooling', 'Learn'],
