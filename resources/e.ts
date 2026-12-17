@@ -206,6 +206,14 @@ export const resources: Resource[] = [
         url: 'https://epicreact.dev/',
     },
     {
+        name: 'Etsy KDP POD Toolkit',
+        description:
+            'Zero-dependency ES module toolkit for Etsy 15% Offsite Ads break-even pricing, 300-DPI PNG pHYs injection, and Amazon KDP full-bleed & spine calculations.',
+        categories: ['Open Source', 'Tooling', 'Image'],
+        url: 'https://github.com/xiaomo945/etsy-kdp-pod-toolkit',
+        keywords: ['etsy', 'kdp', 'pod', '300-dpi', 'png', 'cli'],
+    },
+    {
         name: 'EU & Nordic Open Data MCP',
         description:
             'Open-source MCP server giving AI agents read-only tools over official EU and Nordic open data: TED tenders, sanctions, VIES VAT, ECB FX and company registers.',
