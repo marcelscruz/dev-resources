@@ -436,10 +436,20 @@ export const resources: Resource[] = [
     {
         name: 'ClickHouse Loom',
         description:
-            'Self-hosted, open-source server where a team\'s coding agents share memory, a code index and document search, with lessons flagged when linked code changes.',
+            "Self-hosted, open-source server where a team\\'s coding agents share memory, a code index and document search, with lessons flagged when linked code changes.",
         categories: ['AI', 'Tooling'],
         url: 'https://loom.clickhouse.com',
-        keywords: ['MCP', 'coding agents', 'agent memory', 'code index', 'Claude Code', 'Codex', 'Cursor', 'self-hosted', 'ClickHouse'],
+        keywords: [
+            'MCP',
+            'coding agents',
+            'agent memory',
+            'code index',
+            'Claude Code',
+            'Codex',
+            'Cursor',
+            'self-hosted',
+            'ClickHouse',
+        ],
     },
     {
         name: 'Clideo',
