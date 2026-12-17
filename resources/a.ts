@@ -317,6 +317,14 @@ export const resources: Resource[] = [
         keywords: ['one pager generator', 'ai one pager generator', 'create one pager', 'one pager template'],
     },
     {
+        name: 'AI Token & API Cost Calculator',
+        description:
+            'Free browser-based LLM token estimator and monthly API cost TCO calculator comparing OpenAI, Anthropic Claude, and Google Gemini with prompt caching math.',
+        categories: ['AI', 'Tooling', 'Productivity'],
+        url: 'https://useaitools.me/tools/ai-token-api-cost-calculator/',
+        keywords: ['llm', 'tokens', 'api cost', 'finops', 'claude', 'openai', 'gemini'],
+    },
+    {
         name: 'AI Website Prompt Generator',
         description:
             'AI Website Prompt Generator is an all-in-one AI platform that helps designers, developers, agencies, and businesses create  professional, SEO-friendly  websites',
