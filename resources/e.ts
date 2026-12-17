@@ -39,6 +39,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'chat', 'image generator', 'gpt', 'audio transcription', 'templates'],
     },
     {
+        name: 'Easykerb',
+        description:
+            'Website accessibility checks in a real browser, with each problem marked on a screenshot, a fix, and a ready prompt for coding agents.',
+        categories: ['Accessibility', 'Testing'],
+        url: 'https://easykerb.com',
+        keywords: ['accessibility', 'a11y', 'wcag', 'axe-core', 'web testing'],
+    },
+    {
         name: 'Easypanel',
         description:
             'Self-hosted app and database deployment dashboard: run Docker and Compose, connect Git, manage SSL, backups and logs on servers you control.',
