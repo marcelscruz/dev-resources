@@ -507,6 +507,14 @@ export const resources: Resource[] = [
         keywords: ['cms', 'static site', 'git', 'visual editor', 'jamstack'],
     },
     {
+        name: 'Cloud Egress & VPS TCO Calculator',
+        description:
+            'Free infrastructure FinOps calculator comparing bandwidth egress fees and managed VPS vs hyperscaler compute TCO without creating an account.',
+        categories: ['Cloud Computing', 'Tooling', 'Performance'],
+        url: 'https://useaitools.me/tools/managed-cloud-vps-egress-cost-calculator/',
+        keywords: ['cloud', 'egress', 'vps', 'tco', 'finops', 'aws', 'bandwidth'],
+    },
+    {
         name: 'Cloudflare Pages',
         description:
             'Cloudflare Pages is a JAMstack platform for frontend developers to collaborate and deploy websites.',
