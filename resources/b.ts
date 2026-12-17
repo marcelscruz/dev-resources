@@ -251,6 +251,14 @@ export const resources: Resource[] = [
         keywords: ['reverse engineering', 'binary analysis', 'hex editor', 'disassembler', 'pe', 'disc image'],
     },
     {
+        name: 'BingWalls API',
+        description:
+            'Free, no-auth, CORS-enabled JSON API, RSS 2.0 feeds, and direct 4K CDN endpoints for daily Microsoft Bing photography across 15 regions.',
+        categories: ['Image', 'Open Source', 'Tooling'],
+        url: 'https://bingwalls.com/developers',
+        keywords: ['bing wallpaper', '4k images', 'json api', 'rss feed', 'daily photography', 'cors'],
+    },
+    {
         name: 'Biteable',
         description:
             'Make standout videos in a snap with the Biteable video maker. Sparkle with studio-quality animation, footage, and effects. Start now, share in minutes.',
