@@ -397,6 +397,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'CleanIP.cc',
+        description:
+            'Chrome extension for browser-side exit IP checks: masked exit IP, network type, ASN/org, timezone consistency and rule-based risk hints for 5 platforms.',
+        categories: ['Browser', 'Extension', 'Security'],
+        url: 'https://cleanip.cc',
+        keywords: ['ip check', 'asn lookup', 'proxy', 'timezone', 'chrome extension'],
+    },
+    {
         name: 'CleanSnap',
         description:
             'CleanSnap is a free AI Images maker. Create a beautiful image from a screenshot in seconds. Without any watermark.',
