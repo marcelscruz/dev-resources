@@ -791,6 +791,14 @@ export const resources: Resource[] = [
         url: 'https://snipit.io/',
     },
     {
+        name: 'SOC 2 & ISO 27001 Compliance TCO Calculator',
+        description:
+            'Free B2B security audit calculator estimating SOC 2 Type II and ISO 27001 platform, auditor, and internal engineering readiness costs.',
+        categories: ['Security', 'Tooling', 'Legal'],
+        url: 'https://useaitools.me/tools/soc2-iso27001-compliance-tco-calculator/',
+        keywords: ['soc2', 'iso-27001', 'compliance', 'security audit', 'tco'],
+    },
+    {
         name: 'Social Growth Engineers',
         description: 'Social Growth Engineers is the #1 source for organic social marketing strategies and resources.',
         categories: ['Marketing', 'Blog', 'Productivity'],
