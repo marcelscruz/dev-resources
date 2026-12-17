@@ -10,6 +10,14 @@ export const resources: Resource[] = [
         keywords: ['chrome extension', 'product demo', 'interactive demo', 'documentation', 'self-hosted'],
     },
     {
+        name: 'PackOpt',
+        description:
+            'Deterministic pure-Rust 3D cartonization, 2027 carrier DIM-weight (UPS, FedEx, USPS, DHL, DPD, InPost, Nova Poshta), Pallet Ti-Hi, Zebra ZPL slip, and EU PPWR Art. 24 API and Remote MCP server with OpenAPI 3.1 spec and free developer tier.',
+        categories: ['API Building', 'Tooling'],
+        url: 'https://packopt.xyz',
+        keywords: ['api', 'mcp', 'rust', '3d-bin-packing', 'cartonization', 'shipping', 'logistics', 'openapi', 'zpl'],
+    },
+    {
         name: 'PageGuard',
         description:
             'Free all-in-one website health scanner. Checks SEO, ADA/WCAG accessibility, Core Web Vitals performance, and best practices in one scan. Paid plans add automated monitoring and alerts.',
