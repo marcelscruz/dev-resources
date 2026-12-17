@@ -585,6 +585,21 @@ export const resources: Resource[] = [
         keywords: ['DeepSeek Harness', 'plugins', 'plugin directory', 'AI agents', 'developer tools'],
     },
     {
+        name: 'dstz',
+        description:
+            'Python library for Dempster-Shafer evidence theory, belief functions, random permutation and graph sets, and evidential deep learning.',
+        categories: ['Library', 'AI', 'Open Source'],
+        url: 'https://github.com/ztxtech/dstz',
+        keywords: [
+            'python',
+            'evidence theory',
+            'belief functions',
+            'dempster-shafer',
+            'uncertainty',
+            'information fusion',
+        ],
+    },
+    {
         name: 'dygraphs',
         description:
             'dygraphs is a fast, flexible open source JavaScript charting library. It allows users to explore and interpret dense data sets.',
