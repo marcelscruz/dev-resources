@@ -593,6 +593,14 @@ export const resources: Resource[] = [
         keywords: ['ai api security', 'ios api protection', 'secure ai integration', 'api key management'],
     },
     {
+        name: 'proxy.monster',
+        description:
+            'Residential, ISP, datacenter and IPv6 proxies for scraping and testing, with a REST API and an MCP server to buy and manage them from code or AI agents.',
+        categories: ['Scraping', 'Tooling', 'Testing'],
+        url: 'https://proxy.monster/',
+        keywords: ['proxy', 'residential proxies', 'socks5', 'web scraping', 'api', 'mcp'],
+    },
+    {
         name: 'Pttrns',
         description: 'Check out the finest collection of design patterns, resources, mobile apps and inspiration.',
         categories: ['Design', 'Inspiration', 'UI'],
