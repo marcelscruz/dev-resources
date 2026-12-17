@@ -1229,6 +1229,14 @@ export const resources: Resource[] = [
         keywords: ['ai workspace', 'ai assistant', 'ai agents', 'workflow automation'],
     },
     {
+        name: 'Suprsonic',
+        description:
+            'Unified API and hosted MCP server giving AI agents 26 capabilities (web search, scraping, Google Maps, screenshots, enrichment, voice, subtitles, video download, code execution) via one key or keyless x402/MPP pay-per-call.',
+        categories: ['AI', 'API Building'],
+        url: 'https://suprsonic.ai',
+        keywords: ['api', 'ai agents', 'mcp', 'web scraping', 'search', 'x402', 'typescript', 'python'],
+    },
+    {
         name: 'Surfer',
         description:
             'Use Surfer to research, write, optimize, and audit! Everything you need to create a comprehensive content strategy that yields real results is right here.',
