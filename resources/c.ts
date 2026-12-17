@@ -434,6 +434,24 @@ export const resources: Resource[] = [
         keywords: ['react', 'next.js', 'auth', 'user management', 'react auth', 'next.js auth', 'javascript auth'],
     },
     {
+        name: 'ClickHouse Loom',
+        description:
+            "Self-hosted, open-source server where a team\\'s coding agents share memory, a code index and document search, with lessons flagged when linked code changes.",
+        categories: ['AI', 'Tooling'],
+        url: 'https://loom.clickhouse.com',
+        keywords: [
+            'MCP',
+            'coding agents',
+            'agent memory',
+            'code index',
+            'Claude Code',
+            'Codex',
+            'Cursor',
+            'self-hosted',
+            'ClickHouse',
+        ],
+    },
+    {
         name: 'Clideo',
         description: 'Make a video by combining photos, videos, GIFs and music together — it',
         categories: ['Editor', 'Video'],
