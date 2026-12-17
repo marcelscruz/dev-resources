@@ -1,5 +1,5 @@
 {
-"count": 1513,
+"count": 1515,
 "data": [
     {
         "name": "1001 Fonts",
@@ -7983,6 +7983,28 @@
         ]
     },
     {
+        "name": "Glide",
+        "description": "Open-source local visual editor for Vite and Next.js that writes verified AST diffs back to JSX, Vue, Svelte, Astro, and HTML, with an 18-tool MCP server.",
+        "categories": [
+            "Editor",
+            "UI",
+            "Open Source"
+        ],
+        "url": "https://www.glidesrc.com",
+        "keywords": [
+            "visual editor",
+            "ast",
+            "vite",
+            "nextjs",
+            "react",
+            "vue",
+            "svelte",
+            "astro",
+            "tailwind",
+            "mcp"
+        ]
+    },
+    {
         "name": "GoatCounter",
         "description": "GoatCounter is an open source web analytics platform available as a hosted service (free for non-commercial use) or self-hosted app.",
         "categories": [
@@ -11264,6 +11286,24 @@
             "Analytics"
         ],
         "url": "https://matomo.org/"
+    },
+    {
+        "name": "MCP Security Token Auditor",
+        "description": "Zero-dependency MIT MCP server auditing agent MCP configs for least privilege, leaked secrets, and token waste.",
+        "categories": [
+            "AI",
+            "Security",
+            "Tooling"
+        ],
+        "url": "https://github.com/xiaomo945/mcp-security-token-auditor",
+        "keywords": [
+            "mcp",
+            "security",
+            "claude code",
+            "cursor",
+            "secret scanning",
+            "open source"
+        ]
     },
     {
         "name": "MDN Web Docs",
