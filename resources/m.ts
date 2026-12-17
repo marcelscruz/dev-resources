@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'Maatha Khulo',
+        description:
+            'Learn to code in a browser game: fix machines with Python, SQL, Rust or MATLAB-compatible code. Tests check every task. Free to start, paid after that.',
+        categories: ['Learn', 'Programming', 'Code Challenge'],
+        url: 'https://maathakhulo.com',
+        keywords: ['python', 'sql', 'rust', 'matlab', 'octave', 'digital logic', 'exercises', 'game'],
+    },
+    {
         name: 'MacMD Viewer',
         description:
             'Read-only Markdown viewer for macOS 14+ for READMEs, docs and agent-written plans, with Mermaid, syntax highlighting, live reload and Quick Look.',
