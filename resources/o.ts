@@ -200,6 +200,14 @@ export const resources: Resource[] = [
         url: 'https://openvim.com/',
     },
     {
+        name: 'OpenAPI MCP Optimizer',
+        description:
+            'Open-source MIT MCP server compressing OpenAPI 3.0/3.1 specs into minimal MCP tool schemas to reduce token bloat.',
+        categories: ['API Building', 'AI', 'Tooling'],
+        url: 'https://github.com/xiaomo945/openapi-mcp-optimizer',
+        keywords: ['openapi', 'swagger', 'mcp', 'ai agents', 'token optimization', 'open source'],
+    },
+    {
         name: 'OpenChakra',
         description: 'React JSX visual editor for Chakra UI.',
         categories: ['Prototyping', 'UI'],
