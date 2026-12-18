@@ -1,5 +1,5 @@
 {
-"count": 1530,
+"count": 1531,
 "data": [
     {
         "name": "1001 Fonts",
@@ -12632,6 +12632,26 @@
             "seo",
             "webhook",
             "api"
+        ]
+    },
+    {
+        "name": "OliviaDB",
+        "description": "Open-source hierarchical database: reads a whole record in one call, serializable transactions, field-level access rules, agent memory and an MCP server.",
+        "categories": [
+            "Database",
+            "Open Source",
+            "AI"
+        ],
+        "url": "https://olivia-db.com",
+        "keywords": [
+            "hierarchical database",
+            "rust",
+            "acid",
+            "mcp",
+            "agent memory",
+            "ims",
+            "dl/i",
+            "self-hosted"
         ]
     },
     {
