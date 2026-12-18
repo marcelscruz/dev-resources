@@ -61,6 +61,14 @@ export const resources: Resource[] = [
         keywords: ['gcore', 'speed test', 'internet speed', 'bandwidth'],
     },
     {
+        name: 'Gelatin UI',
+        description:
+            'React components, blocks and animated icons that developers can install with the shadcn CLI. Includes free and Pro items.',
+        categories: ['Library', 'Design'],
+        url: 'https://gelatinui.com/',
+        keywords: ['react', 'shadcn', 'tailwind', 'components', 'icons'],
+    },
+    {
         name: 'Gemini CLI',
         description:
             'Open-source AI agent for the terminal. Free with a personal Google account: 60 requests per minute and 1,000 requests per day on Gemini models.',
