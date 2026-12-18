@@ -1,5 +1,5 @@
 {
-"count": 1517,
+"count": 1518,
 "data": [
     {
         "name": "1001 Fonts",
@@ -13881,6 +13881,24 @@
             "uptime monitoring",
             "openai status",
             "anthropic status"
+        ]
+    },
+    {
+        "name": "PrivateByte",
+        "description": "Developer cloud uniting unmetered KVM VPS ($1.99/mo), multi-model LLM inference, 48 pay-as-you-go data APIs, and static ISP proxies.",
+        "categories": [
+            "Cloud Computing",
+            "Hosting",
+            "AI"
+        ],
+        "url": "https://privatebyte.com",
+        "keywords": [
+            "vps",
+            "kvm",
+            "llm api",
+            "scraping api",
+            "proxies",
+            "unmetered"
         ]
     },
     {
