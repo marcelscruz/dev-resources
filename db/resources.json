@@ -1,5 +1,5 @@
 {
-"count": 1521,
+"count": 1522,
 "data": [
     {
         "name": "1001 Fonts",
@@ -6348,6 +6348,24 @@
             "vat",
             "ecb",
             "ai agents"
+        ]
+    },
+    {
+        "name": "EU Trade Preflight API",
+        "description": "Open-source MIT validator for German XRechnung EN 16931 XML, EUDR GeoJSON polygons, and EU Battery DPP GS1 links.",
+        "categories": [
+            "API Building",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/eu-trade-preflight-api",
+        "keywords": [
+            "xrechnung",
+            "en16931",
+            "eudr",
+            "battery passport",
+            "openapi",
+            "mcp"
         ]
     },
     {
