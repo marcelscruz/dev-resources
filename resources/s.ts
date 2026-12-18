@@ -282,6 +282,14 @@ export const resources: Resource[] = [
         keywords: ['SEO', 'MCP', 'CLI', 'Open Source'],
     },
     {
+        name: 'SEOAgent',
+        description:
+            'AI SEO software that finds winnable Google queries, writes and scores SEO articles, publishes to your CMS and tracks rankings and AI answers.',
+        categories: ['AI'],
+        url: 'https://seoagent.bot',
+        keywords: ['seo', 'ai seo', 'content marketing', 'organic traffic', 'rank tracking', 'ai visibility'],
+    },
+    {
         name: 'Seotisfy',
         description:
             'Stop wasting time with clunky, siloed SEO work. Get every campaign on the same page with a tool that helps you work better, faster, and based on results.',
