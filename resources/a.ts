@@ -197,6 +197,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'agentest',
+        description:
+            'Open-source, offline and deterministic runner that checks recorded traces of tool-using AI agents (OpenTelemetry GenAI), judging tool calls, approvals and claims without an LLM judge. Runs from the command line, pytest and CI, and ships an MCP server.',
+        categories: ['AI', 'Testing', 'Open Source'],
+        url: 'https://github.com/srpadmanabhuni/agentest',
+        keywords: ['ai agents', 'agent testing', 'evaluation', 'opentelemetry', 'pytest', 'ci', 'mcp', 'python'],
+    },
+    {
         name: 'Agentik',
         description:
             'Hosted MCP gateway and REST API giving AI coding agents one connection to 3,500+ pay-per-call tools from 165 providers, price shown before each call.',
