@@ -57,6 +57,14 @@ export const resources: Resource[] = [
         keywords: ['coding agents', 'agent orchestration', 'project management', 'self-hosted', 'open source'],
     },
     {
+        name: 'TapPrompts',
+        description:
+            'Structured AI prompt engineering workspace with reusable variable templates for coding, writing, and research workflows across 8 languages.',
+        categories: ['AI', 'Productivity', 'Programming'],
+        url: 'https://www.tapprompts.com/',
+        keywords: ['ai prompts', 'prompt engineering', 'prompt templates', 'llm'],
+    },
+    {
         name: 'Tatask',
         description:
             'Break down your biggest goals into actionable tasks. Tatask is the zen productivity app from the future.',
