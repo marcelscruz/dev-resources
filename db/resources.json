@@ -1,5 +1,5 @@
 {
-"count": 1532,
+"count": 1533,
 "data": [
     {
         "name": "1001 Fonts",
@@ -7923,6 +7923,22 @@
             "speed test",
             "internet speed",
             "bandwidth"
+        ]
+    },
+    {
+        "name": "Gelatin UI",
+        "description": "React components, blocks and animated icons that developers can install with the shadcn CLI. Includes free and Pro items.",
+        "categories": [
+            "Library",
+            "Design"
+        ],
+        "url": "https://gelatinui.com/",
+        "keywords": [
+            "react",
+            "shadcn",
+            "tailwind",
+            "components",
+            "icons"
         ]
     },
     {
