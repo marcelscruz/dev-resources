@@ -317,6 +317,14 @@ export const resources: Resource[] = [
         keywords: ['one pager generator', 'ai one pager generator', 'create one pager', 'one pager template'],
     },
     {
+        name: 'AI Tool Roster',
+        description:
+            'Curated AI developer and productivity tools directory with structured filtering by category, pricing model, and verified free tiers.',
+        categories: ['AI', 'Productivity', 'Programming'],
+        url: 'https://www.aitoolroster.com/',
+        keywords: ['ai tools', 'developer tools', 'directory', 'free tier'],
+    },
+    {
         name: 'AI Website Prompt Generator',
         description:
             'AI Website Prompt Generator is an all-in-one AI platform that helps designers, developers, agencies, and businesses create  professional, SEO-friendly  websites',
