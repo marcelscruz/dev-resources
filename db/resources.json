@@ -1,5 +1,5 @@
 {
-"count": 1519,
+"count": 1520,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5967,6 +5967,24 @@
             "Database"
         ],
         "url": "https://aws.amazon.com/dynamodb/"
+    },
+    {
+        "name": "EAA WCAG Source Linter",
+        "description": "Open-source MIT linter catching EU EAA & WCAG 2.2 defects in HTML, JSX, TSX, Vue, Svelte, and CSS locally.",
+        "categories": [
+            "Accessibility",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/eaa-wcag-source-linter",
+        "keywords": [
+            "accessibility",
+            "wcag",
+            "eaa",
+            "linter",
+            "vscode",
+            "open source"
+        ]
     },
     {
         "name": "Eagle App",
