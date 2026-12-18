@@ -198,6 +198,14 @@ export const resources: Resource[] = [
         url: 'https://imgupscaler.com',
     },
     {
+        name: 'Importly',
+        description:
+            'Turn any video or audio link into files, transcripts and metadata through one REST API and a hosted MCP server.',
+        categories: ['Video', 'Audio', 'Scraping'],
+        url: 'https://www.importly.io',
+        keywords: ['video api', 'transcripts', 'download', 'metadata', 'mcp'],
+    },
+    {
         name: 'InboxIt DevOps',
         description:
             'Create temporary inboxes for automated email tests and send transactional email through an API or SMTP.',
