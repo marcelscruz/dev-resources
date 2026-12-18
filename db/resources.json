@@ -1,5 +1,5 @@
 {
-"count": 1524,
+"count": 1525,
 "data": [
     {
         "name": "1001 Fonts",
@@ -10941,6 +10941,26 @@
             "automation",
             "content",
             "productivity"
+        ]
+    },
+    {
+        "name": "Maatha Khulo",
+        "description": "Learn to code in a browser game: fix machines with Python, SQL, Rust or MATLAB-compatible code. Tests check every task. Free to start, paid after that.",
+        "categories": [
+            "Learn",
+            "Programming",
+            "Code Challenge"
+        ],
+        "url": "https://maathakhulo.com",
+        "keywords": [
+            "python",
+            "sql",
+            "rust",
+            "matlab",
+            "octave",
+            "digital logic",
+            "exercises",
+            "game"
         ]
     },
     {
