@@ -131,6 +131,14 @@ export const resources: Resource[] = [
         url: 'https://www.microsoftedgeinsider.com/en-us/welcome?channel=dev',
     },
     {
+        name: 'Edge Storefront WCAG Auditor',
+        description:
+            'Open-source MIT Edge MV3 add-on auditing live storefront DOM WCAG 2.2 issues and orphan ScriptTag bloat.',
+        categories: ['Accessibility', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/edge-storefront-wcag-scripttag-auditor',
+        keywords: ['accessibility', 'wcag', 'edge extension', 'shopify', 'audit', 'open source'],
+    },
+    {
         name: 'Eggradients',
         description:
             'Ready to use gradient background colors. Cool Gradients are prepared according to the latest design trends. And it is served in the form of eggs. With hex and CSS codes.',
