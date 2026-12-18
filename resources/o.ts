@@ -68,6 +68,14 @@ export const resources: Resource[] = [
         keywords: ['x402', 'mcp', 'security', 'dns', 'tls', 'seo', 'webhook', 'api'],
     },
     {
+        name: 'OliviaDB',
+        description:
+            'Open-source hierarchical database: reads a whole record in one call, serializable transactions, field-level access rules, agent memory and an MCP server.',
+        categories: ['Database', 'Open Source', 'AI'],
+        url: 'https://olivia-db.com',
+        keywords: ['hierarchical database', 'rust', 'acid', 'mcp', 'agent memory', 'ims', 'dl/i', 'self-hosted'],
+    },
+    {
         name: 'Omnara',
         description: 'The open-source API for production-ready AI agents',
         categories: ['AI', 'Open Source', 'Serverless'],
