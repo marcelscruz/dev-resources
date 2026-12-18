@@ -374,6 +374,14 @@ export const resources: Resource[] = [
         keywords: ['geo', 'ai search', 'robots.txt', 'llms.txt', 'ai crawler', 'seo'],
     },
     {
+        name: 'CiteReady',
+        description:
+            'AI search readiness (GEO) auditor checking 10 AI crawlers, /llms.txt compliance, and Schema.org JSON-LD entity graphs.',
+        categories: ['AI', 'SEO', 'Tooling'],
+        url: 'https://shipbastion.com/?mode=geo',
+        keywords: ['ai search', 'geo', 'llms.txt', 'schema.org', 'robots.txt', 'seo'],
+    },
+    {
         name: 'Citevant',
         description:
             'Track your brand in AI search answers and reach out to publishers cited by ChatGPT, Gemini, Google AI Overviews, Perplexity and Claude.',
