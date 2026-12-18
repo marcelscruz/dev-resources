@@ -1,5 +1,5 @@
 {
-"count": 1527,
+"count": 1528,
 "data": [
     {
         "name": "1001 Fonts",
@@ -6348,6 +6348,24 @@
             "vat",
             "ecb",
             "ai agents"
+        ]
+    },
+    {
+        "name": "EU CBAM Definitive XML MCP",
+        "description": "MIT-licensed Node.js MCP server validating EU CBAM Definitive Registry XML (Reg EU 2026/1740), EORI syntax, CN/TARIC codes, and complex-goods precursors.",
+        "categories": [
+            "Legal",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/eu-cbam-definitive-xml-mcp",
+        "keywords": [
+            "cbam",
+            "eu",
+            "xml",
+            "taric",
+            "eori",
+            "mcp"
         ]
     },
     {
