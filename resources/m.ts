@@ -567,6 +567,14 @@ export const resources: Resource[] = [
         keywords: ['automotive', 'car', 'manufacturer', 'logo', 'cdn'],
     },
     {
+        name: 'MOTSELL',
+        description:
+            'European Linux VPS/VDS in Germany and Finland and HTTP/SOCKS5 proxies with portal and Partner API.',
+        categories: ['Hosting', 'Cloud Computing'],
+        url: 'https://motsell.com',
+        keywords: ['vps', 'vds', 'linux', 'hosting', 'cloud', 'proxy', 'docker'],
+    },
+    {
         name: 'MoveKit',
         description:
             '588 looping 3D exercise animation videos, posters, and JSON metadata for fitness apps, with a keyless sample API, MCP server, and TypeScript SDK.',
