@@ -256,6 +256,14 @@ export const resources: Resource[] = [
         keywords: ['dora', 'eba', 'xbrl-csv', 'compliance', 'mcp', 'open source'],
     },
     {
+        name: 'EU Data Act Portability MCP',
+        description:
+            'MIT-licensed Node.js MCP server linting EU Data Act (Jan 12, 2027) zero cloud-switching fees, OpenAPI bulk export pagination, open formats, and foreign keys.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-data-act-portability-mcp',
+        keywords: ['eu-data-act', 'portability', 'cloud-switching', 'openapi', 'mcp'],
+    },
+    {
         name: 'EU Trade Preflight API',
         description:
             'Open-source MIT validator for German XRechnung EN 16931 XML, EUDR GeoJSON polygons, and EU Battery DPP GS1 links.',
