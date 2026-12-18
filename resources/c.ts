@@ -397,6 +397,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'CleanIP.cc',
+        description:
+            'Free browser-vs-terminal network exit checker for developers running local CLIs and coding agents: IP type, ASN, WebRTC, and timezone/locale alignment.',
+        categories: ['Browser', 'Extension', 'Security'],
+        url: 'https://cleanip.cc',
+        keywords: ['network', 'ip', 'cli', 'webrtc', 'proxy', 'developer tools'],
+    },
+    {
         name: 'CleanSnap',
         description:
             'CleanSnap is a free AI Images maker. Create a beautiful image from a screenshot in seconds. Without any watermark.',
