@@ -1,5 +1,5 @@
 {
-"count": 1520,
+"count": 1521,
 "data": [
     {
         "name": "1001 Fonts",
@@ -6175,6 +6175,24 @@
             "Browser"
         ],
         "url": "https://www.microsoftedgeinsider.com/en-us/welcome?channel=dev"
+    },
+    {
+        "name": "Edge Storefront WCAG Auditor",
+        "description": "Open-source MIT Edge MV3 add-on auditing live storefront DOM WCAG 2.2 issues and orphan ScriptTag bloat.",
+        "categories": [
+            "Accessibility",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/edge-storefront-wcag-scripttag-auditor",
+        "keywords": [
+            "accessibility",
+            "wcag",
+            "edge extension",
+            "shopify",
+            "audit",
+            "open source"
+        ]
     },
     {
         "name": "Eggradients",
