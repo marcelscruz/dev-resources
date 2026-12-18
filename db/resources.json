@@ -1,5 +1,5 @@
 {
-"count": 1528,
+"count": 1529,
 "data": [
     {
         "name": "1001 Fonts",
@@ -11821,6 +11821,24 @@
             "manufacturer",
             "logo",
             "cdn"
+        ]
+    },
+    {
+        "name": "MOTSELL",
+        "description": "European Linux VPS/VDS in Germany and Finland and HTTP/SOCKS5 proxies with portal and Partner API.",
+        "categories": [
+            "Hosting",
+            "Cloud Computing"
+        ],
+        "url": "https://motsell.com",
+        "keywords": [
+            "vps",
+            "vds",
+            "linux",
+            "hosting",
+            "cloud",
+            "proxy",
+            "docker"
         ]
     },
     {
