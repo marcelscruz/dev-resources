@@ -240,6 +240,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'EU DORA RoI Validator MCP',
+        description:
+            'Open-source MIT MCP server validating EU DORA RoI xBRL-CSV reporting packages against EBA rejection codes 103-809.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp',
+        keywords: ['dora', 'eba', 'xbrl-csv', 'compliance', 'mcp', 'open source'],
+    },
+    {
         name: 'EU Trade Preflight API',
         description:
             'Open-source MIT validator for German XRechnung EN 16931 XML, EUDR GeoJSON polygons, and EU Battery DPP GS1 links.',
