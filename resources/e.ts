@@ -240,6 +240,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'EU CBAM Definitive XML MCP',
+        description:
+            'MIT-licensed Node.js MCP server validating EU CBAM Definitive Registry XML (Reg EU 2026/1740), EORI syntax, CN/TARIC codes, and complex-goods precursors.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-cbam-definitive-xml-mcp',
+        keywords: ['cbam', 'eu', 'xml', 'taric', 'eori', 'mcp'],
+    },
+    {
         name: 'EU DORA RoI Validator MCP',
         description:
             'Open-source MIT MCP server validating EU DORA RoI xBRL-CSV reporting packages against EBA rejection codes 103-809.',
