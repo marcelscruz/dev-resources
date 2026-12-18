@@ -1,5 +1,5 @@
 {
-"count": 1518,
+"count": 1519,
 "data": [
     {
         "name": "1001 Fonts",
@@ -14851,6 +14851,23 @@
             "Personal Website"
         ],
         "url": "https://renerehme.dev/"
+    },
+    {
+        "name": "RepoDrop",
+        "description": "Trending GitHub repos explained in plain words, with tested setup guides, tech news, learning paths and a blog for developers.",
+        "categories": [
+            "Open Source",
+            "Learn",
+            "Blog"
+        ],
+        "url": "https://repodrop.app",
+        "keywords": [
+            "github trending",
+            "open source",
+            "setup guides",
+            "tech news",
+            "learning paths"
+        ]
     },
     {
         "name": "Repohistory",
