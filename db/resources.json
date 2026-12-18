@@ -1,5 +1,5 @@
 {
-"count": 1523,
+"count": 1524,
 "data": [
     {
         "name": "1001 Fonts",
@@ -6348,6 +6348,24 @@
             "vat",
             "ecb",
             "ai agents"
+        ]
+    },
+    {
+        "name": "EU DORA RoI Validator MCP",
+        "description": "Open-source MIT MCP server validating EU DORA RoI xBRL-CSV reporting packages against EBA rejection codes 103-809.",
+        "categories": [
+            "Legal",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp",
+        "keywords": [
+            "dora",
+            "eba",
+            "xbrl-csv",
+            "compliance",
+            "mcp",
+            "open source"
         ]
     },
     {
