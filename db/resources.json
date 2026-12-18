@@ -1,5 +1,5 @@
 {
-"count": 1531,
+"count": 1532,
 "data": [
     {
         "name": "1001 Fonts",
@@ -3318,6 +3318,24 @@
             "image generation",
             "video generation",
             "creative tools"
+        ]
+    },
+    {
+        "name": "CleanIP.cc",
+        "description": "Free browser-vs-terminal network exit checker for developers running local CLIs and coding agents: IP type, ASN, WebRTC, and timezone/locale alignment.",
+        "categories": [
+            "Browser",
+            "Extension",
+            "Security"
+        ],
+        "url": "https://cleanip.cc",
+        "keywords": [
+            "network",
+            "ip",
+            "cli",
+            "webrtc",
+            "proxy",
+            "developer tools"
         ]
     },
     {
