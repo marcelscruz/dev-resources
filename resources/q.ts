@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'QCode',
+        description:
+            'Independent API service for AI coding tools: one key for Anthropic Messages, OpenAI and Gemini protocols. Works with Claude Code, Codex CLI, Cursor and Cline.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://qcode.cc',
+        keywords: ['api', 'llm api', 'ai api', 'claude code', 'codex', 'cursor', 'cline', 'openai compatible', 'anthropic'],
+    },
+    {
         name: 'Qoddi.com',
         description:
             'Hosting Qoddi.com is a PaaS service similar to Heroku with a developer-centric approach and a free tier for developers and micro-services.',
