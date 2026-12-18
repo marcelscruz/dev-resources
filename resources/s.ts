@@ -1209,6 +1209,14 @@ export const resources: Resource[] = [
         url: 'https://supabase.io/',
     },
     {
+        name: 'Supabase Postgres RLS Linter MCP',
+        description:
+            'Open-source MIT MCP server linting PostgreSQL & Supabase SQL migrations for missing RLS and policy leaks offline.',
+        categories: ['Database', 'Security', 'Tooling'],
+        url: 'https://github.com/xiaomo945/supabase-postgres-rls-linter-mcp',
+        keywords: ['supabase', 'postgresql', 'rls', 'sql linter', 'mcp', 'database security'],
+    },
+    {
         name: 'Supabase UI',
         description: 'An open-source UI component library inspired by Tailwind and AntDesign.',
         categories: ['Library', 'Programming', 'UI'],
