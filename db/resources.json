@@ -1,5 +1,5 @@
 {
-"count": 1516,
+"count": 1517,
 "data": [
     {
         "name": "1001 Fonts",
@@ -17189,6 +17189,24 @@
             "Database"
         ],
         "url": "https://supabase.io/"
+    },
+    {
+        "name": "Supabase Postgres RLS Linter MCP",
+        "description": "Open-source MIT MCP server linting PostgreSQL & Supabase SQL migrations for missing RLS and policy leaks offline.",
+        "categories": [
+            "Database",
+            "Security",
+            "Tooling"
+        ],
+        "url": "https://github.com/xiaomo945/supabase-postgres-rls-linter-mcp",
+        "keywords": [
+            "supabase",
+            "postgresql",
+            "rls",
+            "sql linter",
+            "mcp",
+            "database security"
+        ]
     },
     {
         "name": "Supabase UI",
