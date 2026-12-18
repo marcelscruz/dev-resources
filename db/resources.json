@@ -1,5 +1,5 @@
 {
-"count": 1525,
+"count": 1526,
 "data": [
     {
         "name": "1001 Fonts",
@@ -16236,6 +16236,24 @@
             "cli",
             "deployment",
             "https"
+        ]
+    },
+    {
+        "name": "Shopify XRechnung & ScriptTag Guard",
+        "description": "MIT-licensed Shopify Embedded App (zero storefront JS injection) generating German XRechnung 3.0 EN 16931 UBL XML and auditing March-2027 deprecated ScriptTags.",
+        "categories": [
+            "Legal",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/shopify-xrechnung-scripttag-app",
+        "keywords": [
+            "shopify",
+            "xrechnung",
+            "en-16931",
+            "scripttag",
+            "e-invoicing",
+            "gdpr"
         ]
     },
     {
