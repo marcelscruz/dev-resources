@@ -365,6 +365,14 @@ export const resources: Resource[] = [
         url: 'https://renerehme.dev/',
     },
     {
+        name: 'RepoDrop',
+        description:
+            'Trending GitHub repos explained in plain words, with tested setup guides, tech news, learning paths and a blog for developers.',
+        categories: ['Open Source', 'Learn', 'Blog'],
+        url: 'https://repodrop.app',
+        keywords: ['github trending', 'open source', 'setup guides', 'tech news', 'learning paths'],
+    },
+    {
         name: 'Repohistory',
         description: 'An analytics tool for tracking GitHub repo traffic history longer than 14 days.',
         categories: ['Analytics', 'Open Source', 'Marketing'],
