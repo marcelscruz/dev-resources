@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'EAA WCAG Source Linter',
+        description:
+            'Open-source MIT linter catching EU EAA & WCAG 2.2 defects in HTML, JSX, TSX, Vue, Svelte, and CSS locally.',
+        categories: ['Accessibility', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eaa-wcag-source-linter',
+        keywords: ['accessibility', 'wcag', 'eaa', 'linter', 'vscode', 'open source'],
+    },
+    {
         name: 'Eagle App',
         description:
             'Unify your creative inspiration in one place. Store anything – inspiring images, design mockups, illustrations, screenshots and more.',
