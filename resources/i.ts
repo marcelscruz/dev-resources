@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'IAP Screenshot Check',
+        description:
+            'Free browser-based App Store In-App Purchase review screenshot checker for size, format, and alpha channel across Apple platforms.',
+        categories: ['Screenshot', 'Testing', 'Tooling'],
+        url: 'https://iapscreenshot.com',
+        keywords: ['ios', 'app store', 'in-app purchase', 'iap', 'screenshot', 'alpha channel', 'app store connect'],
+    },
+    {
         name: 'IconAI.art',
         description:
             'Create app icons from prompts or reference images. Compare styles, refine details with comments, and export PNGs and platform icon packs.',
