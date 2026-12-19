@@ -1,5 +1,5 @@
 {
-"count": 1540,
+"count": 1541,
 "data": [
     {
         "name": "1001 Fonts",
@@ -248,6 +248,24 @@
             "shadcn",
             "next-auth",
             "prisma"
+        ]
+    },
+    {
+        "name": "ActionPlane",
+        "description": "Control plane for AI-initiated API writes adding field-level previews, policy checks, human approvals, audit trails, and rollback.",
+        "categories": [
+            "AI",
+            "Security",
+            "Tooling"
+        ],
+        "url": "https://www.actionplane.ai",
+        "keywords": [
+            "ai agents",
+            "mcp",
+            "policy engine",
+            "human-in-the-loop",
+            "audit trail",
+            "guardrails"
         ]
     },
     {
