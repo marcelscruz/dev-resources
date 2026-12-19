@@ -45,6 +45,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'BaroWatch',
+        description:
+            'Barometric pressure volatility API, subscribable iCal alert feed, and zero-auth remote MCP server tracking 72-hour pressure drops for migraine risk and fishing windows.',
+        categories: ['API Building', 'AI', 'Tooling'],
+        url: 'https://barowatch.com/docs',
+        keywords: ['weather', 'barometric pressure', 'ical', 'mcp', 'openapi'],
+    },
+    {
         name: 'Barra',
         description: 'Website Toolbar Built to Improve Conversion rate by simplifying UX',
         categories: ['Marketing', 'UX', 'Analytics'],
