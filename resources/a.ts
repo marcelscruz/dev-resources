@@ -65,6 +65,14 @@ export const resources: Resource[] = [
         keywords: ['saas', 'starter kit', 'boilerplate', 'next.js', 'shadcn', 'next-auth', 'prisma'],
     },
     {
+        name: 'ActionPlane',
+        description:
+            'Control plane for AI-initiated API writes adding field-level previews, policy checks, human approvals, audit trails, and rollback.',
+        categories: ['AI', 'Security', 'Tooling'],
+        url: 'https://www.actionplane.ai',
+        keywords: ['ai agents', 'mcp', 'policy engine', 'human-in-the-loop', 'audit trail', 'guardrails'],
+    },
+    {
         name: 'Actvt',
         description:
             'macOS menu bar app that monitors your Mac and your AI coding agents, with Claude Code and Codex session history, cost and token analytics, and an embedded MCP server.',
