@@ -1,5 +1,5 @@
 {
-"count": 1537,
+"count": 1538,
 "data": [
     {
         "name": "1001 Fonts",
@@ -6312,6 +6312,25 @@
             "newsletters",
             "automation",
             "amazon ses"
+        ]
+    },
+    {
+        "name": "Emailit",
+        "description": "Transactional email API, multi-port SMTP relay, inbound email, signed webhooks, campaigns, automations, DMARC monitoring, and a hosted MCP server running in its own EU data center in Prague. Free tier includes 3,000 emails per month.",
+        "categories": [
+            "Email",
+            "API Building",
+            "AI"
+        ],
+        "url": "https://emailit.com",
+        "keywords": [
+            "email api",
+            "transactional email",
+            "smtp",
+            "webhooks",
+            "mcp",
+            "dmarc",
+            "gdpr"
         ]
     },
     {
