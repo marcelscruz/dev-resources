@@ -319,6 +319,14 @@ export const resources: Resource[] = [
         url: 'https://vorillaz.github.io/devicons',
     },
     {
+        name: 'DevIntel MCP Lite',
+        description:
+            'MIT-licensed zero-dependency TypeScript MCP server (stdio + Cloudflare Workers Streamable HTTP) exposing live CISA Known Exploited Vulnerabilities (KEV) search.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/alexgootvn4-0605/devintel-mcp-lite',
+        keywords: ['mcp', 'cisa-kev', 'security', 'cybersecurity', 'cloudflare-workers', 'typescript'],
+    },
+    {
         name: 'DevNews',
         description:
             'DevNews is the news show for developers by developers, hosted by Saron Yitbarek, founder of CodeNewbie, and DEV senior engineers Josh Puetz and Vaidehi Joshi. Each season these experienced devs cover the latest in the world of tech, and speak with diverse guests from a variety of backgrounds to dig deep into meaty topics such as security, the pros and cons of outsourcing your authentication, and the latest bugs and hacks.',
