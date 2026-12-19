@@ -352,7 +352,15 @@ export const resources: Resource[] = [
         categories: ['Hosting'],
         url: 'https://render.com/',
     },
-    {
+        {
+        name: 'RenderLume',
+        description:
+            'RenderLume turns simple architectural sketches into photorealistic 3D renders with AI interior and exterior visualization in minutes.',
+        categories: ['AI', 'Design', 'Image'],
+        url: 'https://renderlume.com',
+        keywords: ['ai', 'architecture', 'visualization', 'render', 'interior', 'design', '3d'],
+    },
+{
         name: 'rendezvous with cassidoo',
         description: "Rendezvous with cassidoo, probably the best newsletter you'll ever read.",
         categories: ['Newsletter', 'Programming'],
