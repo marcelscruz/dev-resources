@@ -248,20 +248,20 @@ export const resources: Resource[] = [
         keywords: ['cbam', 'eu', 'xml', 'taric', 'eori', 'mcp'],
     },
     {
-        name: 'EU DORA RoI Validator MCP',
-        description:
-            'Open-source MIT MCP server validating EU DORA RoI xBRL-CSV reporting packages against EBA rejection codes 103-809.',
-        categories: ['Legal', 'Tooling', 'Open Source'],
-        url: 'https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp',
-        keywords: ['dora', 'eba', 'xbrl-csv', 'compliance', 'mcp', 'open source'],
-    },
-    {
         name: 'EU Data Act Portability MCP',
         description:
             'MIT-licensed Node.js MCP server linting EU Data Act (Jan 12, 2027) zero cloud-switching fees, OpenAPI bulk export pagination, open formats, and foreign keys.',
         categories: ['Legal', 'Tooling', 'Open Source'],
         url: 'https://github.com/xiaomo945/eu-data-act-portability-mcp',
         keywords: ['eu-data-act', 'portability', 'cloud-switching', 'openapi', 'mcp'],
+    },
+    {
+        name: 'EU DORA RoI Validator MCP',
+        description:
+            'Open-source MIT MCP server validating EU DORA RoI xBRL-CSV reporting packages against EBA rejection codes 103-809.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp',
+        keywords: ['dora', 'eba', 'xbrl-csv', 'compliance', 'mcp', 'open source'],
     },
     {
         name: 'EU Trade Preflight API',
