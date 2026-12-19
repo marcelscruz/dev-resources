@@ -181,6 +181,14 @@ export const resources: Resource[] = [
         keywords: ['email marketing', 'newsletters', 'automation', 'amazon ses'],
     },
     {
+        name: 'Emailit',
+        description:
+            'Transactional email API, multi-port SMTP relay, inbound email, signed webhooks, campaigns, automations, DMARC monitoring, and a hosted MCP server running in its own EU data center in Prague. Free tier includes 3,000 emails per month.',
+        categories: ['Email', 'API Building', 'AI'],
+        url: 'https://emailit.com',
+        keywords: ['email api', 'transactional email', 'smtp', 'webhooks', 'mcp', 'dmarc', 'gdpr'],
+    },
+    {
         name: 'EMBERWORK',
         description:
             "Whether you're actively looking for a new job or just always open to new opportunities you'll always have access to the best Ember.js jobs- here at EMBERWORK.",
