@@ -1,5 +1,5 @@
 {
-"count": 1539,
+"count": 1540,
 "data": [
     {
         "name": "1001 Fonts",
@@ -19832,6 +19832,23 @@
             "Hosting"
         ],
         "url": "https://vercel.com/"
+    },
+    {
+        "name": "VeriFeeds",
+        "description": "Normalized, urgency-scored CISA Known Exploited Vulnerabilities (KEV) REST API enriched with OSV.dev affected packages and fixed versions, plus a zero-dependency Python CLI.",
+        "categories": [
+            "Security",
+            "API Building"
+        ],
+        "url": "https://verifeeds.com",
+        "keywords": [
+            "cisa kev",
+            "cve",
+            "vulnerability intelligence",
+            "osv",
+            "devsecops",
+            "security api"
+        ]
     },
     {
         "name": "Verva",
