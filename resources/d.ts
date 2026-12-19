@@ -140,6 +140,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'DeadBro',
+        description:
+            'Performance monitoring and error tracking for Ruby on Rails. Request traces, SQL timings and N+1 query detection. Free plan, no credit card.',
+        categories: ['Performance', 'Tooling'],
+        url: 'https://www.deadbro.com',
+        keywords: ['apm', 'rails', 'ruby', 'monitoring', 'error tracking', 'n+1', 'performance monitoring'],
+    },
+    {
         name: 'DebugBear Speed Test',
         description: 'Test the speed of your website and get recommendations on how to make it faster.',
         categories: ['Performance', 'Tooling'],
