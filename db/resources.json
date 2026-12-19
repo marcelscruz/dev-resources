@@ -1,5 +1,5 @@
 {
-"count": 1536,
+"count": 1537,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5511,6 +5511,24 @@
             "Icon"
         ],
         "url": "https://vorillaz.github.io/devicons"
+    },
+    {
+        "name": "DevIntel MCP Lite",
+        "description": "MIT-licensed zero-dependency TypeScript MCP server (stdio + Cloudflare Workers Streamable HTTP) exposing live CISA Known Exploited Vulnerabilities (KEV) search.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/alexgootvn4-0605/devintel-mcp-lite",
+        "keywords": [
+            "mcp",
+            "cisa-kev",
+            "security",
+            "cybersecurity",
+            "cloudflare-workers",
+            "typescript"
+        ]
     },
     {
         "name": "DevNews",
