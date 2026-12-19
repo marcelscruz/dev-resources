@@ -1,5 +1,5 @@
 {
-"count": 1538,
+"count": 1539,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5480,6 +5480,14 @@
             "Programming"
         ],
         "url": "https://spec.fm/podcasts/developer-tea"
+    },
+    {
+        "name": "DeveloperJobs.io",
+        "description": "Niche job board for software developers featuring 2,500+ live openings across 1,500+ companies, remote filters, and open quarterly hiring and salary reports.",
+        "categories": [
+            "Job"
+        ],
+        "url": "https://developerjobs.io/"
     },
     {
         "name": "Devhints",
