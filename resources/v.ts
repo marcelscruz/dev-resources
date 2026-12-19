@@ -135,6 +135,14 @@ export const resources: Resource[] = [
         url: 'https://vercel.com/',
     },
     {
+        name: 'VeriFeeds',
+        description:
+            'Normalized, urgency-scored CISA Known Exploited Vulnerabilities (KEV) REST API enriched with OSV.dev affected packages and fixed versions, plus a zero-dependency Python CLI.',
+        categories: ['Security', 'API Building'],
+        url: 'https://verifeeds.com',
+        keywords: ['cisa kev', 'cve', 'vulnerability intelligence', 'osv', 'devsecops', 'security api'],
+    },
+    {
         name: 'Verva',
         description:
             'Verva humanizes AI-generated text into natural writing that bypasses AI detectors while preserving its meaning. For writers, marketers, and creators.',
