@@ -110,8 +110,7 @@ export const resources: Resource[] = [
         name: 'Velocity',
         description: 'On-demand feedback for Figma prototypes',
         categories: ['UX', 'Prototyping', 'Testing'],
-        url:
-            'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
+        url: 'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
         keywords: ['feedback', 'figma', 'plugin', 'design review'],
     },
     {
@@ -133,6 +132,14 @@ export const resources: Resource[] = [
             'Deploy web projects with the best frontend developer experience and highest end-user performance.',
         categories: ['Hosting'],
         url: 'https://vercel.com/',
+    },
+    {
+        name: 'VeriFeeds',
+        description:
+            'Normalized, urgency-scored CISA Known Exploited Vulnerabilities (KEV) REST API enriched with OSV.dev affected packages and fixed versions, plus a zero-dependency Python CLI.',
+        categories: ['Security', 'API Building'],
+        url: 'https://verifeeds.com',
+        keywords: ['cisa kev', 'cve', 'vulnerability intelligence', 'osv', 'devsecops', 'security api'],
     },
     {
         name: 'Verva',
