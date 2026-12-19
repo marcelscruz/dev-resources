@@ -409,6 +409,14 @@ export const resources: Resource[] = [
         url: 'https://www.isocons.app',
     },
     {
+        name: 'IT Playbook',
+        description:
+            'IT courses you can read or listen to: cloud, DevOps, Kubernetes, databases, security. Chapter 1 of every course is free; the rest is paid.',
+        categories: ['Learn'],
+        url: 'https://itplaybook.org',
+        keywords: ['devops', 'cloud', 'kubernetes', 'docker', 'terraform', 'linux', 'python', 'courses', 'audio'],
+    },
+    {
         name: 'ItsPaint',
         description:
             'Free, open-source native macOS paint app for marking up screenshots and bug reports, with numbered step badges, pixelate, and 8 export formats.',
