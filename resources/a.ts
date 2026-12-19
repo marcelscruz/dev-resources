@@ -768,6 +768,14 @@ export const resources: Resource[] = [
         keywords: ['website templates', 'free website templates'],
     },
     {
+        name: 'AuroraOval',
+        description:
+            'Real-time aurora forecast developer API and zero-auth remote MCP server pairing NOAA solar-wind Bz, Kp index, and OVATION data with hourly cloud cover.',
+        categories: ['API Building', 'AI', 'Tooling'],
+        url: 'https://auroraoval.com/docs',
+        keywords: ['aurora', 'space weather', 'noaa', 'mcp', 'openapi'],
+    },
+    {
         name: 'Authentic Jobs',
         description: 'The leading job board for designers, developers, and creative pros.',
         categories: ['Job'],
