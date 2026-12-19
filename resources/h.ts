@@ -72,6 +72,14 @@ export const resources: Resource[] = [
         keywords: ['phone numbers', 'registration', 'voice', 'sms', 'email', 'mcp', 'api', 'cli', 'python', 'sdk'],
     },
     {
+        name: 'HandleHaul',
+        description:
+            'Social media data API for developers and AI agents. Build creator analytics and trend tracking tools with public posts, comments and engagement metrics.',
+        categories: ['Social Media', 'Scraping'],
+        url: 'https://handlehaul.com',
+        keywords: ['api', 'social media', 'creator analytics', 'mcp', 'video transcripts'],
+    },
+    {
         name: 'Hanzilla Jobs',
         description:
             'Daily-updated Canadian student and recent-grad software engineering jobs board with internships, co-ops, new grad, junior, and entry-level developer roles.',
