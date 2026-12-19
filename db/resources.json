@@ -1,5 +1,5 @@
 {
-"count": 1535,
+"count": 1536,
 "data": [
     {
         "name": "1001 Fonts",
@@ -13130,6 +13130,19 @@
             "codex",
             "opencode",
             "open source"
+        ]
+    },
+    {
+        "name": "Orlyn",
+        "description": "Privacy-first, cookieless web analytics that tracks real revenue, for founders and SaaS teams.",
+        "categories": [
+            "Analytics"
+        ],
+        "url": "https://orlyn.cc",
+        "keywords": [
+            "analytics",
+            "privacy",
+            "revenue"
         ]
     },
     {
