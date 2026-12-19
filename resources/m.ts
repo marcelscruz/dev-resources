@@ -148,6 +148,14 @@ export const resources: Resource[] = [
         url: 'https://github.com/Raathigesh/majestic',
     },
     {
+        name: 'Maliang De-AI',
+        description:
+            'Zero-key local AI writing-pattern scanner across 5 domains (fiction, articles, academic, marketing, tech; ZH/EN/JA/KO), Fact-Lock v2 anchor auditor, SARIF CLI, Agent Skill, and MCP Server with optional Chinese De-AI REST API v1.',
+        categories: ['AI', 'API Building', 'Writing'],
+        url: 'https://maliangwriter.com/en/developers/de-ai/',
+        keywords: ['mcp', 'mcp server', 'ai writing', 'humanizer', 'fact checking', 'sarif', 'rest api'],
+    },
+    {
         name: 'MAKE: Bootstrapper',
         description: 'Learn to bootstrap profitable startups the indie way.',
         categories: ['Book', 'Startup'],
