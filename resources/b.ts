@@ -286,6 +286,14 @@ export const resources: Resource[] = [
         url: 'https://blacktwist.app',
     },
     {
+        name: 'BlenderAPI',
+        description:
+            'Render Blender .blend scenes with Cycles on cloud NVIDIA GPUs from a coding agent over remote MCP, with a quote and hard spend cap before every run.',
+        categories: ['Cloud Computing', 'Tooling', 'AI'],
+        url: 'https://blenderapi.com',
+        keywords: ['blender', 'cycles', 'render', '3d', 'gpu', 'mcp', 'rendering api'],
+    },
+    {
         name: 'Blisk',
         description:
             'Download Blisk - a browser for web developers. Blisk - is a developer oriented browser with devices, URL and scroll sync, auto-refresh, screenshots and screen recorder.',
