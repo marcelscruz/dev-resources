@@ -1,5 +1,5 @@
 {
-"count": 1542,
+"count": 1543,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5252,6 +5252,24 @@
             "moodle",
             "backdrop",
             "local-development"
+        ]
+    },
+    {
+        "name": "DeadBro",
+        "description": "Performance monitoring and error tracking for Ruby on Rails. Request traces, SQL timings and N+1 query detection. Free plan, no credit card.",
+        "categories": [
+            "Performance",
+            "Tooling"
+        ],
+        "url": "https://www.deadbro.com",
+        "keywords": [
+            "apm",
+            "rails",
+            "ruby",
+            "monitoring",
+            "error tracking",
+            "n+1",
+            "performance monitoring"
         ]
     },
     {
