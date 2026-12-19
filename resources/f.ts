@@ -762,6 +762,13 @@ export const resources: Resource[] = [
         url: 'https://freeter.io/',
     },
     {
+        name: 'FreeToolZones',
+        description: '500 free online tools across 25 categories, no sign-up required.',
+        categories: ['Tooling', 'Productivity'],
+        url: 'https://freetoolzones.com',
+        keywords: ['tools', 'developer', 'converter', 'pdf', 'image'],
+    },
+    {
         name: 'FridayGPT',
         description: 'Fast and Native ChatGPT mac app. Access ChatGPT instantly on top of any app or website.',
         categories: ['AI', 'Productivity'],
