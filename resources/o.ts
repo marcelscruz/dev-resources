@@ -335,6 +335,13 @@ export const resources: Resource[] = [
         keywords: ['ai agents', 'coding agents', 'claude code', 'codex', 'opencode', 'open source'],
     },
     {
+        name: 'Orlyn',
+        description: 'Privacy-first, cookieless web analytics that tracks real revenue, for founders and SaaS teams.',
+        categories: ['Analytics'],
+        url: 'https://orlyn.cc',
+        keywords: ['analytics', 'privacy', 'revenue'],
+    },
+    {
         name: 'OSINT Researcher',
         description: 'Explore GitHub orgs & repos',
         categories: ['Open Source', 'Analytics', 'Security'],
