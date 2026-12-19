@@ -75,6 +75,14 @@ export const resources: Resource[] = [
         keywords: ['data tools directory', 'data stack', 'data warehouse', 'etl tools'],
     },
     {
+        name: 'ParcelPermit',
+        description:
+            'US municipal building permit API and zero-auth remote MCP server normalizing permit filings, contractor histories, and zoning summaries across 20 major metros.',
+        categories: ['API Building', 'AI', 'Tooling'],
+        url: 'https://parcelpermit.com/docs',
+        keywords: ['building permits', 'zoning', 'open data', 'mcp', 'openapi'],
+    },
+    {
         name: 'PassVult',
         description: 'Most private password manager',
         categories: ['Productivity', 'Security', 'Startup'],
