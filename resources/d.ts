@@ -299,6 +299,13 @@ export const resources: Resource[] = [
         url: 'https://spec.fm/podcasts/developer-tea',
     },
     {
+        name: 'DeveloperJobs.io',
+        description:
+            'Niche job board for software developers featuring 2,500+ live openings across 1,500+ companies, remote filters, and open quarterly hiring and salary reports.',
+        categories: ['Job'],
+        url: 'https://developerjobs.io/',
+    },
+    {
         name: 'Devhints',
         description: 'A ridiculous collection of web development cheatsheets · One-page guide to.',
         categories: ['Cheatsheet'],
