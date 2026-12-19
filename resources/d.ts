@@ -526,6 +526,14 @@ export const resources: Resource[] = [
         url: 'https://khushmeen.com/icons.html',
     },
     {
+        name: 'DOT Verdict',
+        description:
+            'Public compliance lookup API and zero-auth remote MCP server indexing US FMCSA USDOT/MC carrier safety and out-of-service records, OSHA inspections, and USCG vessel certificates.',
+        categories: ['API Building', 'AI', 'Tooling'],
+        url: 'https://dotverdict.com/docs',
+        keywords: ['fmcsa', 'usdot', 'logistics', 'compliance', 'mcp', 'openapi'],
+    },
+    {
         name: 'Dotdat.AI',
         description: 'All-in-one AI marketing platform. Rank, publish, and get cited.',
         categories: ['Marketing', 'AI', 'SEO'],
