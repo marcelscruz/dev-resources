@@ -1286,6 +1286,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'SuZhe AI Pricing MCP',
+        description:
+            'Zero-auth, read-only remote Streamable HTTP & stdio MCP server (v1.4.0) for 15-model AI API cost math, 15-min status radar, and 23 billing/429 error codes.',
+        categories: ['AI', 'API Building', 'Open Source'],
+        url: 'https://github.com/suzhe-ai/ai-pricing-mcp',
+        keywords: ['mcp', 'ai pricing', 'llm', 'api', 'open source', 'claude', 'cursor'],
+    },
+    {
         name: 'SVG Backgrounds',
         description:
             'SVG Backgrounds hosts a collection of customizable SVG-based repeating patterns and backgrounds for websites and blogs.',
