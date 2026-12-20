@@ -216,6 +216,14 @@ export const resources: Resource[] = [
         keywords: ['openapi', 'swagger', 'mcp', 'ai agents', 'token optimization', 'open source'],
     },
     {
+        name: 'OpenAPI to MCP Studio',
+        description:
+            'Open-source browser & CLI tool converting OpenAPI 3.0/3.1 specs into ready-to-run Model Context Protocol (MCP) server scaffolds and tool schemas.',
+        categories: ['API Building', 'Tooling', 'Open Source'],
+        url: 'https://github.com/alexgootvn4-0605/openapi-to-mcp-studio',
+        keywords: ['openapi', 'mcp', 'swagger', 'ai agents', 'codegen'],
+    },
+    {
         name: 'OpenChakra',
         description: 'React JSX visual editor for Chakra UI.',
         categories: ['Prototyping', 'UI'],
