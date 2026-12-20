@@ -1,5 +1,5 @@
 {
-"count": 1547,
+"count": 1548,
 "data": [
     {
         "name": "1001 Fonts",
@@ -1858,6 +1858,21 @@
             "image compression",
             "bulk image converter",
             "image optimization"
+        ]
+    },
+    {
+        "name": "battle.training",
+        "description": "Write a JavaScript controller for a squad of vehicles, compete in ranked matches and use deterministic replays to debug your strategy.",
+        "categories": [
+            "Code Challenge",
+            "AI"
+        ],
+        "url": "https://battle.training",
+        "keywords": [
+            "javascript",
+            "bot programming",
+            "coding agents",
+            "replays"
         ]
     },
     {
