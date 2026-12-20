@@ -67,6 +67,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'battle.training',
+        description:
+            'Write a JavaScript controller for a squad of vehicles, compete in ranked matches and use deterministic replays to debug your strategy.',
+        categories: ['Code Challenge', 'AI'],
+        url: 'https://battle.training',
+        keywords: ['javascript', 'bot programming', 'coding agents', 'replays'],
+    },
+    {
         name: 'Bazzly',
         description: 'Get Customers From Reddit on Autopilot',
         categories: ['Marketing', 'AI', 'Social Media'],
