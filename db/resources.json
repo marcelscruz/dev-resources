@@ -1,5 +1,5 @@
 {
-"count": 1550,
+"count": 1551,
 "data": [
     {
         "name": "1001 Fonts",
@@ -687,6 +687,25 @@
             "ai design tool",
             "custom brochure generator",
             "prompt-to-brochure"
+        ]
+    },
+    {
+        "name": "AI Cert Exams",
+        "description": "Free scenario-based practice exams and study guides for Claude (CCA-F, CCDV-F), AWS, GCP, and Azure AI certifications. No signup required to start.",
+        "categories": [
+            "AI",
+            "Learn",
+            "Cloud Computing"
+        ],
+        "url": "https://aicertexams.com/",
+        "keywords": [
+            "claude",
+            "certification",
+            "practice exam",
+            "aws",
+            "gcp",
+            "azure",
+            "ai"
         ]
     },
     {
