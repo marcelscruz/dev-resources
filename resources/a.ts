@@ -280,6 +280,14 @@ export const resources: Resource[] = [
         keywords: ['ai brochure maker', 'ai design tool', 'custom brochure generator', 'prompt-to-brochure'],
     },
     {
+        name: 'AI Cert Exams',
+        description:
+            'Free scenario-based practice exams and study guides for Claude (CCA-F, CCDV-F), AWS, GCP, and Azure AI certifications. No signup required to start.',
+        categories: ['AI', 'Learn', 'Cloud Computing'],
+        url: 'https://aicertexams.com/',
+        keywords: ['claude', 'certification', 'practice exam', 'aws', 'gcp', 'azure', 'ai'],
+    },
+    {
         name: 'AI Dev Jobs',
         description:
             'Free AI and machine learning job board with 7,600+ jobs from 480+ companies. Includes a free REST API and MCP server for programmatic access.',
