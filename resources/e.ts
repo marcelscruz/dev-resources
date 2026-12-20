@@ -352,6 +352,14 @@ export const resources: Resource[] = [
         keywords: ['cve', 'cisa kev', 'epss', 'sbom', 'osv', 'vulnerability scanner', 'devsecops', 'mcp server'],
     },
     {
+        name: 'ExtCrate',
+        description:
+            'Free directory of 512 permission-audited Chrome and Edge Manifest V3 extensions, plus a browser-local CRX/ZIP manifest permission checker.',
+        categories: ['Extension', 'Security', 'Browser'],
+        url: 'https://extcrate.com',
+        keywords: ['chrome extensions', 'edge extensions', 'manifest v3', 'permissions', 'crx', 'privacy'],
+    },
+    {
         name: 'ExtendsClass',
         description:
             'Test realistic data generator supports JSON, CSV, SQL, and XML formats, along with an API mocking tool.',
