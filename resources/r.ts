@@ -601,6 +601,14 @@ export const resources: Resource[] = [
         keywords: ['developer jobs', 'software engineer jobs', 'job search', 'us', 'canada', 'mcp'],
     },
     {
+        name: 'Rolenod',
+        description:
+            '15 pay-per-call x402 APIs (100 MCP tools) for AI agents plus free browser developer and SEO/GEO utilities.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://rolenod.com',
+        keywords: ['mcp', 'x402', 'ai agents', 'apis', 'devtools', 'seo', 'geo'],
+    },
+    {
         name: 'Rosie',
         description: 'AI Phone Answering Service',
         categories: ['AI', 'Startup', 'Marketing'],
