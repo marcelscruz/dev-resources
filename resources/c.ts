@@ -308,14 +308,6 @@ export const resources: Resource[] = [
         url: 'https://choc-ui.com/',
     },
     {
-        name: 'CISA KEV Security Gate Action',
-        description:
-            'Zero-dependency Node 20 GitHub Action that checks CVEs, CycloneDX/SPDX SBOMs, and scan reports against the live CISA Known Exploited Vulnerabilities (KEV) catalog.',
-        categories: ['Security', 'Tooling', 'Open Source'],
-        url: 'https://github.com/alexgootvn4-0605/cisa-kev-security-gate-action',
-        keywords: ['cisa-kev', 'security', 'sbom', 'github-action', 'devsecops'],
-    },
-    {
         name: 'Chord',
         description:
             'DEX aggregator API: best-route swap quotes split across DEXs and unsigned swap transactions on Base, Arbitrum, BNB Chain, Avalanche, Monad and more.',
@@ -372,6 +364,14 @@ export const resources: Resource[] = [
         description: 'Consistent open source icons as SVG for React, Vue and Svelte.',
         categories: ['Icon'],
         url: 'https://circumicons.com/',
+    },
+    {
+        name: 'CISA KEV Security Gate Action',
+        description:
+            'Zero-dependency Node 20 GitHub Action that checks CVEs, CycloneDX/SPDX SBOMs, and scan reports against the live CISA Known Exploited Vulnerabilities (KEV) catalog.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/alexgootvn4-0605/cisa-kev-security-gate-action',
+        keywords: ['cisa-kev', 'security', 'sbom', 'github-action', 'devsecops'],
     },
     {
         name: 'CitedPulse',
