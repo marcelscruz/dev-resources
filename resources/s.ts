@@ -998,6 +998,23 @@ export const resources: Resource[] = [
         keywords: ['user agent', 'localization testing', 'timezone', 'device emulation', 'browser extension'],
     },
     {
+        name: 'Spork',
+        description:
+            'Unified web & media REST API and OAuth 2.1 remote MCP server for screenshots, HTML to PDF, URL to Markdown/JSON, background removal, images, and audio.',
+        categories: ['API Building', 'Screenshot', 'Scraping'],
+        url: 'https://spork.run',
+        keywords: [
+            'api',
+            'mcp',
+            'screenshot',
+            'pdf',
+            'markdown',
+            'background removal',
+            'image',
+            'transcription',
+        ],
+    },
+    {
         name: 'Spyder',
         description:
             'Spyder is a free and open source scientific environment written in Python, for Python, and designed by and for scientists, engineers and data analysts. It features a unique combination of the advanced editing, analysis, debugging, and profiling functionality of a comprehensive development tool with the data exploration, interactive execution, deep inspection, and beautiful visualization capabilities of a scientific package.',
