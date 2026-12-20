@@ -145,6 +145,14 @@ export const resources: Resource[] = [
         url: 'https://icones.netlify.app/',
     },
     {
+        name: 'Ignav',
+        description:
+            'Self-serve flight search REST API and hosted MCP server for live airfares, cheapest-date calendars, airport lookup, and direct booking links.',
+        categories: ['API Building', 'AI', 'Tooling'],
+        url: 'https://ignav.com',
+        keywords: ['flight api', 'airfare', 'travel api', 'mcp', 'openapi', 'booking links'],
+    },
+    {
         name: 'Illos',
         description:
             'Animated SVG illustrations for product sites in four themes, light and dark, 65 free. Skills and an MCP server let coding agents add them.',
