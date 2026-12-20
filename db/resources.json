@@ -1,5 +1,5 @@
 {
-"count": 1549,
+"count": 1550,
 "data": [
     {
         "name": "1001 Fonts",
@@ -6665,6 +6665,24 @@
             "vulnerability scanner",
             "devsecops",
             "mcp server"
+        ]
+    },
+    {
+        "name": "ExtCrate",
+        "description": "Free directory of 512 permission-audited Chrome and Edge Manifest V3 extensions, plus a browser-local CRX/ZIP manifest permission checker.",
+        "categories": [
+            "Extension",
+            "Security",
+            "Browser"
+        ],
+        "url": "https://extcrate.com",
+        "keywords": [
+            "chrome extensions",
+            "edge extensions",
+            "manifest v3",
+            "permissions",
+            "crx",
+            "privacy"
         ]
     },
     {
