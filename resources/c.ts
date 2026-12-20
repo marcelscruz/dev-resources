@@ -366,6 +366,14 @@ export const resources: Resource[] = [
         url: 'https://circumicons.com/',
     },
     {
+        name: 'CISA KEV Security Gate Action',
+        description:
+            'Zero-dependency Node 20 GitHub Action that checks CVEs, CycloneDX/SPDX SBOMs, and scan reports against the live CISA Known Exploited Vulnerabilities (KEV) catalog.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/alexgootvn4-0605/cisa-kev-security-gate-action',
+        keywords: ['cisa-kev', 'security', 'sbom', 'github-action', 'devsecops'],
+    },
+    {
         name: 'CitedPulse',
         description:
             'AI search visibility and technical GEO audit tool for developers and SaaS teams, with a free AI crawler robots.txt and llms.txt checker across GPTBot, OAI-SearchBot, PerplexityBot, and ClaudeBot.',
