@@ -374,6 +374,25 @@ export const resources: Resource[] = [
         keywords: ['ai', 'writing', 'human', 'text'],
     },
     {
+        name: 'HyperFrames',
+        description:
+            'Open-source framework and CLI that renders HTML compositions with seekable animations (GSAP, Three.js, Lottie) to MP4 using headless Chrome and FFmpeg.',
+        categories: ['Video', 'Library', 'Open Source'],
+        url: 'https://github.com/heygen-com/hyperframes',
+        keywords: [
+            'video',
+            'html to video',
+            'mp4',
+            'gsap',
+            'animation',
+            'cli',
+            'headless chrome',
+            'ffmpeg',
+            'ai agents',
+            'claude code',
+        ],
+    },
+    {
         name: 'Hypertune',
         description:
             'Type-safe feature flags, A/B testing, analytics and app configuration, with Git-style version control and local, synchronous, in-memory flag evaluation.',
