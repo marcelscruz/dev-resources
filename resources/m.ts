@@ -154,6 +154,14 @@ export const resources: Resource[] = [
         url: 'https://makebook.io/',
     },
     {
+        name: 'maliang-deai',
+        description:
+            'MIT-licensed CLI, SARIF 2.1.0 CI linter, Agent Skill, and TypeScript MCP server for scanning AI writing patterns in docs, READMEs, and manuscripts.',
+        categories: ['AI', 'Documentation', 'Tooling'],
+        url: 'https://github.com/Deng-m1/maliang-deai',
+        keywords: ['mcp', 'mcp-server', 'cli', 'sarif', 'linter', 'documentation', 'agent-skill', 'open source'],
+    },
+    {
         name: 'Mantine',
         description:
             'React components and hooks library with native dark theme support and focus on usability, accessibility and developer experience.',
