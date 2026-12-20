@@ -112,6 +112,14 @@ export const resources: Resource[] = [
         keywords: ['file conversion', 'file compression', 'pdf', 'video compression', 'rest api', 'mcp server'],
     },
     {
+        name: 'FilesToMarkdown',
+        description:
+            'Convert PDF, DOCX, and CSV files to clean, structured Markdown locally in your browser with zero file uploads, free unlimited conversion, and ZIP export.',
+        categories: ['Productivity', 'Tooling'],
+        url: 'https://filestomarkdown.com/',
+        keywords: ['markdown', 'pdf', 'docx', 'csv', 'file conversion', 'documentation'],
+    },
+    {
         name: 'FinetuneFast',
         description: 'Finetune ML models in days, not weeks',
         categories: ['AI', 'Productivity', 'Programming'],
