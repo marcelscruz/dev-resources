@@ -1,5 +1,5 @@
 {
-"count": 1544,
+"count": 1545,
 "data": [
     {
         "name": "1001 Fonts",
@@ -13069,6 +13069,23 @@
             "ai agents",
             "token optimization",
             "open source"
+        ]
+    },
+    {
+        "name": "OpenAPI to MCP Studio",
+        "description": "Open-source browser & CLI tool converting OpenAPI 3.0/3.1 specs into ready-to-run Model Context Protocol (MCP) server scaffolds and tool schemas.",
+        "categories": [
+            "API Building",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/alexgootvn4-0605/openapi-to-mcp-studio",
+        "keywords": [
+            "openapi",
+            "mcp",
+            "swagger",
+            "ai agents",
+            "codegen"
         ]
     },
     {
