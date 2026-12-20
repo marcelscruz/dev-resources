@@ -106,6 +106,14 @@ export const resources: Resource[] = [
         url: 'https://www.jetbrains.com/datagrip/',
     },
     {
+        name: 'DataToll',
+        description:
+            'Free zero-auth MCP server and REST API querying 8 public sources: Google Ads, ATS jobs, Shopify stores, YouTube transcripts, app reviews, and patents.',
+        categories: ['Scraping', 'Tooling', 'AI'],
+        url: 'https://datatoll.app',
+        keywords: ['mcp', 'api', 'commercial data', 'scraping', 'google ads', 'shopify', 'ats jobs'],
+    },
+    {
         name: 'DAXRM',
         description:
             'DAXRM, The all-in-one CRM for digital marketers. Streamline SEO, PPC, and campaign management with real-time rank tracking and effortless drag-and-drop reporting.',
