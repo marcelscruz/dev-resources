@@ -900,6 +900,14 @@ export const resources: Resource[] = [
         keywords: ['SEO', 'content automation', 'blogging', 'traffic growth'],
     },
     {
+        name: 'SoundboardTap',
+        description:
+            'Browser-based Web Audio API sound effects studio with 376 procedural synth presets across 20 archetypes, zero external MP3 dependencies, and client-side 44.1kHz 16-bit WAV export for web apps and games.',
+        categories: ['Audio', 'Tooling'],
+        url: 'https://soundboardtap.com',
+        keywords: ['web audio', 'sound effects', 'wav export', 'synth', 'soundboard'],
+    },
+    {
         name: 'Soundstripe',
         description:
             "Every creator's one-stop shop for the best royalty free music, SFX, and stock video. Purchase a license for one file, or subscribe for unlimited access.",
