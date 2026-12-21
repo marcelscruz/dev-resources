@@ -183,6 +183,14 @@ export const resources: Resource[] = [
         url: 'https://searchatlas.com',
     },
     {
+        name: 'Seele AI',
+        description:
+            'Generate game code and assets from prompts, test the gameplay in a browser, and publish a web build.',
+        categories: ['AI', 'Code Generator'],
+        url: 'https://www.seeles.ai/',
+        keywords: ['game development', 'three.js', 'game assets'],
+    },
+    {
         name: 'seenode',
         description: 'Developer cloud for full-stack apps',
         categories: ['Hosting', 'Cloud Computing', 'Tooling'],
