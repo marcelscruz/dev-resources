@@ -283,6 +283,14 @@ export const resources: Resource[] = [
         url: 'https://www.wix.com/',
     },
     {
+        name: 'WoofAPI',
+        description:
+            'Unified OpenAI-compatible AI API gateway routing GPT, Claude, Gemini, and DeepSeek behind one key with quota-capped sub-keys and pay-as-you-go billing from $1.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://woofapi.com/',
+        keywords: ['ai api gateway', 'openai compatible api', 'llm routing', 'quota-capped api keys', 'multi-model api'],
+    },
+    {
         name: 'WordCraftApp',
         description:
             'A free, open-source word processor for Windows, macOS, Linux, FreeBSD, and browsers with offline editing and DOCX support.',
