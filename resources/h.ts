@@ -229,6 +229,14 @@ export const resources: Resource[] = [
         url: 'https://www.hloom.com/',
     },
     {
+        name: 'HoloCubic App SDK',
+        description:
+            'Build apps for the HoloCubic ESP32-S3 display using Lua and LVGL, with a C ABI for native modules and examples for testing on the device.',
+        categories: ['Programming'],
+        url: 'https://clocteck.com/pages/holocubic-developers',
+        keywords: ['esp32-s3', 'lua', 'lvgl', 'embedded', 'c'],
+    },
+    {
         name: 'Hoppscotch',
         description: 'Helps you create requests faster, saving precious time on development.',
         categories: ['API Building'],
