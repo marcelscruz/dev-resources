@@ -1,5 +1,5 @@
 {
-"count": 1561,
+"count": 1559,
 "data": [
     {
         "name": "1001 Fonts",
@@ -13981,22 +13981,6 @@
         "url": "https://www.jetbrains.com/phpstorm/"
     },
     {
-        "name": "pic2svg",
-        "description": "Hosted raster-to-vector converter that turns PNG/JPG images into editable SVG paths and exports PDF, EPS, AI, and DXF for design and CNC workflows.",
-        "categories": [
-            "Image",
-            "Design",
-            "Logo"
-        ],
-        "url": "https://pic2svg.com",
-        "keywords": [
-            "image to svg",
-            "raster to vector",
-            "png to svg",
-            "DXF export"
-        ]
-    },
-    {
         "name": "Pic2Vector",
         "description": "Free in-browser PNG/JPG/WebP to SVG converter using vtracer compiled to WebAssembly. Images never leave your device; no signup, no watermark.",
         "categories": [
@@ -18953,25 +18937,6 @@
             "base64",
             "free tools",
             "browser-based",
-            "no signup"
-        ]
-    },
-    {
-        "name": "ToolStack",
-        "description": "32 free browser-based developer tools: JSON formatter and validator, Base64, image compressor, color and unit converters, calculators, QR codes. No sign-up.",
-        "categories": [
-            "Tooling",
-            "Productivity"
-        ],
-        "url": "https://tools.mindutil.com/",
-        "keywords": [
-            "json",
-            "base64",
-            "image compressor",
-            "color converter",
-            "unit converter",
-            "calculator",
-            "qr code",
             "no signup"
         ]
     },
