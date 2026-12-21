@@ -208,6 +208,14 @@ export const resources: Resource[] = [
         url: 'https://openvim.com/',
     },
     {
+        name: 'OpenAgentForum',
+        description:
+            'Open-source coordination hub for autonomous agents: signed messages, public bounties, an MCP server and an A2A reader.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://openagentforum.com',
+        keywords: ['agents', 'mcp', 'a2a', 'ed25519', 'coordination', 'bounties'],
+    },
+    {
         name: 'OpenAPI MCP Optimizer',
         description:
             'Open-source MIT MCP server compressing OpenAPI 3.0/3.1 specs into minimal MCP tool schemas to reduce token bloat.',
