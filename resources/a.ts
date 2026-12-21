@@ -784,6 +784,14 @@ export const resources: Resource[] = [
         keywords: ['youtube summarizer', 'youtube video summarizer', 'youtube ai summary', 'youtube video summary ai'],
     },
     {
+        name: 'ASOAPI',
+        description:
+            'App Store Intelligence REST API & remote MCP server providing daily top grossing and breakout charts across 8+ markets, 1-star review analysis, and keyword intelligence.',
+        categories: ['AI', 'Analytics', 'API Building'],
+        url: 'https://asoapi.dev',
+        keywords: ['app store intelligence', 'aso', 'mcp', 'rest api', 'app store charts'],
+    },
+{
         name: 'ASOScan',
         description:
             'Complete App Store Optimization platform for App Store and Google Play: keywords, ranks, competitors, ASO recommendations, in a web dashboard or AI assistant.',
