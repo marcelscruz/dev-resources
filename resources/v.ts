@@ -212,6 +212,14 @@ export const resources: Resource[] = [
         keywords: ['video face swap', 'photo face swap', 'ai video tools', 'ai image tools'],
     },
     {
+        name: 'VideoTranslator.org',
+        description:
+            'AI video subtitle translator and dubbing workbench for localizing product demos and docs up to 2 hours, plus browser-local FFmpeg.wasm and SRT/VTT tools.',
+        categories: ['AI', 'Video', 'Tooling'],
+        url: 'https://videotranslator.org',
+        keywords: ['video translation', 'srt translator', 'subtitles', 'ai dubbing', 'ffmpeg wasm', 'localization'],
+    },
+    {
         name: 'ViewJSON',
         description:
             'Free online JSON viewer that automatically detects and previews Base64-encoded images, audio, video, and PDFs inline. Also supports JSON formatting and file-to-Base64 conversion.',
