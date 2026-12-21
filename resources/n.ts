@@ -21,6 +21,14 @@ export const resources: Resource[] = [
         keywords: ['domain name', 'dev tools', 'AI', 'CLI'],
     },
     {
+        name: 'Nanhai Data Port',
+        description:
+            'One OpenAI-compatible key for live Chinese AI models: Wan video and image, Xing text. Contract, prepay, reconcile.',
+        categories: ['AI', 'API Building'],
+        url: 'https://aaronalphax.com',
+        keywords: ['chinese ai models', 'wan video api', 'token exchange', 'southeast asia'],
+    },
+    {
         name: 'Narrow AI',
         description:
             'Automated Prompt Engineering and Optimization platform that can autonomously write, monitor, and optimize prompts for any model',
