@@ -1,5 +1,5 @@
 {
-"count": 1555,
+"count": 1556,
 "data": [
     {
         "name": "1001 Fonts",
@@ -11977,6 +11977,23 @@
             "visual feedback",
             "web development tools",
             "website collaboration tools"
+        ]
+    },
+    {
+        "name": "MixAI",
+        "description": "Compare prices across routing groups and call DeepSeek, Qwen and Claude models through one OpenAI-compatible API.",
+        "categories": [
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://imixai.xyz",
+        "keywords": [
+            "llm",
+            "api gateway",
+            "openai",
+            "deepseek",
+            "qwen",
+            "claude"
         ]
     },
     {
