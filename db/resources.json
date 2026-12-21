@@ -1,5 +1,5 @@
 {
-"count": 1557,
+"count": 1558,
 "data": [
     {
         "name": "1001 Fonts",
@@ -19351,6 +19351,23 @@
             "social media data",
             "mcp",
             "webhooks"
+        ]
+    },
+    {
+        "name": "Type Palette",
+        "description": "Offline macOS command palette to save and reuse text snippets, templates, checklists and AI prompt text. Personal use is free.",
+        "categories": [
+            "Productivity"
+        ],
+        "url": "https://www.typepalette.com/",
+        "keywords": [
+            "macOS",
+            "snippets",
+            "templates",
+            "productivity",
+            "offline",
+            "command palette",
+            "prompt library"
         ]
     },
     {
