@@ -784,6 +784,14 @@ export const resources: Resource[] = [
         keywords: ['twitter', 'x', 'twitter api', 'tweets', 'social media data', 'mcp', 'webhooks'],
     },
     {
+        name: 'Type Palette',
+        description:
+            'Offline macOS command palette to save and reuse text snippets, templates, checklists and AI prompt text. Personal use is free.',
+        categories: ['Productivity'],
+        url: 'https://www.typepalette.com/',
+        keywords: ['macOS', 'snippets', 'templates', 'productivity', 'offline', 'command palette', 'prompt library'],
+    },
+    {
         name: 'Type Think AI',
         description:
             'TypeThinkAI is the LLM Frontend to access hundreds of AI models. You can access Multiple AI Models all from one app.',
