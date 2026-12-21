@@ -540,6 +540,13 @@ export const resources: Resource[] = [
         keywords: ['vps', 'linux', 'api', 'usdc', 'usdt'],
     },
     {
+        name: 'TrabahoFit',
+        description: 'Free career quiz and job matching for call center and VA jobs in the Philippines',
+        categories: ['Job', 'Interview', 'Remote'],
+        url: 'https://www.trabahofit.com/',
+        keywords: ['career', 'career quiz', 'job matching', 'job search'],
+    },
+    {
         name: 'Trackee',
         description: 'SEO & AI visibility, in one API',
         categories: ['SEO', 'Marketing', 'Analytics'],
