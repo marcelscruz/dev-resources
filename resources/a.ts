@@ -43,6 +43,14 @@ export const resources: Resource[] = [
         keywords: ['analytics', 'ai crawlers', 'mcp', 'seo', 'revenue attribution'],
     },
     {
+        name: 'A7s Builder',
+        description:
+            'MIT open-source, agent-native full-stack product starter on TanStack Start and Cloudflare Workers, D1, and R2 with auth, payments, and 8-language i18n.',
+        categories: ['Template', 'AI', 'Open Source'],
+        url: 'https://github.com/A7s-AI/a7s-builder',
+        keywords: ['cloudflare workers', 'tanstack start', 'saas starter', 'open source', 'ai coding', 'mit'],
+    },
+    {
         name: 'aaask',
         description: 'aaask is the best way to collect feedback from your team on autopilot',
         categories: ['AI', 'Productivity'],
