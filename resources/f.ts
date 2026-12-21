@@ -127,6 +127,14 @@ export const resources: Resource[] = [
         keywords: ['boilerplate', 'LLM', 'finetuning', 'machine learning'],
     },
     {
+        name: 'FinHot',
+        description:
+            'Free China and global financial news API and keyless remote MCP server with OpenAPI v1 spec, ranked topics, briefings, and bilingual RSS feeds.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://finhot.wangdada8208.xyz/en',
+        keywords: ['mcp server', 'rest api', 'openapi', 'financial news', 'rss', 'ai agents'],
+    },
+    {
         name: 'Firebase',
         description:
             'Firebase is Google’s mobile platform that helps you quickly develop high-quality apps and grow your business.',
