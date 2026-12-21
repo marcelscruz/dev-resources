@@ -237,6 +237,22 @@ export const resources: Resource[] = [
         keywords: ['ai agents', 'coding agents', 'multi-agent', 'mcp', 'collaboration'],
     },
     {
+        name: 'Agnost AI',
+        description:
+            'Self-maintaining evals for AI agents in production: judges every conversation and OpenTelemetry trace, turns failures into eval datasets and runs evals in CI.',
+        categories: ['AI', 'Testing', 'Analytics'],
+        url: 'https://agnost.ai',
+        keywords: [
+            'ai agents',
+            'llm observability',
+            'agent monitoring',
+            'evals',
+            'llm as a judge',
+            'opentelemetry',
+            'mcp',
+        ],
+    },
+    {
         name: 'Ahrefs',
         description:
             "You don't have to be an SEO pro to rank higher and get more traffic. Join Ahrefs – we're a powerful but easy to learn SEO toolset with a passionate community.",
