@@ -191,6 +191,14 @@ export const resources: Resource[] = [
         keywords: ['code generator', 'ai', 'boilerplate', 'dev tool'],
     },
     {
+        name: 'Mario Radar',
+        description:
+            'Breach and flaw alerts for the services and packages your project uses, read and fixed by your coding agent. Plugin, MCP server and GitHub Action.',
+        categories: ['Security', 'Tooling', 'AI'],
+        url: 'https://marioradar.com',
+        keywords: ['vulnerabilities', 'breach alerts', 'dependencies', 'supply chain', 'mcp', 'claude code', 'github action'],
+    },
+    {
         name: 'Markdown Guide',
         description: 'A free and open-source reference guide that explains how to use Markdown.',
         categories: ['Cheatsheet'],
