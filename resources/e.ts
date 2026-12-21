@@ -256,6 +256,14 @@ export const resources: Resource[] = [
         keywords: ['cbam', 'eu', 'xml', 'taric', 'eori', 'mcp'],
     },
     {
+        name: 'EU CRA SBOM & ENISA MCP',
+        description:
+            'MIT-licensed Node.js MCP server linting EU CRA CycloneDX/SPDX SBOMs and computing Article 14 ENISA SRP 24h/72h/14d reporting deadlines.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-cra-sbom-enisa-mcp',
+        keywords: ['eu-cra', 'sbom', 'cyclonedx', 'spdx', 'enisa', 'mcp'],
+    },
+    {
         name: 'EU Data Act Portability MCP',
         description:
             'MIT-licensed Node.js MCP server linting EU Data Act (Jan 12, 2027) zero cloud-switching fees, OpenAPI bulk export pagination, open formats, and foreign keys.',
