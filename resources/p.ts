@@ -601,6 +601,24 @@ export const resources: Resource[] = [
         keywords: ['ai api security', 'ios api protection', 'secure ai integration', 'api key management'],
     },
     {
+        name: 'Proxy Workbench',
+        description:
+            'Open-source app, CLI and local API that checks HTTP/SOCKS proxies against your own site and serves the working ones on one rotating local port.',
+        categories: ['Scraping', 'Tooling', 'Open Source'],
+        url: 'https://github.com/DavidVoitenko/proxy-workbench',
+        keywords: [
+            'proxy',
+            'proxy checker',
+            'socks5',
+            'rotating proxy',
+            'web scraping',
+            'mcp',
+            'n8n',
+            'clash',
+            'sing-box',
+        ],
+    },
+    {
         name: 'proxy.monster',
         description:
             'Residential, ISP, datacenter and IPv6 proxies for scraping and testing, with a REST API and an MCP server to buy and manage them from code or AI agents.',
