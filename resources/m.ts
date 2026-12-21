@@ -435,6 +435,14 @@ export const resources: Resource[] = [
         keywords: ['design tool', 'visual feedback', 'web development tools', 'website collaboration tools'],
     },
     {
+        name: 'MITNC.site',
+        description:
+            'Free browser-based MITNC-1.0 (MIT + No Claude) license generator for GitHub projects. Copy or download a LICENSE file without signup.',
+        categories: ['Legal', 'Code Generator', 'Tooling'],
+        url: 'https://mitnc.site',
+        keywords: ['license', 'mit', 'mitnc', 'license generator', 'github', 'no claude'],
+    },
+    {
         name: 'MixAI',
         description:
             'Compare prices across routing groups and call DeepSeek, Qwen and Claude models through one OpenAI-compatible API.',
