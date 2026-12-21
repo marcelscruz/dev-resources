@@ -368,6 +368,14 @@ export const resources: Resource[] = [
         keywords: ['chrome', 'chromium', 'chrome urls', 'chrome flags', 'net-internals', 'debugging'],
     },
     {
+        name: 'CineShot Studio',
+        description:
+            'Open-source Screen Studio alternative for Windows and browser with damped spring auto-zoom, local motion-activity zoom scanning for OBS/MP4 clips, timeline audio waveforms, and zero-upload WebCodecs H.264 MP4/GIF export.',
+        categories: ['Video', 'Screenshot', 'Open Source'],
+        url: 'https://jungal.live/',
+        keywords: ['screen recorder', 'product demo', 'webcodecs', 'mp4', 'gif', 'auto zoom', 'windows'],
+    },
+    {
         name: 'Circum Icons',
         description: 'Consistent open source icons as SVG for React, Vue and Svelte.',
         categories: ['Icon'],
