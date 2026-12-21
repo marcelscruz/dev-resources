@@ -1,5 +1,5 @@
 {
-"count": 1559,
+"count": 1560,
 "data": [
     {
         "name": "1001 Fonts",
@@ -16260,6 +16260,20 @@
             "Marketing"
         ],
         "url": "https://searchatlas.com"
+    },
+    {
+        "name": "Seele AI",
+        "description": "Generate game code and assets from prompts, test the gameplay in a browser, and publish a web build.",
+        "categories": [
+            "AI",
+            "Code Generator"
+        ],
+        "url": "https://www.seeles.ai/",
+        "keywords": [
+            "game development",
+            "three.js",
+            "game assets"
+        ]
     },
     {
         "name": "seenode",
