@@ -118,6 +118,14 @@ export const resources: Resource[] = [
         url: 'https://getcssscan.com/css-buttons-examples',
     },
     {
+        name: 'beBee Jobs & Salaries',
+        description:
+            'Free read-only remote MCP server, OpenAPI 3.1 & CC BY 4.0 datasets for salaries, purchasing power, skill premiums, jobs and pros in 99 countries.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://bebee.com/ai-apps',
+        keywords: ['mcp', 'openapi', 'jobs', 'salaries', 'open-data', 'ai'],
+    },
+    {
         name: 'Behance',
         description: "Behance is the world's largest creative network for showcasing and discovering creative work.",
         categories: ['UI', 'Inspiration'],
