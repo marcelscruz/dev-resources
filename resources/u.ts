@@ -224,6 +224,14 @@ export const resources: Resource[] = [
         keywords: ['url opener', 'open multiple urls', 'multiple url opener', 'link opener'],
     },
     {
+        name: 'US Compliance Validator MCP',
+        description:
+            'Zero-PII MIT Node.js MCP server validating US IFTA 58-jurisdiction fuel tax, OSHA 29 CFR 1904 ITA CSV, and SSA EFW2 fixed-width layouts.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/us-compliance-validator-mcp',
+        keywords: ['ifta', 'osha', 'ssa', 'efw2', 'compliance', 'mcp'],
+    },
+    {
         name: 'Use The Keyboard',
         description: 'A collection of keyboard shortcuts for Mac apps, Windows programs, and a variety of websites.',
         categories: ['Productivity'],
