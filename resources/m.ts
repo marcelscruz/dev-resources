@@ -435,6 +435,14 @@ export const resources: Resource[] = [
         keywords: ['design tool', 'visual feedback', 'web development tools', 'website collaboration tools'],
     },
     {
+        name: 'MixAI',
+        description:
+            'Compare prices across routing groups and call DeepSeek, Qwen and Claude models through one OpenAI-compatible API.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://imixai.xyz',
+        keywords: ['llm', 'api gateway', 'openai', 'deepseek', 'qwen', 'claude'],
+    },
+    {
         name: 'Mkdirs',
         description: 'Launch profitable directory website in minutes',
         categories: ['Tooling', 'Code Generator', 'Productivity'],
