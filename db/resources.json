@@ -1,5 +1,5 @@
 {
-"count": 1561,
+"count": 1562,
 "data": [
     {
         "name": "1001 Fonts",
@@ -17857,6 +17857,24 @@
             "content optimization",
             "copywriting",
             "article generator"
+        ]
+    },
+    {
+        "name": "Studid",
+        "description": "Verify students and university staff through their own university login (SAML, eduGAIN). Two REST calls, free, no account. Better Auth plugin available.",
+        "categories": [
+            "Authentication"
+        ],
+        "url": "https://studid.io",
+        "keywords": [
+            "student verification",
+            "saml",
+            "sso",
+            "edugain",
+            "university login",
+            "better-auth",
+            "auth",
+            "api"
         ]
     },
     {
