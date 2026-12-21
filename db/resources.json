@@ -1,5 +1,5 @@
 {
-"count": 1554,
+"count": 1555,
 "data": [
     {
         "name": "1001 Fonts",
@@ -594,6 +594,25 @@
             "multi-agent",
             "mcp",
             "collaboration"
+        ]
+    },
+    {
+        "name": "Agnost AI",
+        "description": "Self-maintaining evals for AI agents in production: judges every conversation and OpenTelemetry trace, turns failures into eval datasets and runs evals in CI.",
+        "categories": [
+            "AI",
+            "Testing",
+            "Analytics"
+        ],
+        "url": "https://agnost.ai",
+        "keywords": [
+            "ai agents",
+            "llm observability",
+            "agent monitoring",
+            "evals",
+            "llm as a judge",
+            "opentelemetry",
+            "mcp"
         ]
     },
     {
