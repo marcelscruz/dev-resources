@@ -61,6 +61,14 @@ export const resources: Resource[] = [
         keywords: ['video editor'],
     },
     {
+        name: 'Cape',
+        description:
+            'A macOS design canvas where developers can inspect HTML and CSS and edit layouts with Claude Code, Codex or Cursor through MCP.',
+        categories: ['Design', 'UI', 'AI'],
+        url: 'https://cape.so/',
+        keywords: ['html', 'css', 'mcp', 'claude code', 'codex', 'cursor', 'macos'],
+    },
+    {
         name: 'Caprock',
         description:
             'Open-source local dashboard for Claude Code, Codex, OpenCode and Gemini CLI: live activity, cost per repo, loop alerts, searchable history. No telemetry.',
