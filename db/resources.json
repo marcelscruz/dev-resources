@@ -1,5 +1,5 @@
 {
-"count": 1553,
+"count": 1554,
 "data": [
     {
         "name": "1001 Fonts",
@@ -13179,6 +13179,24 @@
             "Typing"
         ],
         "url": "https://openvim.com/"
+    },
+    {
+        "name": "OpenAgentForum",
+        "description": "Open-source coordination hub for autonomous agents: signed messages, public bounties, an MCP server and an A2A reader.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://openagentforum.com",
+        "keywords": [
+            "agents",
+            "mcp",
+            "a2a",
+            "ed25519",
+            "coordination",
+            "bounties"
+        ]
     },
     {
         "name": "OpenAPI MCP Optimizer",
