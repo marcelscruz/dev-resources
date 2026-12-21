@@ -288,7 +288,13 @@ export const resources: Resource[] = [
             'Unified OpenAI-compatible AI API gateway routing GPT, Claude, Gemini, and DeepSeek behind one key with quota-capped sub-keys and pay-as-you-go billing from $1.',
         categories: ['AI', 'API Building', 'Tooling'],
         url: 'https://woofapi.com/',
-        keywords: ['ai api gateway', 'openai compatible api', 'llm routing', 'quota-capped api keys', 'multi-model api'],
+        keywords: [
+            'ai api gateway',
+            'openai compatible api',
+            'llm routing',
+            'quota-capped api keys',
+            'multi-model api',
+        ],
     },
     {
         name: 'WordCraftApp',
