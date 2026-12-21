@@ -504,23 +504,6 @@ export const resources: Resource[] = [
         ],
     },
     {
-        name: 'ToolStack',
-        description:
-            '32 free browser-based developer tools: JSON formatter and validator, Base64, image compressor, color and unit converters, calculators, QR codes. No sign-up.',
-        categories: ['Tooling', 'Productivity'],
-        url: 'https://tools.mindutil.com/',
-        keywords: [
-            'json',
-            'base64',
-            'image compressor',
-            'color converter',
-            'unit converter',
-            'calculator',
-            'qr code',
-            'no signup',
-        ],
-    },
-    {
         name: 'TOOOLS.design',
         description: 'A growing archive of 1,500+ design resources, frequently updated for the community.',
         categories: ['Accessibility', 'Design', 'Blog'],
