@@ -1189,6 +1189,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Studid',
+        description:
+            'Verify students and university staff through their own university login (SAML, eduGAIN). Two REST calls, free, no account. Better Auth plugin available.',
+        categories: ['Authentication'],
+        url: 'https://studid.io',
+        keywords: ['student verification', 'saml', 'sso', 'edugain', 'university login', 'better-auth', 'auth', 'api'],
+    },
+    {
         name: 'StyleShout',
         description:
             'Browse our collection of premium-like high-quality free website templates. Beautifully handcrafted designs. The best free website templates you can download.',
