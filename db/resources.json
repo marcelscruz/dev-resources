@@ -1,5 +1,5 @@
 {
-"count": 1552,
+"count": 1553,
 "data": [
     {
         "name": "1001 Fonts",
@@ -3332,6 +3332,25 @@
             "chrome flags",
             "net-internals",
             "debugging"
+        ]
+    },
+    {
+        "name": "CineShot Studio",
+        "description": "Open-source Screen Studio alternative for Windows and browser with damped spring auto-zoom, local motion-activity zoom scanning for OBS/MP4 clips, timeline audio waveforms, and zero-upload WebCodecs H.264 MP4/GIF export.",
+        "categories": [
+            "Video",
+            "Screenshot",
+            "Open Source"
+        ],
+        "url": "https://jungal.live/",
+        "keywords": [
+            "screen recorder",
+            "product demo",
+            "webcodecs",
+            "mp4",
+            "gif",
+            "auto zoom",
+            "windows"
         ]
     },
     {
