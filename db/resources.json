@@ -1,5 +1,5 @@
 {
-"count": 1562,
+"count": 1564,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5034,6 +5034,26 @@
             "artificial intelligence",
             "code review",
             "ai code reviewer"
+        ]
+    },
+    {
+        "name": "Cublet",
+        "description": "Open-source (MIT) macOS disk space analyzer and cleaner built with Rust for Xcode, Docker, and AI tool caches, with a built-in local MCP server for coding agents.",
+        "categories": [
+            "Tooling",
+            "Storage",
+            "Open Source"
+        ],
+        "url": "https://cublet.cc",
+        "keywords": [
+            "macos",
+            "disk cleaner",
+            "storage",
+            "rust",
+            "mcp server",
+            "developer tools",
+            "xcode",
+            "docker"
         ]
     },
     {
@@ -12263,6 +12283,25 @@
             "cloud",
             "proxy",
             "docker"
+        ]
+    },
+    {
+        "name": "Mova UI",
+        "description": "Open-source (MIT) library of 220+ interactive React motion components, View Transitions, Liquid Glass controls, an offline CLI, and a coding-agent skill.",
+        "categories": [
+            "UI",
+            "Animation",
+            "Library"
+        ],
+        "url": "https://mova-ui.com",
+        "keywords": [
+            "react",
+            "motion",
+            "animation",
+            "components",
+            "ui library",
+            "view transitions",
+            "tailwind"
         ]
     },
     {
