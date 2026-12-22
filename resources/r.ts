@@ -65,6 +65,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'ai agents', 'ai automation', 'ai software', 'ai tools'],
     },
     {
+        name: 'Raphael AI',
+        description:
+            'Browser-based AI image and video studio for hero graphics, transparent PNGs, SVG assets, and prompt photo editing with no login to start.',
+        categories: ['AI', 'Image', 'Video'],
+        url: 'https://raphael.app',
+        keywords: ['ai', 'image generator', 'video generator', 'svg', 'photo editor'],
+    },
+    {
         name: 'RapidAPI',
         description:
             'Use RapidAPI to Find, Connect, & Share 1000s of APIs using our Multi-cloud platform. Improve Developer Experience with API Design, Testing, Monitoring, & More!',
