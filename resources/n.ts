@@ -268,6 +268,14 @@ export const resources: Resource[] = [
         keywords: ['vps', 'cloud servers', 'gpu', 'hourly billing', 'api', 'terraform'],
     },
     {
+        name: 'NodeHelix',
+        description:
+            'OpenAI-compatible API for DeepSeek, GLM and Seed chat models, image and video generation, plus cloud servers and an MCP server. Prepaid, pay per use.',
+        categories: ['AI', 'API Building', 'Cloud Computing'],
+        url: 'https://nodehelix.io',
+        keywords: ['llm', 'ai gateway', 'openai compatible', 'deepseek', 'video generation', 'mcp', 'vps'],
+    },
+    {
         name: 'Nomad List',
         description: 'Best places to live for a digital nomad',
         categories: ['Job', 'Job', 'Remote'],
