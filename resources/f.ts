@@ -195,6 +195,13 @@ export const resources: Resource[] = [
         url: 'https://www.fiverr.com/',
     },
     {
+        name: 'FlashIP',
+        description: 'Global proxy network with 90M+ dedicated IPs across 195+ countries for scraping, QA and data workflows.',
+        categories: ['Scraping', 'Testing', 'Security'],
+        url: 'https://www.flaship.com/',
+        keywords: ['proxy', 'proxies', 'residential proxy', 'static ip', 'mobile proxy', 'scraping', 'qa testing'],
+    },
+    {
         name: 'Flaticon',
         description: 'Download all icons in SVG, PSD, PNG, EPS format or as webfonts.',
         categories: ['Icon'],
