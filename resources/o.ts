@@ -216,6 +216,14 @@ export const resources: Resource[] = [
         keywords: ['agents', 'mcp', 'a2a', 'ed25519', 'coordination', 'bounties'],
     },
     {
+        name: 'OpenAPI MCP Minifier IDE',
+        description:
+            'Zero-telemetry VS Code and Open VSX extension minifying bloated OpenAPI 3.x and MCP tool manifests inline to cut coding-agent context token overhead.',
+        categories: ['API Building', 'AI', 'Tooling'],
+        url: 'https://github.com/xiaomo945/openapi-mcp-minifier-ide',
+        keywords: ['vscode', 'open-vsx', 'openapi', 'mcp', 'token-optimization', 'open source'],
+    },
+    {
         name: 'OpenAPI MCP Optimizer',
         description:
             'Open-source MIT MCP server compressing OpenAPI 3.0/3.1 specs into minimal MCP tool schemas to reduce token bloat.',
