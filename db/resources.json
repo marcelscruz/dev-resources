@@ -1,5 +1,5 @@
 {
-"count": 1565,
+"count": 1568,
 "data": [
     {
         "name": "1001 Fonts",
@@ -858,6 +858,24 @@
             "ai one pager generator",
             "create one pager",
             "one pager template"
+        ]
+    },
+    {
+        "name": "AI Slopsquat & OSV License Guard MCP",
+        "description": "MIT-licensed local stdio & hosted Streamable-HTTP MCP server blocking AI-hallucinated npm/PyPI packages, OSV.dev CVEs, and GPL/AGPL conflicts in CI/CD.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp",
+        "keywords": [
+            "slopsquatting",
+            "osv",
+            "cve",
+            "license",
+            "mcp",
+            "security"
         ]
     },
     {
@@ -6548,6 +6566,24 @@
             "mcp",
             "hosted agents",
             "multimodal"
+        ]
+    },
+    {
+        "name": "Emuly",
+        "description": "Free, open source Android emulator in the cloud for AI coding agents. It runs in your own GitHub Codespaces, with a CLI, an API and browser access.",
+        "categories": [
+            "Testing",
+            "AI",
+            "Open Source"
+        ],
+        "url": "https://emuly.xyz",
+        "keywords": [
+            "android",
+            "android emulator",
+            "mobile testing",
+            "ai agents",
+            "github codespaces",
+            "cli"
         ]
     },
     {
@@ -21339,6 +21375,22 @@
             "google play",
             "localization",
             "batch export"
+        ]
+    },
+    {
+        "name": "XXF Tools",
+        "description": "Compare JSON responses, format large IDs without rounding, generate TypeScript interfaces and convert Java properties to YAML in the browser.",
+        "categories": [
+            "Tooling",
+            "Code Generator"
+        ],
+        "url": "https://xxf.app/",
+        "keywords": [
+            "json",
+            "diff",
+            "typescript",
+            "yaml",
+            "api debugging"
         ]
     },
     {
