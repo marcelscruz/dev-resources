@@ -1572,6 +1572,14 @@ export const resources: Resource[] = [
         keywords: ['dev tools', 'developer tools', 'artificial intelligence', 'code review', 'ai code reviewer'],
     },
     {
+        name: 'Cublet',
+        description:
+            'Open-source (MIT) macOS disk space analyzer and cleaner built with Rust for Xcode, Docker, and AI tool caches, with a built-in local MCP server for coding agents.',
+        categories: ['Tooling', 'Storage', 'Open Source'],
+        url: 'https://cublet.cc',
+        keywords: ['macos', 'disk cleaner', 'storage', 'rust', 'mcp server', 'developer tools', 'xcode', 'docker'],
+    },
+    {
         name: 'CueCheck',
         description:
             'Free browser-based SRT and WebVTT subtitle QC checker for developers and accessibility teams. Audits reading speed (CPS/WPM), line length, duration, frame gaps, and overlaps against Netflix, BBC, and DCMP specs with zero file uploads.',
