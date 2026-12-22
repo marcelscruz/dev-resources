@@ -232,6 +232,25 @@ export const resources: Resource[] = [
         url: 'https://phphub.net/',
     },
     {
+        name: 'PHPRunner',
+        description:
+            'Build database-driven PHP web apps with forms, search, dashboards, reports and user permissions. Design visually and deploy on your own infrastructure.',
+        categories: ['Code Generator'],
+        url: 'https://xlinesoft.com/',
+        keywords: [
+            'PHP',
+            'low-code',
+            'database',
+            'web application builder',
+            'code generator',
+            'forms',
+            'reports',
+            'dashboards',
+            'user permissions',
+            'self-hosted',
+        ],
+    },
+    {
         name: 'PhpStorm',
         description:
             'PhpStorm is a perfect PHP IDE for working with Symfony, Laravel, Drupal, WordPress, Laminas, Magento, Joomla!, CakePHP, Yii, and other frameworks.',
