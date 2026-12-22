@@ -365,6 +365,14 @@ export const resources: Resource[] = [
         keywords: ['one pager generator', 'ai one pager generator', 'create one pager', 'one pager template'],
     },
     {
+        name: 'AI Slopsquat & OSV License Guard MCP',
+        description:
+            'MIT-licensed local stdio & hosted Streamable-HTTP MCP server blocking AI-hallucinated npm/PyPI packages, OSV.dev CVEs, and GPL/AGPL conflicts in CI/CD.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp',
+        keywords: ['slopsquatting', 'osv', 'cve', 'license', 'mcp', 'security'],
+    },
+    {
         name: 'AI Website Prompt Generator',
         description:
             'AI Website Prompt Generator is an all-in-one AI platform that helps designers, developers, agencies, and businesses create  professional, SEO-friendly  websites',
