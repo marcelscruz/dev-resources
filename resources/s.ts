@@ -767,6 +767,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Slopsquat CI/CD Guard',
+        description:
+            'Zero-telemetry VS Code and Open VSX extension blocking AI-hallucinated npm/PyPI packages, OSV CVEs, and GitHub Actions injection risks.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/slopsquat-cicd-guard',
+        keywords: ['vscode', 'open-vsx', 'slopsquatting', 'osv', 'github-actions', 'security'],
+    },
+    {
         name: 'Slow & Steady',
         description:
             "Join us as we share what it's like to build and launch a bootstrapped startup while working for yourself full-time. Benedikt is working on Userlist with two other co-founders and Brian is running solo on a product to combat loneliness on remote teams.",
