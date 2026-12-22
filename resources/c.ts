@@ -451,14 +451,6 @@ export const resources: Resource[] = [
         ],
     },
     {
-        name: 'Clearbit',
-        description:
-            "Easily embed any company's logo in your project with this simple & free API. Quickly lookup company logos using their domain. It's as easy as typing in a URL.",
-        categories: ['Logo'],
-        url: 'https://clearbit.com/logo',
-        keywords: ['company logos'],
-    },
-    {
         name: 'Clerk',
         description: 'Drop-in React components for authentication and authorization.',
         categories: ['Authentication', 'Library', 'Programming'],
