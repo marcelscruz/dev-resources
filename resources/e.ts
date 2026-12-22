@@ -204,6 +204,14 @@ export const resources: Resource[] = [
         keywords: ['ai api', 'model hosting', 'openai-compatible', 'gpu cloud', 'mcp', 'hosted agents', 'multimodal'],
     },
     {
+        name: 'Emuly',
+        description:
+            'Free, open source Android emulator in the cloud for AI coding agents. It runs in your own GitHub Codespaces, with a CLI, an API and browser access.',
+        categories: ['Testing', 'AI', 'Open Source'],
+        url: 'https://emuly.xyz',
+        keywords: ['android', 'android emulator', 'mobile testing', 'ai agents', 'github codespaces', 'cli'],
+    },
+    {
         name: 'Encore',
         description:
             'The end-to-end backend development platform that automatically provisions all your cloud infrastructure, based on your business logic.',
