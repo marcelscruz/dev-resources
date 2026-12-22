@@ -216,6 +216,14 @@ export const resources: Resource[] = [
         url: 'https://www.realtimecolors.com',
     },
     {
+        name: 'RealUptime',
+        description:
+            'Uptime monitoring, server monitoring, status pages and error tracking on one plan. Free for 10 monitors.',
+        categories: ['Tooling'],
+        url: 'https://realuptime.io',
+        keywords: ['uptime', 'monitoring', 'status page', 'error tracking', 'heartbeat', 'mcp'],
+    },
+    {
         name: 'Recurse ML',
         description: 'Find bugs in AI Generated Code',
         categories: ['Testing', 'AI', 'Tooling'],
