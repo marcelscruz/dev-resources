@@ -214,6 +214,14 @@ export const resources: Resource[] = [
         keywords: ['email testing', 'sandbox', 'smtp', 'transactional email'],
     },
     {
+        name: 'InboxShield',
+        description:
+            'Zero-signup email deliverability & DNS auth workbench and MIT CLI. Audits recursive SPF 10-lookup trees (with online SPF flattener), 24 DKIM selectors, RFC 7489 DMARC policies, MTA-STS, TLS-RPT, DANE, BIMI, and 5 DNSBL blacklists.',
+        categories: ['Email', 'Security', 'Tooling'],
+        url: 'https://shipbastion.com/?mode=email',
+        keywords: ['email deliverability', 'spf flattener', 'dmarc', 'dkim', 'mta-sts', 'bimi', 'dnsbl'],
+    },
+    {
         name: 'inboxsink',
         description:
             'Disposable email inboxes for end-to-end tests. A wait endpoint blocks until the email arrives and returns the verification code or confirmation link already extracted.',
