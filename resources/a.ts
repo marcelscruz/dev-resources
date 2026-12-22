@@ -358,6 +358,14 @@ export const resources: Resource[] = [
         keywords: ['Software Jobs', 'Legal Jobs', 'Remote AI Jobs', 'Legal Jobs'],
     },
     {
+        name: 'AI K-Stock Data',
+        description:
+            'Free public JSON/CSV datasets and a 12-tool remote MCP server for 2,773 South Korean listed stocks (KOSPI, KOSDAQ, KONEX) built on FSC settled prices and DART filings. No API key required.',
+        categories: ['API Building', 'AI', 'Open Source'],
+        url: 'https://aikstockdata.com',
+        keywords: ['korea stock data', 'mcp', 'dart filings', 'public api', 'open data'],
+    },
+    {
         name: 'AI One Pager Generator',
         description: 'AI-powered one-pager designs, fast and effortless.',
         categories: ['Marketing', 'Design', 'AI'],
