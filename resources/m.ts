@@ -419,6 +419,14 @@ export const resources: Resource[] = [
         keywords: ['3d', 'glb', 'mcp', 'cc0', 'threejs', 'gamedev', 'ai'],
     },
     {
+        name: 'Mirabase',
+        description:
+            'Open-source context system for AI agents with versioned files, search, and cited memory compiled into one context pack per task over MCP, REST, and SDKs.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://mirabase.io',
+        keywords: ['context engineering', 'agent memory', 'mcp', 'rag', 'semantic search', 'self-hosted'],
+    },
+    {
         name: 'Mirage Cloud IA',
         description:
             'Mirage Cloud is an AI platform with 12 specialised agents that automate accounting, HR, finance and sales for French SMEs.',
