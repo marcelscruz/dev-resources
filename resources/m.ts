@@ -599,6 +599,14 @@ export const resources: Resource[] = [
         keywords: ['vps', 'vds', 'linux', 'hosting', 'cloud', 'proxy', 'docker'],
     },
     {
+        name: 'Mova UI',
+        description:
+            'Open-source (MIT) library of 220+ interactive React motion components, View Transitions, Liquid Glass controls, an offline CLI, and a coding-agent skill.',
+        categories: ['UI', 'Animation', 'Library'],
+        url: 'https://mova-ui.com',
+        keywords: ['react', 'motion', 'animation', 'components', 'ui library', 'view transitions', 'tailwind'],
+    },
+    {
         name: 'MoveKit',
         description:
             '588 looping 3D exercise animation videos, posters, and JSON metadata for fitness apps, with a keyless sample API, MCP server, and TypeScript SDK.',
