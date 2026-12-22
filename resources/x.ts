@@ -47,4 +47,12 @@ export const resources: Resource[] = [
         url: 'https://selfark.com/xshots',
         keywords: ['app store screenshots', 'google play', 'localization', 'batch export'],
     },
+    {
+        name: 'XXF Tools',
+        description:
+            'Compare JSON responses, format large IDs without rounding, generate TypeScript interfaces and convert Java properties to YAML in the browser.',
+        categories: ['Tooling', 'Code Generator'],
+        url: 'https://xxf.app/',
+        keywords: ['json', 'diff', 'typescript', 'yaml', 'api debugging'],
+    },
 ]
