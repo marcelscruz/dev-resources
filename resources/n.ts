@@ -21,6 +21,14 @@ export const resources: Resource[] = [
         keywords: ['domain name', 'dev tools', 'AI', 'CLI'],
     },
     {
+        name: 'NanoGPT',
+        description:
+            'OpenAI-compatible API for hundreds of text, image and video models, paid per request with no subscription; deposits in card, crypto or Nano (XNO).',
+        categories: ['AI', 'API Building'],
+        url: 'https://nano-gpt.com',
+        keywords: ['llm', 'openai compatible', 'pay per request', 'image generation', 'nano', 'xno'],
+    },
+    {
         name: 'Narrow AI',
         description:
             'Automated Prompt Engineering and Optimization platform that can autonomously write, monitor, and optimize prompts for any model',
