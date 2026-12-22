@@ -736,6 +736,14 @@ export const resources: Resource[] = [
         keywords: ['careers', 'development', 'jobs'],
     },
     {
+        name: 'CodeNomad',
+        description:
+            'Open-source Rust desktop, web, and mobile workspace for OpenCode with parallel agent sessions, Git worktrees, built-in web previews, and missions.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://github.com/NeuralNomadsAI/CodeNomad',
+        keywords: ['opencode', 'coding agent', 'rust', 'desktop', 'git worktrees', 'multi-agent'],
+    },
+    {
         name: 'CodePen',
         description:
             'An online code editor, learning environment, and community for front-end web development using HTML, CSS and JavaScript code snippets, projects, and web applications.',
