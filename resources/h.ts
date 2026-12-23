@@ -107,6 +107,14 @@ export const resources: Resource[] = [
         url: 'https://hatchful.shopify.com/',
     },
     {
+        name: 'Heaven',
+        description:
+            'Linux VM sandboxes for AI agents and CI jobs, with root, Docker, disk snapshots, and pause and resume. Billed per second.',
+        categories: ['Cloud Computing', 'AI', 'Testing'],
+        url: 'https://heaven.dev',
+        keywords: ['sandbox', 'virtual machine', 'ai agents', 'ci', 'mcp'],
+    },
+    {
         name: 'Hemingway App',
         description:
             'Hemingway App makes your writing bold and clear. The app highlights lengthy, complex sentences and common errors.',
