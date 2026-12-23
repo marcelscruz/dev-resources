@@ -275,6 +275,14 @@ export const resources: Resource[] = [
         keywords: ['image generator', 'image processing', 'productivity tool', 'content creation'],
     },
     {
+        name: 'Fluye por la Web',
+        description:
+            'Spanish curated directory of free browser utilities, open-source repos, and AI/agent tools for developers and builders.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://fluyeporlaweb.com',
+        keywords: ['directory', 'spanish', 'open source', 'ai tools', 'web utilities', 'ai agents'],
+    },
+    {
         name: 'flypod',
         description:
             'Put a website, Markdown doc or HTML file online at an HTTPS link with npx flypod, no signup. A small site is live in about a second; made for AI agents.',
