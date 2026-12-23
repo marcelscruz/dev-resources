@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'B2B E-Invoice & Compliance API SDK',
+        description:
+            'MIT Node.js, Python, and n8n SDK with OpenAPI 3.1 and Streamable-HTTP MCP specs for validating Peppol EN 16931 XML, EU CBAM, NACHA ACH, and Sec-GPC headers.',
+        categories: ['API Building', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/b2b-einvoice-compliance-api-sdk',
+        keywords: ['openapi', 'sdk', 'mcp', 'peppol', 'nacha-ach', 'n8n', 'open source'],
+    },
+    {
         name: 'Backlink Checker',
         description:
             "With the world's biggest index of live backlinks (over 15 trillion), Ahrefs Backlink Checker will show you the most complete backlink profile for any website.",
