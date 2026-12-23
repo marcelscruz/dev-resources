@@ -651,6 +651,23 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'FreeCompressJPG',
+        description:
+            'Compress images to an exact file size like 100KB, batch compress and resize, convert PNG, WebP and HEIC to JPG. Runs in the browser, nothing is uploaded.',
+        categories: ['Image'],
+        url: 'https://freecompressjpg.com',
+        keywords: [
+            'image compression',
+            'compress jpg',
+            'target file size',
+            'resize image',
+            'heic to jpg',
+            'webp to jpg',
+            'client-side',
+            'web performance',
+        ],
+    },
+    {
         name: 'FreeForDev',
         description: 'an Awesome List of Tools available for Free to Enhance your Productivity.',
         categories: ['Open Source'],
