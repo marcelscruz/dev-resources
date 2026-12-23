@@ -629,6 +629,25 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'FreeAPIList',
+        description:
+            'Open-source directory of 1,600+ free APIs. See whether you need a key and, when the provider says so, the free limit and commercial-use terms.',
+        categories: ['API Building', 'Open Source', 'Programming'],
+        url: 'https://freeapilist.dev',
+        keywords: [
+            'api',
+            'free',
+            'public api',
+            'rest',
+            'directory',
+            'rate limit',
+            'no api key',
+            'open data',
+            'json',
+            'mcp',
+        ],
+    },
+    {
         name: 'freeCodeCamp',
         description:
             'Learn to code at home. Build projects. Earn certifications. Since 2014, more than 40,000 freeCodeCamp.org graduates have gotten jobs at tech companies including Google, Apple, Amazon, and Microsoft.',
