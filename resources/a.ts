@@ -498,6 +498,14 @@ export const resources: Resource[] = [
         keywords: ['icons', 'svg icons', 'open source icons'],
     },
     {
+        name: 'AllAITools',
+        description:
+            'Source-verified AI tools directory for developers and builders with transparent pricing filters, alternative comparisons, and zero-login local stacks.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://allaitools.app/',
+        keywords: ['ai tools', 'directory', 'developer tools', 'ai alternatives', 'pricing'],
+    },
+    {
         name: 'ally.js',
         description:
             'JavaScript library to help modern web applications with accessibility concerns by making accessibility simpler.',
