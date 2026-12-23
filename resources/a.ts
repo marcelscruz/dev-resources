@@ -771,6 +771,14 @@ export const resources: Resource[] = [
         keywords: ['kubernetes'],
     },
     {
+        name: 'ArabyHost',
+        description:
+            'Web hosting and domains for Egypt and the Arab world: cPanel on LiteSpeed, SSH, Node.js and Python plans, a domain API and an MCP server for your AI assistant.',
+        categories: ['Hosting', 'Domain'],
+        url: 'https://arabyhost.com/en/',
+        keywords: ['web hosting', 'domains', 'cpanel', 'litespeed', 'nodejs', 'python', 'mcp', 'arabic', 'egypt'],
+    },
+    {
         name: 'Archcore',
         description: 'Git-native context engineering and spec-driven development for AI coding agents.',
         categories: ['AI', 'Tooling'],
