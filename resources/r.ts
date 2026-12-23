@@ -224,6 +224,14 @@ export const resources: Resource[] = [
         keywords: ['uptime', 'monitoring', 'status page', 'error tracking', 'heartbeat', 'mcp'],
     },
     {
+        name: 'Recupero Ariane',
+        description:
+            'Stateless multi-chain blockchain forensics API and Streamable HTTP MCP server for OFAC/EU/UKSL sanctions screening, phishing/ENS OSINT, bridge decoding, and STIX 2.1 export.',
+        categories: ['Blockchain', 'Security', 'Web3'],
+        url: 'https://recupero.io',
+        keywords: ['blockchain forensics', 'sanctions', 'mcp', 'osint', 'stix', 'api'],
+    },
+    {
         name: 'Recurse ML',
         description: 'Find bugs in AI Generated Code',
         categories: ['Testing', 'AI', 'Tooling'],
