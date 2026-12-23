@@ -176,6 +176,14 @@ export const resources: Resource[] = [
         keywords: ['json', 'formatter', 'validator', 'repair', 'diff', 'converter'],
     },
     {
+        name: 'BestMCPServers',
+        description:
+            'Open directory of 4,900+ Model Context Protocol (MCP) servers with copy-paste install configs for Claude, Cursor, VS Code, and other AI clients.',
+        categories: ['AI', 'Tooling', 'Open Source'],
+        url: 'https://bestmcpservers.ai',
+        keywords: ['mcp', 'model context protocol', 'ai agents', 'claude', 'cursor'],
+    },
+    {
         name: 'BestWebsiteTemplate.com',
         description:
             'Free library of 1,000+ hand-reviewed Webflow, Framer and Shopify website templates, each scored for design and build quality.',
