@@ -10,6 +10,14 @@ export const resources: Resource[] = [
         keywords: ['ai gateway', 'llm', 'self-hosted', 'rust', 'openai'],
     },
     {
+        name: 'KaomojiCopy',
+        description:
+            'Zero-cookie Unicode symbol, math/arrow/box-drawing character, invisible character, and kaomoji reference verified against UnicodeData.txt for UI copy, docs, and READMEs.',
+        categories: ['Design', 'Icon', 'Tooling'],
+        url: 'https://kaomojicopy.org/symbols',
+        keywords: ['unicode', 'symbols', 'invisible character', 'icons', 'copy paste'],
+    },
+    {
         name: 'KarmaLinks',
         description:
             'KarmaLinks is an AI powered backlink exchange platform. Users are able receive backlinks from others and must give backlinks in exchange.',
