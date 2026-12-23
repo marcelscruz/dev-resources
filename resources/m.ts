@@ -45,6 +45,14 @@ export const resources: Resource[] = [
         url: 'https://quizzes.madza.dev/',
     },
     {
+        name: 'Maestro Redirect Timing',
+        description:
+            'Inspect HTTP redirect chains in a local HAR file, check a latency budget, and find the hop that dropped a campaign parameter.',
+        categories: ['Performance', 'Testing', 'Open Source'],
+        url: 'https://maestrogtm.com/redirect-timing/',
+        keywords: ['http', 'redirects', 'har', 'utm', 'jmeter', 'k6'],
+    },
+    {
         name: 'Magic',
         description:
             'Bring your Web3 strategy to life with Magic. Passwordless Auth + NFT wallet onboarding (without seed phrase) for your customers.',
