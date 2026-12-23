@@ -110,8 +110,7 @@ export const resources: Resource[] = [
         name: 'Velocity',
         description: 'On-demand feedback for Figma prototypes',
         categories: ['UX', 'Prototyping', 'Testing'],
-        url:
-            'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
+        url: 'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
         keywords: ['feedback', 'figma', 'plugin', 'design review'],
     },
     {
@@ -187,6 +186,14 @@ export const resources: Resource[] = [
         categories: ['Security', 'Testing', 'Tooling'],
         url: 'https://shipbastion.com/',
         keywords: ['security', 'devsecops', 'supabase', 'nextjs', 'csp', 'vulnerability scanner'],
+    },
+    {
+        name: 'Vibeship Guard',
+        description:
+            'MIT-licensed local security scanner and VS Code extension checking AI-generated TypeScript, Supabase RLS policies, and hardcoded secrets offline.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/vibeship-guard-mcp',
+        keywords: ['security', 'typescript', 'supabase', 'rls', 'secret-scanning', 'open source'],
     },
     {
         name: 'VibeStack',
