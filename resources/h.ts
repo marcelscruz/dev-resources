@@ -229,6 +229,14 @@ export const resources: Resource[] = [
         url: 'https://www.hloom.com/',
     },
     {
+        name: 'Holosol',
+        description:
+            'Zero-signup 14-chain Solana and EVM JSON-RPC, WebSocket, gRPC, and hosted MCP gateway with real-time x402 v2 pay-per-call pricing.',
+        categories: ['API Building', 'Blockchain', 'Web3'],
+        url: 'https://holosol.xyz/',
+        keywords: ['rpc', 'solana', 'evm', 'json-rpc', 'x402', 'mcp', 'web3', 'blockchain'],
+    },
+    {
         name: 'Hoppscotch',
         description: 'Helps you create requests faster, saving precious time on development.',
         categories: ['API Building'],
