@@ -145,6 +145,14 @@ export const resources: Resource[] = [
         url: 'https://icones.netlify.app/',
     },
     {
+        name: 'iKawn Mirror SDK',
+        description:
+            'Browser, iOS and Android SDKs for adding live virtual try-on to apps and stores. An alternative to Decart and AnyWear.studio.',
+        categories: ['AI', 'Video', 'Image'],
+        url: 'https://platform.ikawn.com',
+        keywords: ['virtual try-on', 'sdk', 'javascript', 'swift', 'kotlin', 'react', 'ecommerce'],
+    },
+    {
         name: 'Illos',
         description:
             'Animated SVG illustrations for product sites in four themes, light and dark, 65 free. Skills and an MCP server let coding agents add them.',
