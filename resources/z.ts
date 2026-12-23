@@ -46,6 +46,14 @@ export const resources: Resource[] = [
         keywords: ['monitoring', 'uptime', 'ssl', 'dns', 'domain expiry', 'dmarc', 'spf', 'dkim', 'status page'],
     },
     {
+        name: 'ZPL Viewer',
+        description:
+            'Browser-based ZPL (Zebra Programming Language) viewer and renderer: preview thermal labels at 152-600 dpi and export PNG or PDF locally with zero uploads.',
+        categories: ['Tooling', 'Testing'],
+        url: 'https://zplviewer.app',
+        keywords: ['zpl', 'zebra', 'thermal labels', 'barcode', 'shipping labels', 'pdf', 'png'],
+    },
+    {
         name: 'Zumpo',
         description:
             'Build a social publishing queue, review messages and track delivery across connected accounts with TypeScript and Python SDKs.',
