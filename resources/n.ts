@@ -12,7 +12,14 @@ export const resources: Resource[] = [
         description: 'Register domain names at Namecheap. Buy cheap domain names and enjoy 24/7 support.',
         categories: ['Domain'],
         url: 'https://www.namecheap.com',
+    },    {
+                name: 'Nano Banana 3',
+                description: 'AI image editor for precise edits, editable layers, text in images, and up to 8K exports.',
+                categories: ['AI', 'Image', 'Design'],
+                url: 'https://nanobanana-3.io/',
+                keywords: ['ai image generator', 'ai photo editor', '8k ai images', 'transparent layers', 'text in images'],
     },
+    
     {
         name: 'Namekit',
         description: 'AI-powered domain search - find available, standard-price names instantly.',
