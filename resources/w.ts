@@ -276,6 +276,14 @@ export const resources: Resource[] = [
         keywords: ['website builder', 'tailwind css builder', 'drag and drop builder'],
     },
     {
+        name: 'WireGuard Manager',
+        description:
+            'Manage WireGuard servers and peers in one place: automatic IP allocation, encrypted key storage, .conf downloads and QR codes. Free for 1 server and 3 peers.',
+        categories: ['Tooling', 'Security', 'Cloud Computing'],
+        url: 'https://wg.vpnsmith.com/',
+        keywords: ['wireguard', 'vpn', 'devops', 'networking', 'peer management', 'qr code'],
+    },
+    {
         name: 'Wix',
         description:
             'Create a free website with Wix.com. Choose a stunning template and customize anything with the Wix website builder—no coding skills needed. Create yours today!',
