@@ -199,6 +199,14 @@ export const resources: Resource[] = [
         keywords: ['programming web development javascript react node.js'],
     },
     {
+        name: 'bf16.ai',
+        description:
+            '1M-context uncensored OpenAI-compatible LLM API (DeepSeek V4.1 Flash 1214 at $0.14/$0.55/1M); pay-per-token, prompts and completions not retained.',
+        categories: ['AI', 'API Building'],
+        url: 'https://bf16.ai',
+        keywords: ['llm', 'openai compatible', 'ai api', 'pay per token', 'deepseek', 'coding agents'],
+    },
+    {
         name: 'BigDevSoon',
         description: 'Build real-world projects with Figma designs and an AI copilot in a zero-config browser IDE.',
         categories: ['Code Challenge'],
