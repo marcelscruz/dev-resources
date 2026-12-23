@@ -419,6 +419,14 @@ export const resources: Resource[] = [
         url: 'https://thridy.com',
     },
     {
+        name: 'Tide',
+        description:
+            'Free Apple Silicon macOS desktop workspace for running Claude Code, Codex, and local CLI agents in isolated Git worktrees with split terminals, diff review, LAN/Tailscale pairing, and an optional E2E-encrypted mobile approval relay.',
+        categories: ['AI', 'Productivity', 'Terminal'],
+        url: 'https://us.wwccdd.site/',
+        keywords: ['claude code', 'codex', 'git worktree', 'macos', 'terminal', 'ai coding'],
+    },
+    {
         name: 'TinyPNG',
         description:
             'Make your website faster and save bandwidth. TinyPNG optimizes your PNG images by 50-80% while preserving full transparency!',
