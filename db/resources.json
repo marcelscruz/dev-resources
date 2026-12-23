@@ -1,5 +1,5 @@
 {
-"count": 1575,
+"count": 1579,
 "data": [
     {
         "name": "1001 Fonts",
@@ -13164,6 +13164,25 @@
         ]
     },
     {
+        "name": "og-meta-checker",
+        "description": "Zero-dependency Node.js CLI to audit Open Graph, Twitter/X, Discord, Slack, and WhatsApp link preview tags against 2026 platform specs in CI or locally.",
+        "categories": [
+            "SEO",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/meet9400-boop/og-meta-checker",
+        "keywords": [
+            "open graph",
+            "seo",
+            "meta tags",
+            "cli",
+            "nodejs",
+            "twitter card",
+            "open source"
+        ]
+    },
+    {
         "name": "Oh My Android",
         "description": "Free, open-source macOS control panel for the Android Emulator and phones: dark mode, font scale, RTL, TalkBack, Layout Inspector in dp, plus an MCP server.",
         "categories": [
@@ -13451,6 +13470,24 @@
             "ed25519",
             "coordination",
             "bounties"
+        ]
+    },
+    {
+        "name": "OpenAPI MCP Minifier IDE",
+        "description": "Zero-telemetry VS Code and Open VSX extension minifying bloated OpenAPI 3.x and MCP tool manifests inline to cut coding-agent context token overhead.",
+        "categories": [
+            "API Building",
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://github.com/xiaomo945/openapi-mcp-minifier-ide",
+        "keywords": [
+            "vscode",
+            "open-vsx",
+            "openapi",
+            "mcp",
+            "token-optimization",
+            "open source"
         ]
     },
     {
@@ -19079,6 +19116,24 @@
         "url": "https://thridy.com"
     },
     {
+        "name": "Tide",
+        "description": "Free Apple Silicon macOS desktop workspace for running Claude Code, Codex, and local CLI agents in isolated Git worktrees with split terminals, diff review, LAN/Tailscale pairing, and an optional E2E-encrypted mobile approval relay.",
+        "categories": [
+            "AI",
+            "Productivity",
+            "Terminal"
+        ],
+        "url": "https://us.wwccdd.site/",
+        "keywords": [
+            "claude code",
+            "codex",
+            "git worktree",
+            "macos",
+            "terminal",
+            "ai coding"
+        ]
+    },
+    {
         "name": "TinyPNG",
         "description": "Make your website faster and save bandwidth. TinyPNG optimizes your PNG images by 50-80% while preserving full transparency!",
         "categories": [
@@ -20540,6 +20595,24 @@
             "nextjs",
             "csp",
             "vulnerability scanner"
+        ]
+    },
+    {
+        "name": "Vibeship Guard",
+        "description": "MIT-licensed local security scanner and VS Code extension checking AI-generated TypeScript, Supabase RLS policies, and hardcoded secrets offline.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/vibeship-guard-mcp",
+        "keywords": [
+            "security",
+            "typescript",
+            "supabase",
+            "rls",
+            "secret-scanning",
+            "open source"
         ]
     },
     {
