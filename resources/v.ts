@@ -189,6 +189,14 @@ export const resources: Resource[] = [
         keywords: ['security', 'devsecops', 'supabase', 'nextjs', 'csp', 'vulnerability scanner'],
     },
     {
+        name: 'Vibeship Guard',
+        description:
+            'MIT-licensed local security scanner and VS Code extension checking AI-generated TypeScript, Supabase RLS policies, and hardcoded secrets offline.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/vibeship-guard-mcp',
+        keywords: ['security', 'typescript', 'supabase', 'rls', 'secret-scanning', 'open source'],
+    },
+    {
         name: 'VibeStack',
         description: 'Curated directory of AI, design, and development products and tools.',
         categories: ['Tooling', 'AI', 'Design'],
