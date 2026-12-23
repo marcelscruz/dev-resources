@@ -280,6 +280,13 @@ export const resources: Resource[] = [
         keywords: ['bitcoin', 'blockchain', 'cryptocurrency', 'decentralized finance (defi)'],
     },
     {
+        name: 'Bklit UI',
+        description: 'Open-source (MIT) animated chart components for React, installed as source with the shadcn CLI.',
+        categories: ['UI', 'Library', 'Open Source'],
+        url: 'https://bklit.com',
+        keywords: ['react', 'charts', 'data visualization', 'shadcn', 'tailwind'],
+    },
+    {
         name: 'Black Illustrations',
         description:
             'Black illustrations is a series of FREE digital designs of black people for your next online project. Free for commercial and personal use.',
