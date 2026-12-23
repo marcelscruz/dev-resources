@@ -57,6 +57,14 @@ export const resources: Resource[] = [
         keywords: ['coding agents', 'agent orchestration', 'project management', 'self-hosted', 'open source'],
     },
     {
+        name: 'Taskade',
+        description:
+            'AI app builder and workspace for projects, agents and automations. Taskade Genesis builds a running app from one prompt. REST API and MCP server.',
+        categories: ['AI', 'Website Builder', 'Productivity'],
+        url: 'https://www.taskade.com',
+        keywords: ['ai app builder', 'ai agents', 'automation', 'project management', 'mcp server', 'rest api'],
+    },
+    {
         name: 'Tatask',
         description:
             'Break down your biggest goals into actionable tasks. Tatask is the zen productivity app from the future.',
