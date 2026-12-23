@@ -647,6 +647,14 @@ export const resources: Resource[] = [
         keywords: ['javascript', 'typescript', 'playground', 'node', 'repl', 'sandbox', 'development'],
     },
     {
+        name: 'Runcrate',
+        description:
+            'On-demand AI cloud for renting GPU instances with per-second billing, zero egress fees, persistent volumes, a CLI, Terraform provider, and MCP server.',
+        categories: ['Cloud Computing', 'AI'],
+        url: 'https://www.runcrate.ai',
+        keywords: ['gpu', 'ai cloud', 'machine learning', 'cuda', 'inference', 'training', 'cli', 'terraform', 'mcp'],
+    },
+    {
         name: 'Rupert AI',
         description:
             'Rupert AI envisions a world where marketing is not just about reaching audiences but engaging them in the most personalized and effective way.',
