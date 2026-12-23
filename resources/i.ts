@@ -145,7 +145,6 @@ export const resources: Resource[] = [
         url: 'https://icones.netlify.app/',
     },
     {
-    {
         name: 'iKawn Mirror SDK',
         description:
             'Browser, iOS and Android SDKs for adding live virtual try-on to apps and stores. An alternative to Decart and AnyWear.studio.',
