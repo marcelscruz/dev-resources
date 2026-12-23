@@ -1,5 +1,5 @@
 {
-"count": 1579,
+"count": 1583,
 "data": [
     {
         "name": "1001 Fonts",
@@ -1535,6 +1535,26 @@
         ]
     },
     {
+        "name": "ArabyHost",
+        "description": "Web hosting and domains for Egypt and the Arab world: cPanel on LiteSpeed, SSH, Node.js and Python plans, a domain API and an MCP server for your AI assistant.",
+        "categories": [
+            "Hosting",
+            "Domain"
+        ],
+        "url": "https://arabyhost.com/en/",
+        "keywords": [
+            "web hosting",
+            "domains",
+            "cpanel",
+            "litespeed",
+            "nodejs",
+            "python",
+            "mcp",
+            "arabic",
+            "egypt"
+        ]
+    },
+    {
         "name": "Archcore",
         "description": "Git-native context engineering and spec-driven development for AI coding agents.",
         "categories": [
@@ -2295,6 +2315,23 @@
             "blockchain",
             "cryptocurrency",
             "decentralized finance (defi)"
+        ]
+    },
+    {
+        "name": "Bklit UI",
+        "description": "Open-source (MIT) animated chart components for React, installed as source with the shadcn CLI.",
+        "categories": [
+            "UI",
+            "Library",
+            "Open Source"
+        ],
+        "url": "https://bklit.com",
+        "keywords": [
+            "react",
+            "charts",
+            "data visualization",
+            "shadcn",
+            "tailwind"
         ]
     },
     {
@@ -9608,6 +9645,25 @@
             "Icon"
         ],
         "url": "https://icones.netlify.app/"
+    },
+    {
+        "name": "iKawn Mirror SDK",
+        "description": "Browser, iOS and Android SDKs for adding live virtual try-on to apps and stores. An alternative to Decart and AnyWear.studio.",
+        "categories": [
+            "AI",
+            "Video",
+            "Image"
+        ],
+        "url": "https://platform.ikawn.com",
+        "keywords": [
+            "virtual try-on",
+            "sdk",
+            "javascript",
+            "swift",
+            "kotlin",
+            "react",
+            "ecommerce"
+        ]
     },
     {
         "name": "Illos",
@@ -18509,6 +18565,24 @@
             "project management",
             "self-hosted",
             "open source"
+        ]
+    },
+    {
+        "name": "Taskade",
+        "description": "AI app builder and workspace for projects, agents and automations. Taskade Genesis builds a running app from one prompt. REST API and MCP server.",
+        "categories": [
+            "AI",
+            "Website Builder",
+            "Productivity"
+        ],
+        "url": "https://www.taskade.com",
+        "keywords": [
+            "ai app builder",
+            "ai agents",
+            "automation",
+            "project management",
+            "mcp server",
+            "rest api"
         ]
     },
     {
