@@ -45,6 +45,14 @@ export const resources: Resource[] = [
         url: 'https://quizzes.madza.dev/',
     },
     {
+        name: 'Magent',
+        description:
+            '842 cited clinical calculators and ICD-10-CM, RxNorm & LOINC code lookup for AI agents and developers via REST/OpenAPI, MCP, and x402 ($0.005 USDC/call on Base).',
+        categories: ['AI', 'Tooling', 'API Building'],
+        url: 'https://magentlab.com',
+        keywords: ['mcp', 'x402', 'clinical calculators', 'healthcare api', 'icd-10', 'rxnorm', 'loinc', 'ai agents'],
+    },
+    {
         name: 'Magic',
         description:
             'Bring your Web3 strategy to life with Magic. Passwordless Auth + NFT wallet onboarding (without seed phrase) for your customers.',
