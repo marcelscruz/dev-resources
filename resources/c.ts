@@ -1427,6 +1427,14 @@ export const resources: Resource[] = [
         keywords: ['ui', 'ux', 'vector', 'graphics', '3d'],
     },
     {
+        name: 'Crawler',
+        description:
+            'Code recon for AI coding agents: folder maps, methods with every call site and exact line ranges in one call. Native C++ MCP server and CLI for macOS.',
+        categories: ['AI', 'Tooling', 'Terminal'],
+        url: 'https://gitlab.com/YKupriyanov/Crawler',
+        keywords: ['mcp', 'mcp server', 'cli', 'ast', 'code search', 'claude code', 'ai agents', 'open source'],
+    },
+    {
         name: 'CrawlRaven',
         description: 'Professional SEO audits with 200+ checks and prioritized fixes',
         categories: ['SEO', 'Marketing', 'Scraping'],
