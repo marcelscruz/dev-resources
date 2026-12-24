@@ -350,6 +350,13 @@ export const resources: Resource[] = [
         keywords: ['ai', 'fraud prevention', 'api', 'geoip', 'profanity detection'],
     },
     {
+        name: 'grep.app',
+        description: 'Search across half a million GitHub repositories',         
+        categories: ['Programming', 'Tooling'],         
+        url: 'https://grep.app/',         
+        keywords: ['grep', 'code search', 'search', 'github'],     
+    },     
+    {         
         name: 'Grid Garden',
         description: 'A game for learning CSS grid layout.',
         categories: ['Learn', 'Programming'],
