@@ -87,6 +87,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Carbium',
+        description:
+            'Solana RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and a quote API, with SDKs for TypeScript, Python, Rust and Go, a CLI and an MCP server.',
+        categories: ['Web3', 'Tooling'],
+        url: 'https://carbium.sh',
+        keywords: ['solana', 'blockchain', 'rpc', 'grpc', 'websocket', 'webhooks', 'sdk', 'cli', 'mcp'],
+    },
+    {
         name: 'Carbon',
         description: 'Carbon is the easiest way to create and share beautiful images of your source code.',
         categories: ['Code Snippet', 'Screenshot'],
