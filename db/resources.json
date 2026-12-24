@@ -1,5 +1,5 @@
 {
-"count": 1583,
+"count": 1591,
 "data": [
     {
         "name": "1001 Fonts",
@@ -2156,6 +2156,23 @@
             "repair",
             "diff",
             "converter"
+        ]
+    },
+    {
+        "name": "BestMCPServers",
+        "description": "Open directory of 4,900+ Model Context Protocol (MCP) servers with copy-paste install configs for Claude, Cursor, VS Code, and other AI clients.",
+        "categories": [
+            "AI",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://bestmcpservers.ai",
+        "keywords": [
+            "mcp",
+            "model context protocol",
+            "ai agents",
+            "claude",
+            "cursor"
         ]
     },
     {
@@ -4902,6 +4919,26 @@
         ]
     },
     {
+        "name": "Crawler",
+        "description": "Code recon for AI coding agents: folder maps, methods with every call site and exact line ranges in one call. Native C++ MCP server and CLI for macOS.",
+        "categories": [
+            "AI",
+            "Tooling",
+            "Terminal"
+        ],
+        "url": "https://gitlab.com/YKupriyanov/Crawler",
+        "keywords": [
+            "mcp",
+            "mcp server",
+            "cli",
+            "ast",
+            "code search",
+            "claude code",
+            "ai agents",
+            "open source"
+        ]
+    },
+    {
         "name": "CrawlRaven",
         "description": "Professional SEO audits with 200+ checks and prioritized fixes",
         "categories": [
@@ -7383,6 +7420,24 @@
         ]
     },
     {
+        "name": "Fluye por la Web",
+        "description": "Spanish curated directory of free browser utilities, open-source repos, and AI/agent tools for developers and builders.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://fluyeporlaweb.com",
+        "keywords": [
+            "directory",
+            "spanish",
+            "open source",
+            "ai tools",
+            "web utilities",
+            "ai agents"
+        ]
+    },
+    {
         "name": "flypod",
         "description": "Put a website, Markdown doc or HTML file online at an HTTPS link with npx flypod, no signup. A small site is live in about a second; made for AI agents.",
         "categories": [
@@ -7886,6 +7941,28 @@
         ]
     },
     {
+        "name": "FreeAPIList",
+        "description": "Open-source directory of 1,600+ free APIs. See whether you need a key and, when the provider says so, the free limit and commercial-use terms.",
+        "categories": [
+            "API Building",
+            "Open Source",
+            "Programming"
+        ],
+        "url": "https://freeapilist.dev",
+        "keywords": [
+            "api",
+            "free",
+            "public api",
+            "rest",
+            "directory",
+            "rate limit",
+            "no api key",
+            "open data",
+            "json",
+            "mcp"
+        ]
+    },
+    {
         "name": "freeCodeCamp",
         "description": "Learn to code at home. Build projects. Earn certifications. Since 2014, more than 40,000 freeCodeCamp.org graduates have gotten jobs at tech companies including Google, Apple, Amazon, and Microsoft.",
         "categories": [
@@ -7915,6 +7992,24 @@
             "learn",
             "tutorial",
             "programming"
+        ]
+    },
+    {
+        "name": "FreeCompressJPG",
+        "description": "Compress images to an exact file size like 100KB, batch compress and resize, convert PNG, WebP and HEIC to JPG. Runs in the browser, nothing is uploaded.",
+        "categories": [
+            "Image"
+        ],
+        "url": "https://freecompressjpg.com",
+        "keywords": [
+            "image compression",
+            "compress jpg",
+            "target file size",
+            "resize image",
+            "heic to jpg",
+            "webp to jpg",
+            "client-side",
+            "web performance"
         ]
     },
     {
@@ -16537,6 +16632,25 @@
         ]
     },
     {
+        "name": "screenshot-mockup-specs",
+        "description": "Zero-dependency Node.js CLI and JSON spec registry to validate PNG screenshot dimensions and aspect ratios for Product Hunt, X, LinkedIn, GitHub, and App Store launches.",
+        "categories": [
+            "Screenshot",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/meet9400-boop/screenshot-mockup-specs",
+        "keywords": [
+            "screenshot",
+            "mockup",
+            "png",
+            "cli",
+            "nodejs",
+            "launch assets",
+            "open source"
+        ]
+    },
+    {
         "name": "ScreenSize",
         "description": "Check your screen size, viewport, resolution and device pixel ratio in real time, with device screen specs and Tailwind/Bootstrap breakpoint references.",
         "categories": [
@@ -21437,6 +21551,24 @@
         ]
     },
     {
+        "name": "WireGuard Manager",
+        "description": "Manage WireGuard servers and peers in one place: automatic IP allocation, encrypted key storage, .conf downloads and QR codes. Free for 1 server and 3 peers.",
+        "categories": [
+            "Tooling",
+            "Security",
+            "Cloud Computing"
+        ],
+        "url": "https://wg.vpnsmith.com/",
+        "keywords": [
+            "wireguard",
+            "vpn",
+            "devops",
+            "networking",
+            "peer management",
+            "qr code"
+        ]
+    },
+    {
         "name": "Wix",
         "description": "Create a free website with Wix.com. Choose a stunning template and customize anything with the Wix website builder—no coding skills needed. Create yours today!",
         "categories": [
@@ -21796,6 +21928,24 @@
             "spf",
             "dkim",
             "status page"
+        ]
+    },
+    {
+        "name": "ZPL Viewer",
+        "description": "Browser-based ZPL (Zebra Programming Language) viewer and renderer: preview thermal labels at 152-600 dpi and export PNG or PDF locally with zero uploads.",
+        "categories": [
+            "Tooling",
+            "Testing"
+        ],
+        "url": "https://zplviewer.app",
+        "keywords": [
+            "zpl",
+            "zebra",
+            "thermal labels",
+            "barcode",
+            "shipping labels",
+            "pdf",
+            "png"
         ]
     },
     {
