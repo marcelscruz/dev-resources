@@ -459,6 +459,14 @@ export const resources: Resource[] = [
         url: 'https://responsively.app/',
     },
     {
+        name: 'RestAtlas',
+        description:
+            'Searchable public REST API directory with zero-auth, CORS-ready, and live status filters plus ready-to-copy curl, fetch, and SDK snippets.',
+        categories: ['API Building', 'Documentation', 'Tooling'],
+        url: 'https://restatlas.windseed.app',
+        keywords: ['public apis', 'rest api', 'cors', 'no-auth apis', 'api directory', 'curl'],
+    },
+    {
         name: 'Resume',
         description:
             'Create a professional resume with the only truly free resume builder online. Browse our templates, then easily build and share your resume.',
