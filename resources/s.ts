@@ -191,6 +191,14 @@ export const resources: Resource[] = [
         url: 'https://searchatlas.com',
     },
     {
+        name: 'SeeDance',
+        description:
+            'AI video generator that creates videos from a text prompt or a photo. Compare Seedance 2.6 (4K), 2.5, 2.0, Wan 3.0 and HappyWan models, browse real examples, and check your credit cost before generating.',
+        categories: ['AI', 'Video'],
+        url: 'https://see-dance3.com',
+        keywords: ['ai video', 'video generation', 'text to video', 'image to video', 'seedance'],
+    },
+    {
         name: 'Seele AI',
         description:
             'Generate game code and assets from prompts, test the gameplay in a browser, and publish a web build.',
