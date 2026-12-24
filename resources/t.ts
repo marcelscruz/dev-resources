@@ -735,6 +735,14 @@ export const resources: Resource[] = [
         keywords: ['url shortener', 'link', 'link shortener'],
     },
     {
+        name: 'trstctl',
+        description:
+            'Issue short-lived certificates to CI jobs and manage application secrets through a self-hosted API, CLI or Terraform provider.',
+        categories: ['Authentication', 'Security'],
+        url: 'https://trstctl.com/',
+        keywords: ['certificates', 'secrets', 'terraform', 'workload identity'],
+    },
+    {
         name: 'Truelist',
         description:
             'Truelist is a subscription-based email verification platform that provides unlimited email validation for sales and marketing lists.',
