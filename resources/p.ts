@@ -397,6 +397,14 @@ export const resources: Resource[] = [
         keywords: ['image compression', 'image converter', 'webp', 'avif', 'heic', 'background removal', 'AI agents'],
     },
     {
+        name: 'Plainprobe URL to Markdown',
+        description:
+            'Hosted converter that turns web pages and PDF, Word, PowerPoint or Excel links into Markdown. API and MCP access through Apify, paid per page.',
+        categories: ['Scraping', 'AI', 'Tooling'],
+        url: 'https://apify.com/plainprobe/url-to-markdown',
+        keywords: ['url to markdown', 'html to markdown', 'pdf to markdown', 'docx', 'rag', 'mcp server'],
+    },
+    {
         name: 'Planet Cert',
         description:
             'PlanetCert offers professional certification training and exam preparation. Get certified in IT, Project Management, and more with our comprehensive courses.',
