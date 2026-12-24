@@ -155,6 +155,14 @@ export const resources: Resource[] = [
         keywords: ['screenshot api', 'screenshot automation', 'screenshot service'],
     },
     {
+        name: 'screenshot-mockup-specs',
+        description:
+            'Zero-dependency Node.js CLI and JSON spec registry to validate PNG screenshot dimensions and aspect ratios for Product Hunt, X, LinkedIn, GitHub, and App Store launches.',
+        categories: ['Screenshot', 'Tooling', 'Open Source'],
+        url: 'https://github.com/meet9400-boop/screenshot-mockup-specs',
+        keywords: ['screenshot', 'mockup', 'png', 'cli', 'nodejs', 'launch assets', 'open source'],
+    },
+    {
         name: 'ScreenSize',
         description:
             'Check your screen size, viewport, resolution and device pixel ratio in real time, with device screen specs and Tailwind/Bootstrap breakpoint references.',
