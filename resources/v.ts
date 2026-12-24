@@ -143,6 +143,14 @@ export const resources: Resource[] = [
         keywords: ['cisa kev', 'cve', 'vulnerability intelligence', 'osv', 'devsecops', 'security api'],
     },
     {
+        name: 'VeriSBOM',
+        description:
+            'Free CycloneDX and SPDX SBOM readiness checker, OSV/CISA KEV vulnerability triage, OpenVEX generator, and MIT CLI/GitHub Action for EU Cyber Resilience Act (CRA) pre-checks.',
+        categories: ['Security', 'Tooling'],
+        url: 'https://verisbom.com/',
+        keywords: ['sbom', 'cyclonedx', 'spdx', 'eu cra', 'supply chain security', 'openvex'],
+    },
+    {
         name: 'Verva',
         description:
             'Verva humanizes AI-generated text into natural writing that bypasses AI detectors while preserving its meaning. For writers, marketers, and creators.',
