@@ -158,6 +158,14 @@ export const resources: Resource[] = [
         keywords: ['AI humanizer', 'humanize AI text', 'AI detector', 'AI writing', 'content creation', 'rewriting'],
     },
     {
+        name: 'Veselo AI',
+        description:
+            'Unified OpenAI-compatible AI API gateway (209+ LLM, image, video, audio, and TTS models) with remote OAuth 2.1 MCP server, CLI, multi-language SDKs, and 80+ free online developer tools.',
+        categories: ['AI', 'API Building'],
+        url: 'https://veselo.ai/en',
+        keywords: ['ai api', 'llm gateway', 'openai compatible', 'mcp server', 'developer tools'],
+    },
+    {
         name: 'Vesta',
         description: 'Vesta generates content in your style across any of your marketing channels.',
         categories: ['Writing', 'Marketing', 'Productivity'],
