@@ -1442,6 +1442,21 @@ export const resources: Resource[] = [
         keywords: ['marketing', 'seo audit', 'technical seo', 'site crawler'],
     },
     {
+        name: 'CrawlRoute',
+        description:
+            'Curated directory of web scraping tools: open-source crawler frameworks, scraping APIs, no-code scrapers and browser automation, organized by use case.',
+        categories: ['Scraping', 'Tooling'],
+        url: 'https://crawlroute.com',
+        keywords: [
+            'web scraping tools',
+            'crawler frameworks',
+            'scraping api',
+            'no-code scraper',
+            'browser automation',
+            'tools directory',
+        ],
+    },
+    {
         name: 'CreativesFeed',
         description:
             'CreativesFeed works to share the best free code snippets and web development resources online. We create free, downloadable code snippets and provide tutorials on web design and development to help agencies and individuals learn and grow!',
