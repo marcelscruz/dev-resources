@@ -1022,6 +1022,43 @@ export const resources: Resource[] = [
         keywords: ['user agent', 'localization testing', 'timezone', 'device emulation', 'browser extension'],
     },
     {
+        name: 'SportScore MCP',
+        description:
+            'Open-source MCP server that gives Claude, Cursor and other AI clients tools for live scores, fixtures and standings (football, basketball, cricket, tennis).',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://github.com/Backspace-me/sportscore-mcp',
+        keywords: [
+            'mcp',
+            'model context protocol',
+            'sports api',
+            'live scores',
+            'football',
+            'soccer',
+            'basketball',
+            'cricket',
+            'tennis',
+        ],
+    },
+    {
+        name: 'SportScore Python',
+        description:
+            'MIT-licensed Python client (pip install sportscore) for the free, no-key SportScore sports-data API: live scores, fixtures, standings and player stats.',
+        categories: ['Library', 'Open Source', 'Programming'],
+        url: 'https://github.com/Backspace-me/sportscore-py',
+        keywords: [
+            'python',
+            'pypi',
+            'sdk',
+            'sports api',
+            'live scores',
+            'football',
+            'soccer',
+            'basketball',
+            'cricket',
+            'tennis',
+        ],
+    },
+    {
         name: 'Spyder',
         description:
             'Spyder is a free and open source scientific environment written in Python, for Python, and designed by and for scientists, engineers and data analysts. It features a unique combination of the advanced editing, analysis, debugging, and profiling functionality of a comprehensive development tool with the data exploration, interactive execution, deep inspection, and beautiful visualization capabilities of a scientific package.',
