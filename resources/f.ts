@@ -238,6 +238,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'FloodCheck',
+        description:
+            'REST, GeoJSON, and MCP API for US FEMA flood zones, 10m ground elevation vs BFE freeboard, NOAA SLOSH Cat 1 to 5 storm surge, state evacuation zones, and CRS discounts across all 56 US states and territories.',
+        categories: ['API Building', 'Tooling'],
+        url: 'https://floodcheck.us',
+        keywords: ['fema', 'flood zone', 'gis', 'geospatial', 'storm surge', 'mcp', 'geojson', 'api'],
+    },
+    {
         name: 'flow-chart.io',
         description:
             'AI diagram generator that produces fully editable C4 architecture, BPMN, cloud architecture, and ERD diagrams as a live scene graph. Every node, connector, and label stays editable after generation.',
