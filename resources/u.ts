@@ -230,6 +230,14 @@ export const resources: Resource[] = [
         url: 'https://usethekeyboard.com/',
     },
     {
+        name: 'UseAITools LLMs.txt & GEO',
+        description:
+            'Open-source llms.txt generator, AI search GEO checklist, and schema audit templates for developer docs and B2B websites.',
+        categories: ['SEO', 'AI', 'Open Source'],
+        url: 'https://github.com/xiaomo945/useaitools-llms-txt-geo',
+        keywords: ['llms-txt', 'geo', 'ai-search', 'seo', 'open-source'],
+    },
+    {
         name: 'UseArticle',
         description: 'UseArticle is the simplest and cheapest blogging platform you will ever need for your business.',
         categories: ['Blog', 'Marketing', 'SEO'],
