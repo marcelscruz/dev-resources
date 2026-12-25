@@ -1135,6 +1135,14 @@ export const resources: Resource[] = [
         url: 'https://startups.gallery/',
     },
     {
+        name: 'StaticBox',
+        description:
+            'Real Chrome for AI agents and scripts on a US home IP, with REST, Playwright CDP and a remote MCP server. Keeps your logins. 7 days free, then $5 a month',
+        categories: ['AI', 'Browser', 'Testing'],
+        url: 'https://staticbox.co',
+        keywords: ['ai agents', 'mcp', 'playwright', 'cdp', 'browser automation', 'staging', 'claude code'],
+    },
+    {
         name: 'Stormkit',
         description:
             'Stormkit integrates perfectly with your git flow. It builds, deploys and scales your javascript apps seamlessly.',
