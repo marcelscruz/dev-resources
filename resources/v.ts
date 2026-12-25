@@ -332,6 +332,14 @@ export const resources: Resource[] = [
         keywords: ['mockup', 'mockups', 'animated mockups', 'video mockups'],
     },
     {
+        name: 'Vooqi API',
+        description:
+            'Paid OpenAI-compatible API relay for developers, with multi-model access, API key management, and usage-based billing.',
+        categories: ['AI', 'API Building'],
+        url: 'https://vooqi.xyz/',
+        keywords: ['llm', 'api relay', 'openai-compatible', 'multi-model', 'developer api'],
+    },
+    {
         name: 'VPS Host Review',
         description:
             'Independent VPS hosting reviews from customers, with YABS benchmark comparisons and a provider network report.',
