@@ -398,6 +398,14 @@ export const resources: Resource[] = [
         keywords: ['HTML', 'css', 'Admin template', 'bootstrap', 'Vuejs admin templates', 'UI kits', 'Freebies'],
     },
     {
+        name: 'Thirdwatch',
+        description:
+            '300+ ready-made web scrapers for jobs, e-commerce, reviews, local businesses and social data. Pay per result via API, CSV export or an MCP server.',
+        categories: ['Scraping'],
+        url: 'https://thirdwatch.dev',
+        keywords: ['web scraping', 'scraper api', 'data extraction', 'mcp', 'apify', 'lead generation', 'pay per result'],
+    },
+    {
         name: 'thirdweb',
         description: 'Build web3 apps easily with thirdweb',
         categories: ['Web3'],
