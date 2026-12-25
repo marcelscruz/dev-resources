@@ -467,6 +467,14 @@ export const resources: Resource[] = [
         url: 'https://airtable.com/',
     },
     {
+        name: 'AITraining.jobs',
+        description:
+            'Live remote AI training, LLM coding-evaluation, and agent-benchmarking contract board for software, ML, data, and security engineers, with keyless JSON, RSS, and MCP endpoints.',
+        categories: ['AI', 'Job', 'Remote'],
+        url: 'https://aitraining.jobs',
+        keywords: ['ai', 'remote', 'jobs', 'llm', 'coding', 'mcp', 'json api', 'freelance'],
+    },
+    {
         name: 'aiwget',
         description:
             "Best AI Tools Directory for Indie Hackers, Creators, and More.Free Submit, Unique Editor's Review, Social Media Promote.",
