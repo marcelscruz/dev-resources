@@ -248,6 +248,14 @@ export const resources: Resource[] = [
         keywords: ['streaming markdown', 'ai chat', 'frontend', 'vue', 'react', 'svelte', 'angular'],
     },
     {
+        name: 'MarkupSprig',
+        description:
+            'XML to JSON and XML to CSV converters that run in the browser. Attributes are kept and repeated elements become arrays or rows.',
+        categories: ['Tooling'],
+        url: 'https://markupsprig.com',
+        keywords: ['xml', 'json', 'csv', 'converter'],
+    },
+    {
         name: 'Mastery Games',
         description:
             'Learn frontend development through play, repetition, and sleep. Each game builds up your skills from the ground up using the educational process of scaffolding. You learn one new concept at a time, and leverage spaced repetition to solidify each concept.',
