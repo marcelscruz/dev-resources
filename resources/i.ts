@@ -155,7 +155,7 @@ export const resources: Resource[] = [
     {
         name: 'Illos',
         description:
-            'Animated SVG illustrations for product sites in four themes, light and dark, 65 free. Skills and an MCP server let coding agents add them.',
+            'Animated illustrations for product sites in five styles, light and dark, with free spot illustrations. Skills and an MCP server let coding agents add them.',
         categories: ['Illustration'],
         url: 'https://illos.dev',
         keywords: ['svg', 'animated illustrations', 'react', 'claude code', 'cursor', 'mcp'],
