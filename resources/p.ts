@@ -646,6 +646,21 @@ export const resources: Resource[] = [
         keywords: ['proxy', 'residential proxies', 'socks5', 'web scraping', 'api', 'mcp'],
     },
     {
+        name: 'ProxyVendors',
+        description:
+            'Compare residential, ISP, datacenter, and mobile proxy providers by session, geo coverage, and pricing, plus a free exit IP check and sourcing notices.',
+        categories: ['Scraping', 'Tooling'],
+        url: 'https://proxyvendors.com',
+        keywords: [
+            'proxy',
+            'residential proxy',
+            'isp proxy',
+            'web scraping',
+            'ip check',
+            'proxy comparison',
+        ],
+    },
+    {
         name: 'Pttrns',
         description: 'Check out the finest collection of design patterns, resources, mobile apps and inspiration.',
         categories: ['Design', 'Inspiration', 'UI'],
