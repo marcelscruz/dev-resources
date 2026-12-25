@@ -513,6 +513,14 @@ export const resources: Resource[] = [
         url: 'https://mockae.com/',
     },
     {
+        name: 'ModelSpeeds',
+        description:
+            'Compare live LLM API pricing, TTFT latency, and output token throughput across 80 models with free calculators and open JSON/CSV snapshots.',
+        categories: ['AI', 'Performance', 'Tooling'],
+        url: 'https://modelspeeds.com/',
+        keywords: ['llm', 'api pricing', 'benchmarks', 'ttft', 'latency', 'throughput', 'openrouter'],
+    },
+    {
         name: 'MongoDB',
         description:
             'MongoDB is a source-available cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with optional schemas.',
