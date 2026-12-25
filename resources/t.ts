@@ -743,6 +743,14 @@ export const resources: Resource[] = [
         keywords: ['developer tool', 'email validation', 'sales prospecting', 'email deliverability'],
     },
     {
+        name: 'Trust Open Source Alternative',
+        description:
+            'Find open-source replacements for developer tools and compare licenses, self-hosting paywalls, maintenance and data export via the web, JSON or MCP.',
+        categories: ['Open Source', 'Tooling'],
+        url: 'https://trustopensourcealternative.com',
+        keywords: ['alternatives', 'self-hosted', 'open core', 'license', 'mcp', 'api'],
+    },
+    {
         name: 'TrustCaptcha',
         description:
             'Hosted CAPTCHA for forms and sign-ins with a proof-of-work widget and server-side token verification.',
