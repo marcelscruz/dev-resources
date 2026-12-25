@@ -138,7 +138,7 @@ export const resources: Resource[] = [
         description:
             'Normalized, urgency-scored CISA Known Exploited Vulnerabilities (KEV) REST API enriched with OSV.dev affected packages and fixed versions, plus a zero-dependency Python CLI.',
         categories: ['Security', 'API Building'],
-        url: 'https://verifeeds.com',
+        url: 'https://verifeeds.com/cve/',
         keywords: ['cisa kev', 'cve', 'vulnerability intelligence', 'osv', 'devsecops', 'security api'],
     },
     {
