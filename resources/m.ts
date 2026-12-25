@@ -513,6 +513,14 @@ export const resources: Resource[] = [
         url: 'https://mockae.com/',
     },
     {
+        name: 'ModSignal',
+        description:
+            'Cross-modal pre-generation (prompt + up to 6 ref images/MP4) and 50-signal image/video content safety API with prompt-evasion detection and zero retention.',
+        categories: ['AI', 'Security', 'API Building'],
+        url: 'https://modsignal.dev',
+        keywords: ['content moderation', 'ai safety', 'nsfw filter', 'image moderation', 'video moderation'],
+    },
+    {
         name: 'MongoDB',
         description:
             'MongoDB is a source-available cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with optional schemas.',
