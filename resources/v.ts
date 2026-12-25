@@ -150,6 +150,14 @@ export const resources: Resource[] = [
         keywords: ['sbom', 'cyclonedx', 'spdx', 'eu cra', 'supply chain security', 'openvex'],
     },
     {
+        name: 'Verpeak',
+        description:
+            'AI search visibility, technical SEO/GEO utilities (42-bot crawler checker, robots.txt, /llms.txt, /pricing.md, JSON-LD validators), MIT starter templates, and a read-only Remote MCP server.',
+        categories: ['SEO', 'AI', 'Tooling'],
+        url: 'https://verpeak.com/',
+        keywords: ['seo', 'geo', 'ai search', 'robots.txt', 'llms.txt', 'json-ld', 'mcp'],
+    },
+    {
         name: 'Verva',
         description:
             'Verva humanizes AI-generated text into natural writing that bypasses AI detectors while preserving its meaning. For writers, marketers, and creators.',
