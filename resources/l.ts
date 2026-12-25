@@ -312,6 +312,14 @@ export const resources: Resource[] = [
         url: 'https://liteanalytics.com/',
     },
     {
+        name: 'Litmiq',
+        description:
+            'Free static security scans of public GitHub MCP server and AI agent repos, with A+ to F grades, scorecards and a CI gate.',
+        categories: ['Security', 'AI', 'Tooling'],
+        url: 'https://litmiq.com/',
+        keywords: ['mcp security', 'ai agent security', 'static analysis', 'github action', 'security scanner'],
+    },
+    {
         name: 'LITSLINK',
         categories: ['AI', 'Startup'],
         description:
