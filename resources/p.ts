@@ -128,6 +128,14 @@ export const resources: Resource[] = [
         keywords: ['payload cms', 'next.js', 'typescript', 'shadcn', 'component registry', 'open source'],
     },
     {
+        name: 'pc28-api',
+        description:
+            'Dependency-free Python client and OpenAPI 3.1 spec for Canadian PC28 draw data: 144,000+ keyless draws since 2026-01-01 with statistics, omissions and streaks',
+        categories: ['Library', 'Open Source'],
+        url: 'https://github.com/ChenQs/pc28-api',
+        keywords: ['python', 'api client', 'openapi', 'pc28', 'lottery', 'draw data', 'cli'],
+    },
+    {
         name: 'PCI DSS Script Inventory MCP',
         description:
             'Open-source MIT MCP server auditing PCI DSS v4.0.1 Req 6.4.3 checkout scripts, CSP headers, and EOL packages.',
