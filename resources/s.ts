@@ -1285,6 +1285,14 @@ export const resources: Resource[] = [
         keywords: ['ai workspace', 'ai assistant', 'ai agents', 'workflow automation'],
     },
     {
+        name: 'SuperToken',
+        description:
+            'Prepaid AI API marketplace for developers offering 50+ LLMs through OpenAI- and Anthropic-compatible endpoints, including free-tier models and one-time IDR or USDT top-ups.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://supertoken.id',
+        keywords: ['ai api', 'llm', 'openai compatible', 'anthropic compatible', 'free llm', 'indonesia'],
+    },
+    {
         name: 'Surfer',
         description:
             'Use Surfer to research, write, optimize, and audit! Everything you need to create a comprehensive content strategy that yields real results is right here.',
