@@ -548,6 +548,14 @@ export const resources: Resource[] = [
         keywords: ['dotnet', 'remote', 'jobs'],
     },
     {
+        name: 'DotRelay',
+        description:
+            'Under-2 KB cookie-less web analytics on Cloudflare edge with a hosted MCP server, one-prompt agent setup, and Meta/TikTok conversion relay.',
+        categories: ['Analytics', 'Marketing', 'Tooling'],
+        url: 'https://dotrelay.app',
+        keywords: ['analytics', 'cookie-less', 'mcp', 'cloudflare', 'web analytics', 'privacy'],
+    },
+    {
         name: 'Dracula theme',
         description:
             'Dracula is a color scheme for code editors and terminal emulators such as Vim, Notepad++, iTerm, VSCode, Terminal.app, ZSH, and much more.',
