@@ -291,6 +291,14 @@ export const resources: Resource[] = [
         keywords: ['static hosting', 'deploy', 'cli', 'npx', 'no signup', 'mcp', 'ai agents', 'share html'],
     },
     {
+        name: 'FoldCheck',
+        description:
+            'Free browser-based foldable phone website simulator and layout checker across 13 simulated device profiles (52 cover, unfolded, split, and rotated CSS viewports), with a zero-dependency Node CLI.',
+        categories: ['Testing', 'Tooling', 'UX'],
+        url: 'https://foldcheck.com/',
+        keywords: ['foldable', 'responsive testing', 'viewport simulator', 'css', 'layout checker', 'cli'],
+    },
+    {
         name: 'Folioroute',
         description:
             'Compare system design books by prerequisites, overlap, and goals, then build a free personalized reading route. Optional one-time $9 human review.',
