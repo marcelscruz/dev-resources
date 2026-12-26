@@ -1,5 +1,5 @@
 {
-"count": 1595,
+"count": 1596,
 "data": [
     {
         "name": "1001 Fonts",
@@ -2210,6 +2210,21 @@
         "url": "https://www.youtube.com/channel/UCTD_PLq3KAUwkIIs9fk3pAA",
         "keywords": [
             "programming web development javascript react node.js"
+        ]
+    },
+    {
+        "name": "BetterToken",
+        "description": "Paid multi-model AI API gateway with one API key for text, image, and video models, offering OpenAI- and Anthropic-compatible endpoints.",
+        "categories": [
+            "AI"
+        ],
+        "url": "https://bettertoken.ai/en/",
+        "keywords": [
+            "ai",
+            "llm",
+            "api",
+            "gateway",
+            "models"
         ]
     },
     {
