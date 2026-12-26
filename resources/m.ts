@@ -513,6 +513,14 @@ export const resources: Resource[] = [
         url: 'https://mockae.com/',
     },
     {
+        name: 'Modelworks',
+        description:
+            'Hosted text-to-speech and Whisper speech-to-text API on an OpenAI-compatible endpoint: $12 per million characters, $0.006 per audio minute, no retention.',
+        categories: ['AI', 'Audio'],
+        url: 'https://modelworks.dev',
+        keywords: ['text to speech', 'speech to text', 'tts', 'stt', 'whisper', 'kokoro', 'openai compatible'],
+    },
+    {
         name: 'MongoDB',
         description:
             'MongoDB is a source-available cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with optional schemas.',
