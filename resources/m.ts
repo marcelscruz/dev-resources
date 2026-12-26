@@ -329,6 +329,14 @@ export const resources: Resource[] = [
         url: 'https://www.memfree.me/',
     },
     {
+        name: 'Memory Cloud',
+        description:
+            'Shared cloud memory for coding Agents such as Claude Code, Codex and Cursor, so a decision saved in one Agent can be recalled in another.',
+        categories: ['AI', 'Productivity', 'Tooling'],
+        url: 'https://www.memcloud.app',
+        keywords: ['agent memory', 'mcp', 'claude code', 'codex', 'cursor', 'coding agents'],
+    },
+    {
         name: 'Meridian',
         description: 'Be more visible in AI search',
         categories: ['Marketing', 'SEO', 'AI'],
