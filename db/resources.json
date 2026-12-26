@@ -1,5 +1,5 @@
 {
-"count": 1594,
+"count": 1595,
 "data": [
     {
         "name": "1001 Fonts",
@@ -19810,6 +19810,21 @@
             "url shortener",
             "link",
             "link shortener"
+        ]
+    },
+    {
+        "name": "trstctl",
+        "description": "Issue short-lived certificates to CI jobs and manage application secrets through a self-hosted API, CLI or Terraform provider.",
+        "categories": [
+            "Authentication",
+            "Security"
+        ],
+        "url": "https://trstctl.com/",
+        "keywords": [
+            "certificates",
+            "secrets",
+            "terraform",
+            "workload identity"
         ]
     },
     {
