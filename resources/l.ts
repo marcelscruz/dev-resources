@@ -422,6 +422,14 @@ export const resources: Resource[] = [
         url: 'https://looka.com',
     },
     {
+        name: 'Lookproof',
+        description:
+            "Checks for a domain's SPF, DKIM, DMARC, DNS, TLS and HTTP headers, as an API, an MCP server and free browser tools. Each problem comes with an explanation.",
+        categories: ['Email', 'Domain', 'Security'],
+        url: 'https://lookproof.dev',
+        keywords: ['spf', 'dkim', 'dmarc', 'dns', 'tls', 'mcp', 'api'],
+    },
+    {
         name: 'Lorem Picsum',
         description: 'Lorem Ipsum... but for photos',
         categories: ['Image'],
