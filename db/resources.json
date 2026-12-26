@@ -1,5 +1,5 @@
 {
-"count": 1597,
+"count": 1599,
 "data": [
     {
         "name": "1001 Fonts",
@@ -20605,6 +20605,21 @@
         ]
     },
     {
+        "name": "ValidEmail",
+        "description": "Email verification API and list cleaning. Checks if an address can receive mail and flags disposable and role addresses. 10 free credits.",
+        "categories": [
+            "Email"
+        ],
+        "url": "https://validemail.net",
+        "keywords": [
+            "email verification",
+            "email validation",
+            "list cleaning",
+            "disposable email",
+            "api"
+        ]
+    },
+    {
         "name": "Vaneform",
         "description": "Website traffic estimates, domain intelligence, and bulk traffic REST API (up to 100 domains/call) plus a hosted MCP server with observation dates and confidence labels.",
         "categories": [
@@ -20808,6 +20823,22 @@
             "AI writing",
             "content creation",
             "rewriting"
+        ]
+    },
+    {
+        "name": "Veselo AI",
+        "description": "Unified OpenAI-compatible AI API gateway (209+ LLM, image, video, audio, and TTS models) with remote OAuth 2.1 MCP server, CLI, multi-language SDKs, and 80+ free online developer tools.",
+        "categories": [
+            "AI",
+            "API Building"
+        ],
+        "url": "https://veselo.ai/en",
+        "keywords": [
+            "ai api",
+            "llm gateway",
+            "openai compatible",
+            "mcp server",
+            "developer tools"
         ]
     },
     {
