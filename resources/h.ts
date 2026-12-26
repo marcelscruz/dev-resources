@@ -66,10 +66,25 @@ export const resources: Resource[] = [
     {
         name: 'Hail',
         description:
-            'Build with phone numbers in 120 countries. Handle registration, US A2P 10DLC, calls, texts, and email through Hail API or MCP.',
+            'Give your AI a real phone number and email inbox. Run an AI receptionist, support agent, sales agent, or personal assistant. Build on MCP, API, and webhooks.',
         categories: ['AI', 'Email', 'Tooling'],
         url: 'https://hail.so',
-        keywords: ['phone numbers', 'registration', 'voice', 'sms', 'email', 'mcp', 'api', 'cli', 'python', 'sdk'],
+        keywords: [
+            'ai agents',
+            'ai receptionist',
+            'customer support',
+            'sales calls',
+            'personal assistant',
+            'voice',
+            'sms',
+            'email',
+            'mcp',
+            'api',
+            'cli',
+            'python',
+            'sdk',
+            'phone numbers',
+        ],
     },
     {
         name: 'Hanzilla Jobs',
