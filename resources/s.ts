@@ -761,6 +761,14 @@ export const resources: Resource[] = [
         keywords: ['ai seo', 'content automation', 'seo tools', 'ai writing'],
     },
     {
+        name: 'SlateRule',
+        description:
+            'Unified compliance and security verification suite combining free live web scanners, MIT CLIs, and MCP servers for CycloneDX/SPDX SBOMs, DMARC/SPF/DKIM, WCAG 2.2 AA accessibility, PCI DSS 6.4.3 SRI/CSP, security.txt, and breach-cost modeling.',
+        categories: ['Security', 'Testing'],
+        url: 'https://slaterule.com',
+        keywords: ['compliance', 'security', 'devsecops', 'sbom', 'dmarc', 'accessibility', 'pci-dss', 'mcp'],
+    },
+    {
         name: 'SlingSite',
         description:
             'Optimize your images and videos for your website in batch with full privacy. Slingsite will create compressed versions of your images and videos for all device resolutions.',
