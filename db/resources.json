@@ -1,5 +1,5 @@
 {
-"count": 1596,
+"count": 1597,
 "data": [
     {
         "name": "1001 Fonts",
@@ -12117,6 +12117,24 @@
             "Productivity"
         ],
         "url": "https://www.memfree.me/"
+    },
+    {
+        "name": "Memory Cloud",
+        "description": "Shared cloud memory for coding Agents such as Claude Code, Codex and Cursor, so a decision saved in one Agent can be recalled in another.",
+        "categories": [
+            "AI",
+            "Productivity",
+            "Tooling"
+        ],
+        "url": "https://www.memcloud.app",
+        "keywords": [
+            "agent memory",
+            "mcp",
+            "claude code",
+            "codex",
+            "cursor",
+            "coding agents"
+        ]
     },
     {
         "name": "Meridian",
