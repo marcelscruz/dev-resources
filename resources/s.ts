@@ -1289,7 +1289,7 @@ export const resources: Resource[] = [
         description:
             'Prepaid AI API marketplace for developers offering 50+ LLMs through OpenAI- and Anthropic-compatible endpoints, including free-tier models and one-time IDR or USDT top-ups.',
         categories: ['AI', 'API Building', 'Tooling'],
-        url: 'https://std.ai.id',
+        url: 'https://supertoken.id',
         keywords: ['ai api', 'llm', 'openai compatible', 'anthropic compatible', 'free llm', 'indonesia'],
     },
     {
