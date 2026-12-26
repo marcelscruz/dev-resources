@@ -1224,6 +1224,13 @@ export const resources: Resource[] = [
         url: 'https://control.rocks/',
     },
     {
+        name: 'ControllerTest',
+        description: 'Free browser tool for developers to test gamepad buttons, sticks, triggers, drift and deadzones; no download or sign-up, readings stay local.',
+        categories: ['Testing', 'Tooling', 'Browser'],
+        url: 'https://controllertest.com/tools/',
+        keywords: ['gamepad', 'controller', 'testing', 'input', 'drift'],
+    },
+    {
         name: 'Conversion Strategies Database',
         description:
             'Join 881 smart founders and SaaS companies who are growing their sales with Swipe conversion strategies database.',
