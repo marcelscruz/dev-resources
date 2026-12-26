@@ -33,6 +33,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'ValidEmail',
+        description:
+            'Email verification API and list cleaning. Checks if an address can receive mail and flags disposable and role addresses. 10 free credits.',
+        categories: ['Email'],
+        url: 'https://validemail.net',
+        keywords: ['email verification', 'email validation', 'list cleaning', 'disposable email', 'api'],
+    },
+    {
         name: 'Vaneform',
         description:
             'Website traffic estimates, domain intelligence, and bulk traffic REST API (up to 100 domains/call) plus a hosted MCP server with observation dates and confidence labels.',
