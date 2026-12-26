@@ -1227,7 +1227,7 @@ export const resources: Resource[] = [
         name: 'ControllerTest',
         description: 'Free browser tool for developers to test gamepad buttons, sticks, triggers, drift and deadzones; no download or sign-up, readings stay local.',
         categories: ['Testing', 'Tooling', 'Browser'],
-        url: 'https://controllertest.com/tools/',
+        url: 'https://controllertest.com/',
         keywords: ['gamepad', 'controller', 'testing', 'input', 'drift'],
     },
     {
