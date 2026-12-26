@@ -1,5 +1,5 @@
 {
-"count": 1591,
+"count": 1593,
 "data": [
     {
         "name": "1001 Fonts",
@@ -17615,6 +17615,25 @@
         ]
     },
     {
+        "name": "SlateRule",
+        "description": "Unified compliance and security verification suite combining free live web scanners, MIT CLIs, and MCP servers for CycloneDX/SPDX SBOMs, DMARC/SPF/DKIM, WCAG 2.2 AA accessibility, PCI DSS 6.4.3 SRI/CSP, security.txt, and breach-cost modeling.",
+        "categories": [
+            "Security",
+            "Testing"
+        ],
+        "url": "https://slaterule.com",
+        "keywords": [
+            "compliance",
+            "security",
+            "devsecops",
+            "sbom",
+            "dmarc",
+            "accessibility",
+            "pci-dss",
+            "mcp"
+        ]
+    },
+    {
         "name": "SlingSite",
         "description": "Optimize your images and videos for your website in batch with full privacy. Slingsite will create compressed versions of your images and videos for all device resolutions.",
         "categories": [
@@ -20688,6 +20707,23 @@
             "osv",
             "devsecops",
             "security api"
+        ]
+    },
+    {
+        "name": "VeriSBOM",
+        "description": "Free CycloneDX and SPDX SBOM readiness checker, OSV/CISA KEV vulnerability triage, OpenVEX generator, and MIT CLI/GitHub Action for EU Cyber Resilience Act (CRA) pre-checks.",
+        "categories": [
+            "Security",
+            "Tooling"
+        ],
+        "url": "https://verisbom.com/",
+        "keywords": [
+            "sbom",
+            "cyclonedx",
+            "spdx",
+            "eu cra",
+            "supply chain security",
+            "openvex"
         ]
     },
     {
