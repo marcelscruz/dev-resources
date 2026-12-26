@@ -147,6 +147,14 @@ export const resources: Resource[] = [
         keywords: ['video', 'editor', 'mac', 'app', 'screen', 'recorder'],
     },
     {
+        name: 'Screenmint',
+        description:
+            'Create thumbnails for a site directory, record scrolling product demos or generate social previews using a REST API. Includes a Postman collection.',
+        categories: ['Screenshot', 'Video', 'Image'],
+        url: 'https://screenmint.dev/',
+        keywords: ['screenshot api', 'web page', 'thumbnails', 'open graph', 'pdf', 'mp4'],
+    },
+    {
         name: 'Screenshot Scout',
         description:
             'Screenshot Scout is a screenshot API for developers that delivers clean, production-ready screenshots of any URL with a single HTTP request.',
