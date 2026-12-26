@@ -207,6 +207,14 @@ export const resources: Resource[] = [
         keywords: ['programming web development javascript react node.js'],
     },
     {
+        name: 'BetterToken',
+        description:
+            'Paid multi-model AI API gateway with one API key for text, image, and video models, offering OpenAI- and Anthropic-compatible endpoints.',
+        categories: ['AI'],
+        url: 'https://bettertoken.ai/en/',
+        keywords: ['ai', 'llm', 'api', 'gateway', 'models'],
+    },
+    {
         name: 'BigDevSoon',
         description: 'Build real-world projects with Figma designs and an AI copilot in a zero-config browser IDE.',
         categories: ['Code Challenge'],
