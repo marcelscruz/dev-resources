@@ -1,5 +1,5 @@
 {
-"count": 1593,
+"count": 1594,
 "data": [
     {
         "name": "1001 Fonts",
@@ -3002,6 +3002,26 @@
             "cost tracking",
             "dashboard",
             "local-first"
+        ]
+    },
+    {
+        "name": "Carbium",
+        "description": "Solana RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and a quote API, with SDKs for TypeScript, Python, Rust and Go, a CLI and an MCP server.",
+        "categories": [
+            "Web3",
+            "Tooling"
+        ],
+        "url": "https://carbium.sh",
+        "keywords": [
+            "solana",
+            "blockchain",
+            "rpc",
+            "grpc",
+            "websocket",
+            "webhooks",
+            "sdk",
+            "cli",
+            "mcp"
         ]
     },
     {
