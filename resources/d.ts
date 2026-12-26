@@ -190,6 +190,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Deginesto SVG Optimizer',
+        description:
+            'Free client-side SVG optimizer and React JSX converter that strips editor bloat and minifies paths locally in your browser with zero uploads or signup.',
+        categories: ['Design', 'Tooling', 'Code Generator'],
+        url: 'https://www.deginesto.com/tools/svg-optimizer',
+        keywords: ['svg', 'svg optimizer', 'react', 'jsx', 'minify', 'frontend', 'icons'],
+    },
+    {
         name: 'Design Resources',
         description: 'A curated list of the best design resources handpicked from around the web.',
         categories: ['Design', 'UI'],
