@@ -1,5 +1,5 @@
 {
-"count": 1615,
+"count": 1617,
 "data": [
     {
         "name": "1001 Fonts",
@@ -11399,6 +11399,23 @@
         "url": "https://liteanalytics.com/"
     },
     {
+        "name": "Litmiq",
+        "description": "Free static security scans of public GitHub MCP server and AI agent repos, with A+ to F grades, scorecards and a CI gate.",
+        "categories": [
+            "Security",
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://litmiq.com/",
+        "keywords": [
+            "mcp security",
+            "ai agent security",
+            "static analysis",
+            "github action",
+            "security scanner"
+        ]
+    },
+    {
         "name": "LITSLINK",
         "categories": [
             "AI",
@@ -12541,6 +12558,25 @@
             "API Building"
         ],
         "url": "https://mockae.com/"
+    },
+    {
+        "name": "ModelSpeeds",
+        "description": "Compare live LLM API pricing, TTFT latency, and output token throughput across 80 models with free calculators and open JSON/CSV snapshots.",
+        "categories": [
+            "AI",
+            "Performance",
+            "Tooling"
+        ],
+        "url": "https://modelspeeds.com/",
+        "keywords": [
+            "llm",
+            "api pricing",
+            "benchmarks",
+            "ttft",
+            "latency",
+            "throughput",
+            "openrouter"
+        ]
     },
     {
         "name": "MongoDB",
