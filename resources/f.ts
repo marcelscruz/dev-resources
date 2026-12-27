@@ -97,6 +97,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Figma EAA WCAG Guard',
+        description:
+            'Open-source Figma plugin for EU EAA WCAG 2.2 AA contrast auditing, target-size checks, and 135% German/Japanese text overflow preflight.',
+        categories: ['Accessibility', 'Design', 'Open Source'],
+        url: 'https://github.com/xiaomo945/figma-eaa-wcag-guard',
+        keywords: ['figma', 'wcag', 'accessibility', 'eaa', 'contrast', 'a11y'],
+    },
+    {
         name: 'FigmaCrush',
         description:
             'FigmaCrush is a curated collection of Figma resources: UI kits, icons, website templates and all sorts of freebies created and shared by the Figma community.',
