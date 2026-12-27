@@ -919,6 +919,14 @@ export const resources: Resource[] = [
         url: 'https://github.com/mungell/awesome-for-beginners',
     },
     {
+        name: 'Awesome UI Motion',
+        description:
+            '100 zero-dependency CSS/HTML UI motion presets with live demos, timing tokens and copy-ready AI porting prompts for buttons, cards, text, loading and charts.',
+        categories: ['Animation', 'UI', 'Open Source'],
+        url: 'https://dxstudio.dev/motion/',
+        keywords: ['css animation', 'ui motion', 'micro-interactions', 'motion design', 'ai prompts', 'mit'],
+    },
+    {
         name: 'Awesome UI/UX Tools',
         description:
             'Community-maintained directory of UI/UX tools, design systems, accessibility resources, and developer handoff workflows.',
