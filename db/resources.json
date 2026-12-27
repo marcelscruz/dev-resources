@@ -1,5 +1,5 @@
 {
-"count": 1599,
+"count": 1601,
 "data": [
     {
         "name": "1001 Fonts",
@@ -12002,6 +12002,20 @@
         ]
     },
     {
+        "name": "MarkupSprig",
+        "description": "XML to JSON and XML to CSV converters that run in the browser. Attributes are kept and repeated elements become arrays or rows.",
+        "categories": [
+            "Tooling"
+        ],
+        "url": "https://markupsprig.com",
+        "keywords": [
+            "xml",
+            "json",
+            "csv",
+            "converter"
+        ]
+    },
+    {
         "name": "Mastery Games",
         "description": "Learn frontend development through play, repetition, and sleep. Each game builds up your skills from the ground up using the educational process of scaffolding. You learn one new concept at a time, and leverage spaced repetition to solidify each concept.",
         "categories": [
@@ -19874,6 +19888,23 @@
             "email validation",
             "sales prospecting",
             "email deliverability"
+        ]
+    },
+    {
+        "name": "Trust Open Source Alternative",
+        "description": "Find open-source replacements for developer tools and compare licenses, self-hosting paywalls, maintenance and data export via the web, JSON or MCP.",
+        "categories": [
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://trustopensourcealternative.com",
+        "keywords": [
+            "alternatives",
+            "self-hosted",
+            "open core",
+            "license",
+            "mcp",
+            "api"
         ]
     },
     {
