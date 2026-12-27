@@ -1,5 +1,5 @@
 {
-"count": 1606,
+"count": 1608,
 "data": [
     {
         "name": "1001 Fonts",
@@ -1955,6 +1955,20 @@
             "Funding Application Tool",
             "Automated Document Generation",
             "Tender Consulting Services"
+        ]
+    },
+    {
+        "name": "BanglaTools",
+        "description": "Bengali Unicode and Bijoy text conversion tools for writers, students, and developers.",
+        "categories": [
+            "Writing"
+        ],
+        "url": "https://banglatools.com",
+        "keywords": [
+            "Bengali",
+            "Unicode",
+            "Bijoy",
+            "translation"
         ]
     },
     {
@@ -6024,6 +6038,21 @@
             "experimentation",
             "cli",
             "typescript"
+        ]
+    },
+    {
+        "name": "DiffFind",
+        "description": "DiffFind helps you compare text, documents, and API requests with AI-powered analysis for meaningful insights.",
+        "categories": [
+            "Productivity"
+        ],
+        "url": "https://difffind.com",
+        "keywords": [
+            "text comparison",
+            "ai tools",
+            "document comparison",
+            "semantic analysis",
+            "api comparison"
         ]
     },
     {
