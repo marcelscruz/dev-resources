@@ -513,6 +513,14 @@ export const resources: Resource[] = [
         keywords: ['ai agents', 'coding agents', 'multi-agent', 'collaboration', 'open source'],
     },
     {
+        name: 'Aman Jain Interview Prep',
+        description:
+            'Free interview preparation hub for ML, AI, and software engineers featuring a 16-part process playbook, an interactive 6-area readiness check, and a study-plan generator with Markdown export.',
+        categories: ['Interview', 'AI', 'Learn'],
+        url: 'https://amanjain.codes/prep/',
+        keywords: ['machine learning', 'ai engineering', 'interview prep', 'study plan', 'readiness check'],
+    },
+    {
         name: 'AmazingPlugins',
         description: 'A house of plugins for WooCommerce. Small, sharp, free tools for real store problems.',
         categories: ['CMS'],
