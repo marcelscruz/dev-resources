@@ -468,6 +468,26 @@ export const resources: Resource[] = [
         url: 'https://shiftnudge.com/',
     },
     {
+        name: 'shipcard',
+        description:
+            "Free checker for developers: see how a URL's link preview looks on 11 platforms, and whether search engines and AI assistants can read the page.",
+        categories: ['SEO'],
+        url: 'https://shipcard.blendlines.com',
+        keywords: [
+            'open graph',
+            'og image',
+            'link preview',
+            'social cards',
+            'twitter card',
+            'meta tags',
+            'robots.txt',
+            'llms.txt',
+            'sitemap',
+            'json-ld',
+            'ai search',
+        ],
+    },
+    {
         name: 'ShipFast',
         description:
             'The NextJS boilerplate with all you need to build your SaaS, AI tool, or any other web app and make your first $ online fast.',
