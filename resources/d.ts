@@ -417,6 +417,14 @@ export const resources: Resource[] = [
         keywords: ['feature flags', 'ab testing', 'experimentation', 'cli', 'typescript'],
     },
     {
+        name: 'DiffFind',
+        description:
+            'DiffFind helps you compare text, documents, and API requests with AI-powered analysis for meaningful insights.',
+        categories: ['Productivity'],
+        url: 'https://difffind.com',
+        keywords: ['text comparison', 'ai tools', 'document comparison', 'semantic analysis', 'api comparison'],
+    },
+    {
         name: 'Diploi',
         description:
             'Bootstrap full-stack apps + databases and deploy online in seconds, while skipping all DevOps or server config, with integrated support for remote development to start coding without running anything locally.',
