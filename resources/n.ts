@@ -209,6 +209,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Nijia',
+        description:
+            'Nijia is a macOS storage tool that maps disk usage and developer workspaces, then lets you review rebuildable artifacts before moving them to Trash.',
+        categories: ['Storage'],
+        url: 'https://nijia.app',
+        keywords: ['macOS', 'disk analysis', 'developer tools', 'storage cleanup'],
+    },
+    {
         name: 'Nitric',
         description: 'A fun and productive framework for building serverless apps',
         categories: ['API Building'],
