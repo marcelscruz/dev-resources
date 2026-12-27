@@ -31,6 +31,14 @@ export const resources: Resource[] = [
         url: 'https://thebootstrappedfounder.com/zero-to-sold/',
     },
     {
+        name: 'ZeroLog Pipeline Converter',
+        description:
+            'Convert CI/CD pipelines between 12 platforms, including GitHub Actions, GitLab CI and Jenkins, locally in the browser. MIT-licensed.',
+        categories: ['Tooling', 'Open Source', 'Programming'],
+        url: 'https://pipeline-converter.zerolog.ch',
+        keywords: ['ci/cd', 'github actions', 'gitlab ci', 'jenkins', 'pipeline migration', 'webassembly'],
+    },
+    {
         name: 'Zety',
         description:
             'Use this online resume maker to build your resume fast and easy. Get expert advice as you write. Download in minutes and start getting interviews.',
