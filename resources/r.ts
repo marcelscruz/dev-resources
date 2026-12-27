@@ -658,6 +658,14 @@ export const resources: Resource[] = [
         url: 'https://www.jetbrains.com/ruby/',
     },
     {
+        name: 'RunAIAPI',
+        description:
+            'Unified OpenAI- and Anthropic-compatible AI API gateway covering 47 LLM, coding, image, video, and TTS models under one USD balance, with a free no-login cost calculator, keyless pricing JSON feed, and open-source Remote/stdio MCP server.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://runaiapi.com',
+        keywords: ['ai', 'llm', 'api gateway', 'openai', 'anthropic', 'mcp', 'cost calculator', 'video api'],
+    },
+    {
         name: 'RunJS',
         description:
             'RunJS is a desktop JavaScript playground that evaluates your code as you type and gives instant feedback. Ideal for prototyping ideas or trying out new libraries.',
