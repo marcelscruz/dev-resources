@@ -1,5 +1,5 @@
 {
-"count": 1601,
+"count": 1604,
 "data": [
     {
         "name": "1001 Fonts",
@@ -1790,6 +1790,24 @@
             "Hacktoberfest"
         ],
         "url": "https://github.com/mungell/awesome-for-beginners"
+    },
+    {
+        "name": "Awesome UI Motion",
+        "description": "100 zero-dependency CSS/HTML UI motion presets with live demos, timing tokens and copy-ready AI porting prompts for buttons, cards, text, loading and charts.",
+        "categories": [
+            "Animation",
+            "UI",
+            "Open Source"
+        ],
+        "url": "https://dxstudio.dev/motion/",
+        "keywords": [
+            "css animation",
+            "ui motion",
+            "micro-interactions",
+            "motion design",
+            "ai prompts",
+            "mit"
+        ]
     },
     {
         "name": "Awesome UI/UX Tools",
@@ -18284,6 +18302,25 @@
         "url": "https://startups.gallery/"
     },
     {
+        "name": "StaticBox",
+        "description": "Real Chrome for AI agents and scripts on a US home IP, with REST, Playwright CDP and a remote MCP server. Keeps your logins. 7 days free, then $5 a month",
+        "categories": [
+            "AI",
+            "Browser",
+            "Testing"
+        ],
+        "url": "https://staticbox.co",
+        "keywords": [
+            "ai agents",
+            "mcp",
+            "playwright",
+            "cdp",
+            "browser automation",
+            "staging",
+            "claude code"
+        ]
+    },
+    {
         "name": "Stormkit",
         "description": "Stormkit integrates perfectly with your git flow. It builds, deploys and scales your javascript apps seamlessly.",
         "categories": [
@@ -20838,6 +20875,25 @@
             "eu cra",
             "supply chain security",
             "openvex"
+        ]
+    },
+    {
+        "name": "Verpeak",
+        "description": "AI search visibility, technical SEO/GEO utilities (42-bot crawler checker, robots.txt, /llms.txt, /pricing.md, JSON-LD validators), MIT starter templates, and a read-only Remote MCP server.",
+        "categories": [
+            "SEO",
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://verpeak.com/",
+        "keywords": [
+            "seo",
+            "geo",
+            "ai search",
+            "robots.txt",
+            "llms.txt",
+            "json-ld",
+            "mcp"
         ]
     },
     {
