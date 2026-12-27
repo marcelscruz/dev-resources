@@ -168,6 +168,14 @@ export const resources: Resource[] = [
         url: 'https://unlearn.dev/',
     },
     {
+        name: 'Uno',
+        description:
+            'Run commands in isolated Linux microVMs, keep development environments between sessions and deploy static sites through an API or MCP.',
+        categories: ['Cloud Computing', 'Hosting'],
+        url: 'https://uno.place/',
+        keywords: ['linux', 'microvm', 'sandbox', 'mcp'],
+    },
+    {
         name: 'Unsplash',
         description:
             'Beautiful, free images and photos that you can download and use for any project. Better than any royalty free or stock photos.',
