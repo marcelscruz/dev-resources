@@ -390,6 +390,14 @@ export const resources: Resource[] = [
         keywords: ['social', 'social media scheduler', 'ai social media', 'marketing automation'],
     },
     {
+        name: 'ThemeForge',
+        description:
+            'Free browser-based color theme converter and generator for VS Code (.vsix), Zed, Ghostty, WezTerm, Alacritty, Kitty, and iTerm2 with WCAG 2.1 AA checks.',
+        categories: ['Color', 'Editor', 'Terminal'],
+        url: 'https://suyuelab.com/themeforge/',
+        keywords: ['vscode theme', 'zed theme', 'ghostty', 'terminal theme', 'color scheme', 'wcag', 'vsix'],
+    },
+    {
         name: 'Themeselection',
         description:
             'Selected high quality, modern design, professional and easy-to-use Free Admin Dashboard Template, HTML Themes and UI Kits to create your applications faster.',
