@@ -1,5 +1,5 @@
 {
-"count": 1604,
+"count": 1605,
 "data": [
     {
         "name": "1001 Fonts",
@@ -15432,6 +15432,26 @@
             "wcag",
             "css",
             "contrast"
+        ]
+    },
+    {
+        "name": "RankNexus AI",
+        "description": "AI visibility platform helping brands get discovered across Google and AI search engines like ChatGPT, Gemini, Perplexity, and AI Overviews.",
+        "categories": [
+            "SEO"
+        ],
+        "url": "https://www.ranknexus.ai/",
+        "keywords": [
+            "AI",
+            "SEO",
+            "AEO",
+            "GEO",
+            "AI Search",
+            "Search Visibility",
+            "Digital Marketing",
+            "SaaS",
+            "Marketing",
+            "Generative AI"
         ]
     },
     {
