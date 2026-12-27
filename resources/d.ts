@@ -524,6 +524,14 @@ export const resources: Resource[] = [
         url: 'https://docusaurus.io',
     },
     {
+        name: 'DoDomain',
+        description:
+            'Custom domains for SaaS: your customers connect their own domain in one click, and DoDomain writes and verifies the DNS records.',
+        categories: ['Domain', 'Tooling'],
+        url: 'https://dodomain.io',
+        keywords: ['custom domains', 'dns', 'saas', 'api', 'sdk'],
+    },
+    {
         name: 'DOM Events',
         description: 'Learn how the DOM Event system works through exploration.',
         categories: ['Learn', 'Programming'],
