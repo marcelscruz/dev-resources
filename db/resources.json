@@ -1,5 +1,5 @@
 {
-"count": 1610,
+"count": 1611,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5019,6 +5019,23 @@
             "seo audit",
             "technical seo",
             "site crawler"
+        ]
+    },
+    {
+        "name": "CrawlRoute",
+        "description": "Curated directory of web scraping tools: open-source crawler frameworks, scraping APIs, no-code scrapers and browser automation, organized by use case.",
+        "categories": [
+            "Scraping",
+            "Tooling"
+        ],
+        "url": "https://crawlroute.com",
+        "keywords": [
+            "web scraping tools",
+            "crawler frameworks",
+            "scraping api",
+            "no-code scraper",
+            "browser automation",
+            "tools directory"
         ]
     },
     {
