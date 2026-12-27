@@ -651,14 +651,7 @@ export const resources: Resource[] = [
             'Compare residential, ISP, datacenter, and mobile proxy providers by session, geo coverage, and pricing, plus a free exit IP check and sourcing notices.',
         categories: ['Scraping', 'Tooling'],
         url: 'https://proxyvendors.com',
-        keywords: [
-            'proxy',
-            'residential proxy',
-            'isp proxy',
-            'web scraping',
-            'ip check',
-            'proxy comparison',
-        ],
+        keywords: ['proxy', 'residential proxy', 'isp proxy', 'web scraping', 'ip check', 'proxy comparison'],
     },
     {
         name: 'Pttrns',
