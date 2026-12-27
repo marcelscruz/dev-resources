@@ -45,6 +45,13 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'BanglaTools',
+        description: 'Bengali Unicode and Bijoy text conversion tools for writers, students, and developers.',
+        categories: ['Writing'],
+        url: 'https://banglatools.com',
+        keywords: ['Bengali', 'Unicode', 'Bijoy', 'translation'],
+    },
+    {
         name: 'Barra',
         description: 'Website Toolbar Built to Improve Conversion rate by simplifying UX',
         categories: ['Marketing', 'UX', 'Analytics'],
