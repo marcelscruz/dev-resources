@@ -88,6 +88,14 @@ export const resources: Resource[] = [
         keywords: ['learn to type', 'typing tutor', 'touch typing', 'keyboarding', 'online typing tutor', 'touch type'],
     },
     {
+        name: 'Rattle',
+        description:
+            "Free guide to Rattle, Anthropic's Rust-like research-preview language. Covers contracts, AnTT proofs, the x86 model, examples, and videos.",
+        categories: ['Documentation', 'Learn', 'Programming'],
+        url: 'https://rattlelang.ai/',
+        keywords: ['rattle', 'formal verification', 'programming language', 'documentation'],
+    },
+    {
         name: 'Ray.so',
         description:
             'Turn your code into beautiful images. Choose from a range of syntax colors, hide or show the background, and toggle between a dark and light window.',
