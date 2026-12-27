@@ -168,6 +168,14 @@ export const resources: Resource[] = [
         url: 'https://unlearn.dev/',
     },
     {
+        name: 'Unlimited Residential Proxy',
+        description:
+            'Residential proxies for authorized data collection, with no data caps, 4M+ IPs, and plans from 100 Mbps to 1 Gbps for 1, 7, or 30 days.',
+        categories: ['Scraping'],
+        url: 'https://unlimitedresidentialproxy.com/',
+        keywords: ['residential proxy', 'data collection', 'bandwidth', 'http', 'socks5'],
+    },
+    {
         name: 'Unsplash',
         description:
             'Beautiful, free images and photos that you can download and use for any project. Better than any royalty free or stock photos.',
