@@ -1066,6 +1066,13 @@ export const resources: Resource[] = [
         url: 'https://mycolor.space/',
     },
     {
+        name: 'ColorXprez',
+        description:
+            'Free color palette generator, WCAG AA/AAA contrast checker, and browser-based image color extractor with CSS and Tailwind exports.',
+        categories: ['Color', 'Design', 'Accessibility'],
+        url: 'https://colorxprez.com/',
+    },
+    {
         name: 'ColorZilla',
         description: 'Advanced Eyedropper, Color Picker, Gradient Generator and more.',
         categories: ['Color', 'Editor', 'Extension'],
