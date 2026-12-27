@@ -1,5 +1,5 @@
 {
-"count": 1608,
+"count": 1610,
 "data": [
     {
         "name": "1001 Fonts",
@@ -15174,6 +15174,23 @@
         ]
     },
     {
+        "name": "ProxyVendors",
+        "description": "Compare residential, ISP, datacenter, and mobile proxy providers by session, geo coverage, and pricing, plus a free exit IP check and sourcing notices.",
+        "categories": [
+            "Scraping",
+            "Tooling"
+        ],
+        "url": "https://proxyvendors.com",
+        "keywords": [
+            "proxy",
+            "residential proxy",
+            "isp proxy",
+            "web scraping",
+            "ip check",
+            "proxy comparison"
+        ]
+    },
+    {
         "name": "Pttrns",
         "description": "Check out the finest collection of design patterns, resources, mobile apps and inspiration.",
         "categories": [
@@ -22185,6 +22202,24 @@
             "Startup"
         ],
         "url": "https://thebootstrappedfounder.com/zero-to-sold/"
+    },
+    {
+        "name": "ZeroLog Pipeline Converter",
+        "description": "Convert CI/CD pipelines between 12 platforms, including GitHub Actions, GitLab CI and Jenkins, locally in the browser. MIT-licensed.",
+        "categories": [
+            "Tooling",
+            "Open Source",
+            "Programming"
+        ],
+        "url": "https://pipeline-converter.zerolog.ch",
+        "keywords": [
+            "ci/cd",
+            "github actions",
+            "gitlab ci",
+            "jenkins",
+            "pipeline migration",
+            "webassembly"
+        ]
     },
     {
         "name": "Zety",
