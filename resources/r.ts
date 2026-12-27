@@ -578,6 +578,14 @@ export const resources: Resource[] = [
         keywords: ['reverse engineering', 'rea', 'learning guide', 'cli', 'coding clients'],
     },
     {
+        name: 'Reverse UI',
+        description:
+            'Animated React components with live previews and full source code in Tailwind CSS or Emotion. 21 are free, and an MCP server adds them from your editor.',
+        categories: ['UI', 'Animation', 'Library'],
+        url: 'https://reverseui.com',
+        keywords: ['react', 'components', 'animated', 'tailwind css', 'motion', 'webgl', 'mcp'],
+    },
+    {
         name: 'Revolte',
         description:
             "Revolte's AI agents run development, testing, deployment, and production operations end to end. Not a coding assistant.",
