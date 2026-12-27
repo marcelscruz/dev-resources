@@ -51,6 +51,25 @@ export const resources: Resource[] = [
         keywords: ['color palette', 'tailwind', 'oklch', 'wcag', 'css', 'contrast'],
     },
     {
+        name: 'RankNexus AI',
+        description:
+            'AI visibility platform helping brands get discovered across Google and AI search engines like ChatGPT, Gemini, Perplexity, and AI Overviews.',
+        categories: ['SEO'],
+        url: 'https://www.ranknexus.ai/',
+        keywords: [
+            'AI',
+            'SEO',
+            'AEO',
+            'GEO',
+            'AI Search',
+            'Search Visibility',
+            'Digital Marketing',
+            'SaaS',
+            'Marketing',
+            'Generative AI',
+        ],
+    },
+    {
         name: 'RankWizard',
         description:
             'RankWizard is a programmatic SEO writer that writes your content for you. All you need is keywords and we will deliver your content in minutes.',
