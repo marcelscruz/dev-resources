@@ -1,5 +1,5 @@
 {
-"count": 1614,
+"count": 1615,
 "data": [
     {
         "name": "1001 Fonts",
@@ -12867,6 +12867,22 @@
             "postgreSQL",
             "dbaaS",
             "postgres hosting"
+        ]
+    },
+    {
+        "name": "Neckrez",
+        "description": "Cloud VPS, GPU and bare metal servers billed hourly and paid with cryptocurrency, with a REST API, CLI and Terraform provider.",
+        "categories": [
+            "Cloud Computing",
+            "Hosting"
+        ],
+        "url": "https://neckrez.tech",
+        "keywords": [
+            "vps",
+            "cloud servers",
+            "hourly billing",
+            "crypto",
+            "api"
         ]
     },
     {
