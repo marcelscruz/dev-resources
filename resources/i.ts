@@ -10,6 +10,14 @@ export const resources: Resource[] = [
         keywords: ['ios', 'app store', 'in-app purchase', 'iap', 'screenshot', 'alpha channel', 'app store connect'],
     },
     {
+        name: 'Icon Monks',
+        description:
+            'Free MIT icon library with over 6,000 icons in five weights, and packages for React, Vue, Flutter, SwiftUI and Jetpack Compose.',
+        categories: ['Icon', 'Design', 'Open Source'],
+        url: 'https://www.iconmonks.co/',
+        keywords: ['icons', 'svg icons', 'open source icons', 'react icons', 'vue icons'],
+    },
+    {
         name: 'IconAI.art',
         description:
             'Create app icons from prompts or reference images. Compare styles, refine details with comments, and export PNGs and platform icon packs.',
