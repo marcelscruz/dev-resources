@@ -139,6 +139,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'IconZebra',
+        description:
+            'Search and download 23,366 free SVG and PNG icons from 14 open-source sets. Free for commercial use, no sign-up, and no credit required.',
+        categories: ['Icon'],
+        url: 'https://www.iconzebra.com',
+        keywords: ['icons', 'svg icons', 'png icons', 'open source icons', 'free icons'],
+    },
+    {
         name: 'Icônes',
         description: 'Icon Explorer with Instant searching, powered by Iconify',
         categories: ['Icon'],
