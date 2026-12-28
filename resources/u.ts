@@ -218,6 +218,14 @@ export const resources: Resource[] = [
         keywords: ['database', 'redis', 'serverless', 'durable storage', 'low latency'],
     },
     {
+        name: 'Upwatchly',
+        description:
+            'Monitor API endpoints, websites and cron jobs, then inspect incidents through MCP or publish updates on a status page.',
+        categories: ['Tooling', 'Performance'],
+        url: 'https://upwatchly.com/',
+        keywords: ['uptime', 'monitoring', 'cron', 'status page', 'mcp'],
+    },
+    {
         name: 'Upwork',
         description:
             'Upwork connects businesses of all sizes to freelancers, independent professionals, and agencies for all their hiring needs. Scale your workforce dynamically as business needs change.',
