@@ -59,6 +59,14 @@ export const resources: Resource[] = [
         keywords: ['navigation bar', 'action bar', 'offer bar', 'floating action bar'],
     },
     {
+        name: 'Barrion',
+        description:
+            'Agentic pentesting for web apps and APIs. Run it on demand, on a schedule or from your CI/CD pipeline.',
+        categories: ['Security', 'Testing', 'AI'],
+        url: 'https://barrion.io',
+        keywords: ['penetration testing', 'pentest', 'api security', 'web app security', 'security testing'],
+    },
+    {
         name: 'BatchSet',
         description:
             'Bulk image converter in the browser: WebP, AVIF, HEIC, JPG and PNG, compress to an exact KB, resize. Includes a website image auditor. No upload.',
