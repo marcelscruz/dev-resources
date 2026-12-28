@@ -32,6 +32,14 @@ export const resources: Resource[] = [
         keywords: ['qr code', 'qr code generator', 'react', 'cli', 'image api', 'mcp', 'barcode', 'open source'],
     },
     {
+        name: 'Quasarank',
+        description:
+            'Quasarank is an SEO platform with native MCP integration, built to grow organic search rankings, click-through rate, and AI visibility.',
+        categories: ['SEO', 'Open Source', 'Tooling'],
+        url: 'https://quasarank.com',
+        keywords: ['seo', 'technical seo', 'site audit', 'mcp', 'open source', 'cli'],
+    },
+    {
         name: 'Quick Image Kit',
         description:
             'Browser-side image toolkit for web assets: compress to an exact KB target, convert JPG/PNG/WebP, resize, crop and generate multi-size favicons. Files never leave the tab.',
