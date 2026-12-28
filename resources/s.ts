@@ -925,6 +925,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Socketlist',
+        description:
+            'MCP server directory of servers from the official MCP Registry, each scored on maintenance, security hygiene and adoption.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://socketlist.com/',
+        keywords: ['mcp', 'model context protocol', 'mcp server directory', 'claude', 'cursor'],
+    },
+    {
         name: 'SOMA AI Emission Factors',
         description:
             'Python package and MCP server that estimate the carbon, energy and water of AI API calls from token counts, with integrations for LiteLLM, LangChain, LlamaIndex, Haystack, OpenTelemetry, Langfuse and Helicone. Free for non-commercial use.',
