@@ -65,6 +65,14 @@ export const resources: Resource[] = [
         url: 'https://learnui.design/tools/accessible-color-generator.html',
     },
     {
+        name: 'AccessTag',
+        description:
+            'ADA Title II, ISO 14289-1 (PDF/UA-1), and WCAG 2.2 AA accessibility auditor with a browser-local 0-import Wasm64 playground, REST API, and MCP server.',
+        categories: ['Accessibility', 'Testing', 'Tooling'],
+        url: 'https://accesstag.neuramance.com',
+        keywords: ['accessibility', 'wcag', 'pdf-ua', 'ada', 'a11y', 'wasm'],
+    },
+    {
         name: 'Achromatic',
         description:
             'Building your SaaS just got unfairly easy. Skip the noise and focus on your business with the best advanced Next.js SaaS starter kit on the market.',
