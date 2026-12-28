@@ -18,6 +18,14 @@ export const resources: Resource[] = [
         keywords: ['api', 'mcp', 'rust', '3d-bin-packing', 'cartonization', 'shipping', 'logistics', 'openapi', 'zpl'],
     },
     {
+        name: 'PageFacet',
+        description:
+            'Capture desktop and mobile screenshots of a public URL with Markdown, page metadata, and design tokens in one response.',
+        categories: ['Screenshot', 'Scraping', 'Design'],
+        url: 'https://pagefacet.dev',
+        keywords: ['screenshot', 'markdown', 'design tokens', 'viewport', 'mcp'],
+    },
+    {
         name: 'PageGuard',
         description:
             'Free all-in-one website health scanner. Checks SEO, ADA/WCAG accessibility, Core Web Vitals performance, and best practices in one scan. Paid plans add automated monitoring and alerts.',
