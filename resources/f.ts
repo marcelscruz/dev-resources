@@ -45,6 +45,14 @@ export const resources: Resource[] = [
         url: 'https://usefathom.com/',
     },
     {
+        name: 'Favicon Tools',
+        description:
+            "Free favicon generator and checker: build ICO, PNG, Apple touch and PWA icon kits, and verify a live site's favicons.",
+        categories: ['Icon', 'Image', 'Tooling'],
+        url: 'https://favicontools.com',
+        keywords: ['favicon', 'favicon generator', 'favicon checker', 'app icon', 'pwa', 'mcp'],
+    },
+    {
         name: 'favicondl',
         description:
             "Find and download any website's favicon in its best available size (SVG, PNG, ICO), bulk-download up to 100 sites, or call the free no-key favicon API.",
