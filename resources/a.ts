@@ -174,6 +174,14 @@ export const resources: Resource[] = [
         keywords: ['claude code', 'codex', 'antigravity', 'grok', 'cursor', 'session monitoring', 'developer tools'],
     },
     {
+        name: 'Agent Parts',
+        description:
+            'Find AI tools by interface, compare MCP client and server requirements, and check setup steps against publisher documentation.',
+        categories: ['AI', 'Tooling', 'Documentation'],
+        url: 'https://agentparts.dev/',
+        keywords: ['mcp', 'coding agents', 'agent tools', 'api discovery', 'client compatibility'],
+    },
+    {
         name: 'Agent Security',
         description: 'Security for AI agents',
         categories: ['Security', 'AI', 'Newsletter'],
