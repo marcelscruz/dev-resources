@@ -232,7 +232,7 @@ export const resources: Resource[] = [
     {
         name: 'UseAITools LLMs.txt & GEO',
         description:
-            'Open-source llms.txt generator, AI search GEO checklist, and schema audit templates for developer docs and B2B websites.',
+            'WordPress plugin that generates a dynamic /llms.txt file and can add optional AI crawler rules to robots.txt.',
         categories: ['SEO', 'AI', 'Open Source'],
         url: 'https://github.com/xiaomo945/useaitools-llms-txt-geo',
         keywords: ['llms-txt', 'geo', 'ai-search', 'seo', 'open-source'],
