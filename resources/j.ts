@@ -23,6 +23,14 @@ export const resources: Resource[] = [
         url: 'https://www.heavybit.com/library/podcasts/jamstack-radio/',
     },
     {
+        name: 'Jarbird',
+        description:
+            'OpenRouter-compatible Claude and GPT API router with live relay pricing feed (/api/v1/sightings) and open-source bill-diff CLI.',
+        categories: ['AI', 'API Building'],
+        url: 'https://jarbird.com',
+        keywords: ['ai', 'llm', 'openrouter', 'claude', 'api'],
+    },
+    {
         name: 'JavaScript for impatient programmers',
         description:
             'This book makes JavaScript less challenging to learn for newcomers, by offering a modern view that is as consistent as possible.',
