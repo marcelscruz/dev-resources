@@ -832,6 +832,14 @@ export const resources: Resource[] = [
         keywords: ['website templates', 'free website templates'],
     },
     {
+        name: 'AuditSeal',
+        description:
+            'Local WCAG 2.2 AA and EU EAA accessibility auditor for Chrome, Edge, Firefox, and WordPress with bundled axe-core, cropped evidence, and contrast fixes.',
+        categories: ['Accessibility', 'Extension', 'Testing'],
+        url: 'https://auditseal.newideas.cc',
+        keywords: ['accessibility', 'wcag', 'eaa', 'a11y', 'axe-core', 'contrast checker', 'wordpress'],
+    },
+    {
         name: 'Authentic Jobs',
         description: 'The leading job board for designers, developers, and creative pros.',
         categories: ['Job'],
