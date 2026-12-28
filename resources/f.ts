@@ -209,6 +209,14 @@ export const resources: Resource[] = [
         url: 'https://www.flaticon.com',
     },
     {
+        name: 'Flatkey',
+        description:
+            'OpenAI-compatible API for DeepSeek, Kimi, Qwen, GLM and Gemini chat models, plus image and video generation and an MCP server. Prepaid, pay per use.',
+        categories: ['AI', 'API Building'],
+        url: 'https://flatkey.ai',
+        keywords: ['llm', 'openai compatible', 'deepseek', 'kimi', 'image generation', 'video generation', 'mcp'],
+    },
+    {
         name: 'Fleexy',
         description:
             'Fleexy is a product company specializing in the development of easy-to-use microapps for businesses. Our microapps are backed by thousands of hours of development and continuous improvement, ensuring that your project stays up-to-date with the latest features and advancements.',
