@@ -609,6 +609,14 @@ export const resources: Resource[] = [
         keywords: ['file sharing', 'file transfer', 'file hosting'],
     },
     {
+        name: 'DropRouter',
+        description:
+            'One API for GPT, Claude, Gemini and more. Works with OpenAI and Anthropic clients and shows the live price of every model.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://droprouter.com',
+        keywords: ['llm', 'api gateway', 'openai', 'anthropic', 'claude code', 'codex'],
+    },
+    {
         name: 'Droxy AI',
         description: 'Customer facing AI agents for your business',
         categories: ['AI', 'Productivity', 'Marketing'],
