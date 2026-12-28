@@ -1,5 +1,5 @@
 {
-"count": 1621,
+"count": 1624,
 "data": [
     {
         "name": "1001 Fonts",
@@ -6317,6 +6317,24 @@
         ]
     },
     {
+        "name": "DotRelay",
+        "description": "Under-2 KB cookie-less web analytics on Cloudflare edge with a hosted MCP server, one-prompt agent setup, and Meta/TikTok conversion relay.",
+        "categories": [
+            "Analytics",
+            "Marketing",
+            "Tooling"
+        ],
+        "url": "https://dotrelay.app",
+        "keywords": [
+            "analytics",
+            "cookie-less",
+            "mcp",
+            "cloudflare",
+            "web analytics",
+            "privacy"
+        ]
+    },
+    {
         "name": "Dracula theme",
         "description": "Dracula is a color scheme for code editors and terminal emulators such as Vim, Notepad++, iTerm, VSCode, Terminal.app, ZSH, and much more.",
         "categories": [
@@ -10403,6 +10421,22 @@
             "Programming"
         ],
         "url": "https://www.heavybit.com/library/podcasts/jamstack-radio/"
+    },
+    {
+        "name": "Jarbird",
+        "description": "OpenRouter-compatible Claude and GPT API router with live relay pricing feed (/api/v1/sightings) and open-source bill-diff CLI.",
+        "categories": [
+            "AI",
+            "API Building"
+        ],
+        "url": "https://jarbird.com",
+        "keywords": [
+            "ai",
+            "llm",
+            "openrouter",
+            "claude",
+            "api"
+        ]
     },
     {
         "name": "JavaScript for impatient programmers",
@@ -20783,6 +20817,22 @@
             "serverless",
             "durable storage",
             "low latency"
+        ]
+    },
+    {
+        "name": "Upwatchly",
+        "description": "Monitor API endpoints, websites and cron jobs, then inspect incidents through MCP or publish updates on a status page.",
+        "categories": [
+            "Tooling",
+            "Performance"
+        ],
+        "url": "https://upwatchly.com/",
+        "keywords": [
+            "uptime",
+            "monitoring",
+            "cron",
+            "status page",
+            "mcp"
         ]
     },
     {
