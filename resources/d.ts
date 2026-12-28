@@ -493,6 +493,13 @@ export const resources: Resource[] = [
         url: 'https://divjoy.com/',
     },
     {
+        name: 'DNS.Tools',
+        description: 'DNS, WHOIS, SSL and email security lookups for any domain, with a REST API and MCP server.',
+        categories: ['Domain', 'Tooling'],
+        url: 'https://dns.tools',
+        keywords: ['dns', 'whois', 'ssl', 'dmarc'],
+    },
+    {
         name: 'docs-to-rag',
         description:
             'Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader.',
