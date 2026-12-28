@@ -68,6 +68,14 @@ export const resources: Resource[] = [
         keywords: ['cro', 'conversion rate optimization', 'landing pages', 'cro audit'],
     },
     {
+        name: 'Panda Federation',
+        description:
+            'Open-source Python MCP servers, pay-per-event Apify Actors, and free browser tools for official public data: citations, federal grants, NPI, and DNS audits.',
+        categories: ['AI', 'Scraping', 'Tooling'],
+        url: 'https://pandafederation.com/',
+        keywords: ['mcp', 'public data', 'apify', 'citation checker', 'dns security', 'grants', 'ai agents'],
+    },
+    {
         name: 'Panoply',
         description: 'Independent directory of data tools',
         categories: ['Analytics', 'Database', 'Tooling'],
