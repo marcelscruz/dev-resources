@@ -99,6 +99,14 @@ export const resources: Resource[] = [
         url: 'https://grid.layoutit.com/',
     },
     {
+        name: 'LaunchQA Pre-Launch Website Check',
+        description:
+            'Free, open-source GitHub Action and CLI that checks up to 10 website pages for noindex tags, broken links and browser errors.',
+        categories: ['Testing', 'SEO', 'Open Source'],
+        url: 'https://github.com/davonwil3/launchqa-prelaunch-check',
+        keywords: ['website testing', 'pre-launch', 'broken links', 'github actions'],
+    },
+    {
         name: 'Learn CSS',
         description: 'An evergreen CSS course and reference to level up your web styling expertise.',
         categories: ['Learn', 'Programming'],
