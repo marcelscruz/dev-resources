@@ -1,5 +1,5 @@
 {
-"count": 1620,
+"count": 1621,
 "data": [
     {
         "name": "1001 Fonts",
@@ -16906,6 +16906,24 @@
             "app",
             "screen",
             "recorder"
+        ]
+    },
+    {
+        "name": "Screenmint",
+        "description": "Create thumbnails for a site directory, record scrolling product demos or generate social previews using a REST API. Includes a Postman collection.",
+        "categories": [
+            "Screenshot",
+            "Video",
+            "Image"
+        ],
+        "url": "https://screenmint.dev/",
+        "keywords": [
+            "screenshot api",
+            "web page",
+            "thumbnails",
+            "open graph",
+            "pdf",
+            "mp4"
         ]
     },
     {
