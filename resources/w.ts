@@ -153,6 +153,14 @@ export const resources: Resource[] = [
         keywords: ['html', 'css', 'javascript', 'development'],
     },
     {
+        name: 'WebDataEval',
+        description:
+            'Open-source 11-vendor AI web scraping API cost calculator and audited 1x-75x credit multiplier benchmarks for RAG and MCP builders.',
+        categories: ['AI', 'Scraping', 'Tooling'],
+        url: 'https://webdataeval.com',
+        keywords: ['web scraping', 'rag', 'ai agents', 'mcp', 'pricing calculator', 'benchmarks', 'open source'],
+    },
+    {
         name: 'WebExtract',
         description:
             'API and hosted MCP server that turn a web page into clean Markdown or structured JSON (product, price, tables, metadata). 20 free calls/day per IP.',
