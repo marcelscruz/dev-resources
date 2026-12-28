@@ -632,6 +632,14 @@ export const resources: Resource[] = [
         keywords: ['website builder', 'content management system', 'CMS', 'open source'],
     },
     {
+        name: 'DSH Explore',
+        description:
+            'Explore interactive AI projects, test 3D controls in the browser and draft credited remix prompts in DeepSeek Harness.',
+        categories: ['AI', 'Inspiration', 'Programming'],
+        url: 'https://dshapp.ai/',
+        keywords: ['DeepSeek Harness', 'creative coding', 'prototyping', '3D', 'interaction design'],
+    },
+    {
         name: 'DSH Plugins',
         description:
             'An independent, human-reviewed directory for discovering DeepSeek Harness plugins, comparing installation paths, and inspecting public source and README notes.',
