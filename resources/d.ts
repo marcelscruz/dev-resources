@@ -190,6 +190,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Depot',
+        description:
+            'Managed GitHub Actions runners, remote container image builds and a shared build cache for faster CI. Also has cloud sandboxes for coding agents.',
+        categories: ['Cloud Computing', 'Testing', 'Tooling'],
+        url: 'https://depot.dev',
+        keywords: ['ci', 'cicd', 'github actions', 'runners', 'docker', 'build cache', 'sandbox'],
+    },
+    {
         name: 'Design Resources',
         description: 'A curated list of the best design resources handpicked from around the web.',
         categories: ['Design', 'UI'],
