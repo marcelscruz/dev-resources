@@ -457,6 +457,26 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Fontsona',
+        description:
+            'MCP server and web tools that give AI coding tools your fonts, type scale and language pairings as ready-to-paste CSS.',
+        categories: ['Font', 'AI', 'Tooling'],
+        url: 'https://fontsona.ai',
+        keywords: [
+            'fonts',
+            'typography',
+            'font pairing',
+            'type scale',
+            'web fonts',
+            'css',
+            'tailwind',
+            'cjk fonts',
+            'mcp server',
+            'claude code',
+            'codex',
+        ],
+    },
+    {
         name: 'FontSpark',
         description:
             'Fontspark is the best place for you. We are providing all the latest and professional free fonts for download that you can use on your projects.',
