@@ -198,6 +198,14 @@ export const resources: Resource[] = [
         keywords: ['svg', 'svg optimizer', 'react', 'jsx', 'minify', 'frontend', 'icons'],
     },
     {
+        name: 'Depot',
+        description:
+            'Managed GitHub Actions runners, remote container image builds and a shared build cache for faster CI. Also has cloud sandboxes for coding agents.',
+        categories: ['Cloud Computing', 'Testing', 'Tooling'],
+        url: 'https://depot.dev',
+        keywords: ['ci', 'cicd', 'github actions', 'runners', 'docker', 'build cache', 'sandbox'],
+    },
+    {
         name: 'Design Resources',
         description: 'A curated list of the best design resources handpicked from around the web.',
         categories: ['Design', 'UI'],
@@ -425,6 +433,14 @@ export const resources: Resource[] = [
         keywords: ['feature flags', 'ab testing', 'experimentation', 'cli', 'typescript'],
     },
     {
+        name: 'DiffFind',
+        description:
+            'DiffFind helps you compare text, documents, and API requests with AI-powered analysis for meaningful insights.',
+        categories: ['Productivity'],
+        url: 'https://difffind.com',
+        keywords: ['text comparison', 'ai tools', 'document comparison', 'semantic analysis', 'api comparison'],
+    },
+    {
         name: 'Diploi',
         description:
             'Bootstrap full-stack apps + databases and deploy online in seconds, while skipping all DevOps or server config, with integrated support for remote development to start coding without running anything locally.',
@@ -556,6 +572,14 @@ export const resources: Resource[] = [
         keywords: ['dotnet', 'remote', 'jobs'],
     },
     {
+        name: 'DotRelay',
+        description:
+            'Under-2 KB cookie-less web analytics on Cloudflare edge with a hosted MCP server, one-prompt agent setup, and Meta/TikTok conversion relay.',
+        categories: ['Analytics', 'Marketing', 'Tooling'],
+        url: 'https://dotrelay.app',
+        keywords: ['analytics', 'cookie-less', 'mcp', 'cloudflare', 'web analytics', 'privacy'],
+    },
+    {
         name: 'Dracula theme',
         description:
             'Dracula is a color scheme for code editors and terminal emulators such as Vim, Notepad++, iTerm, VSCode, Terminal.app, ZSH, and much more.',
@@ -591,6 +615,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Productivity'],
         url: 'https://drop.space/',
         keywords: ['file sharing', 'file transfer', 'file hosting'],
+    },
+    {
+        name: 'DropRouter',
+        description:
+            'One API for GPT, Claude, Gemini and more. Works with OpenAI and Anthropic clients and shows the live price of every model.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://droprouter.com',
+        keywords: ['llm', 'api gateway', 'openai', 'anthropic', 'claude code', 'codex'],
     },
     {
         name: 'Droxy AI',
