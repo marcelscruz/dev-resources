@@ -1,5 +1,5 @@
 {
-"count": 1618,
+"count": 1620,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5703,6 +5703,25 @@
             "github docs automation",
             "llm documentation update",
             "ai technical writer"
+        ]
+    },
+    {
+        "name": "Depot",
+        "description": "Managed GitHub Actions runners, remote container image builds and a shared build cache for faster CI. Also has cloud sandboxes for coding agents.",
+        "categories": [
+            "Cloud Computing",
+            "Testing",
+            "Tooling"
+        ],
+        "url": "https://depot.dev",
+        "keywords": [
+            "ci",
+            "cicd",
+            "github actions",
+            "runners",
+            "docker",
+            "build cache",
+            "sandbox"
         ]
     },
     {
@@ -11600,6 +11619,25 @@
             "Logo"
         ],
         "url": "https://looka.com"
+    },
+    {
+        "name": "Lookproof",
+        "description": "Checks for a domain's SPF, DKIM, DMARC, DNS, TLS and HTTP headers, as an API, an MCP server and free browser tools. Each problem comes with an explanation.",
+        "categories": [
+            "Email",
+            "Domain",
+            "Security"
+        ],
+        "url": "https://lookproof.dev",
+        "keywords": [
+            "spf",
+            "dkim",
+            "dmarc",
+            "dns",
+            "tls",
+            "mcp",
+            "api"
+        ]
     },
     {
         "name": "Lorem Picsum",
