@@ -651,6 +651,14 @@ export const resources: Resource[] = [
         keywords: ['postgresql', 'backup', 'recovery', 'restore testing', 'database'],
     },
     {
+        name: 'rstream',
+        description:
+            'rstream routes traffic to services on private networks through outbound tunnels. Publish a service at a public URL or keep it private and connect by name.',
+        categories: ['Cloud Computing', 'Tooling'],
+        url: 'https://rstream.io',
+        keywords: ['tunneling', 'private services', 'Kubernetes', 'remote access', 'MCP'],
+    },
+    {
         name: 'RubyMine',
         description:
             'The Ruby and Rails IDE with first-class support for Ruby and Rails, JavaScript and CoffeeScript, ERB and HAML, CSS, Sass and Less, and more.',
