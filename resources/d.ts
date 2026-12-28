@@ -409,6 +409,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Diaphano Data',
+        description:
+            'Run 75+ pay-per-event web scrapers and structured JSON data APIs for Meta Ads, Kalshi, Polymarket, Reddit, and B2B leads via REST, Python, Node.js, or MCP.',
+        categories: ['API Building', 'AI', 'Scraping'],
+        url: 'https://diaphano.us',
+        keywords: ['api', 'mcp', 'web scraping', 'json', 'data', 'apify', 'ai agents', 'prediction markets'],
+    },
+    {
         name: 'DidItReset',
         description:
             'Free web tracker of verified OpenAI Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.',
