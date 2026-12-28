@@ -660,6 +660,25 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'MyAgents',
+        description:
+            'Open-source (Apache-2.0) local-first desktop AI agent workbench for macOS & Windows running Claude Code, Codex, and DeepSeek Harness with script-gated tasks.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://myagents.io',
+        keywords: [
+            'ai agents',
+            'claude code',
+            'codex',
+            'deepseek',
+            'mcp',
+            'tauri',
+            'rust',
+            'desktop workbench',
+            'local-first',
+            'automation',
+        ],
+    },
+    {
         name: 'MyPerfectResume',
         description: 'Create a perfect resume in just minutes and land the job you deserve. It',
         categories: ['Resume'],
