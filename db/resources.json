@@ -1,5 +1,5 @@
 {
-"count": 1628,
+"count": 1629,
 "data": [
     {
         "name": "1001 Fonts",
@@ -4514,6 +4514,16 @@
             "Color"
         ],
         "url": "https://mycolor.space/"
+    },
+    {
+        "name": "ColorXprez",
+        "description": "Free color palette generator, WCAG AA/AAA contrast checker, and browser-based image color extractor with CSS and Tailwind exports.",
+        "categories": [
+            "Color",
+            "Design",
+            "Accessibility"
+        ],
+        "url": "https://colorxprez.com/"
     },
     {
         "name": "ColorZilla",
