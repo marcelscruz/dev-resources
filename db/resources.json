@@ -1,5 +1,5 @@
 {
-"count": 1636,
+"count": 1638,
 "data": [
     {
         "name": "1001 Fonts",
@@ -12589,6 +12589,26 @@
         "url": "https://www.microsoft.com/en-us/sql-server"
     },
     {
+        "name": "MileArc",
+        "description": "Free, unauthenticated CORS JSON REST API (/api/), stateless Streamable HTTP MCP server (/mcp/), and MIT WGS-84 geodesic library covering 4,080+ scheduled airports.",
+        "categories": [
+            "API Building",
+            "Open Source",
+            "AI"
+        ],
+        "url": "https://flightmilecalculator.com/",
+        "keywords": [
+            "api",
+            "mcp",
+            "geodesic",
+            "wgs84",
+            "airports",
+            "distance",
+            "cors",
+            "json"
+        ]
+    },
+    {
         "name": "MinifyAssets",
         "description": "Free browser-based tools to minify, format, and validate CSS, JavaScript, HTML, JSON, and more — nothing leaves your browser.",
         "categories": [
@@ -13576,6 +13596,24 @@
             "video generation",
             "mcp",
             "vps"
+        ]
+    },
+    {
+        "name": "Nodox",
+        "description": "Sandbox APIs compatible with Stripe, Slack, OpenAI and others that return 429s, 5xx errors and duplicate webhooks on request, to test retries.",
+        "categories": [
+            "Testing",
+            "API Building",
+            "AI"
+        ],
+        "url": "https://www.nodox.ai",
+        "keywords": [
+            "mock api",
+            "sandbox",
+            "rate limit",
+            "webhooks",
+            "ai agents",
+            "mcp"
         ]
     },
     {
