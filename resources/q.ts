@@ -53,4 +53,12 @@ export const resources: Resource[] = [
         categories: ['Editor', 'Extension'],
         url: 'https://quokkajs.com/',
     },
+    {
+        name: 'QuorumProof',
+        description:
+            'Database migration testing, offline SHA-256/Ed25519 release verifier CLI, open-source comparison browser, and public read-only MCP server.',
+        categories: ['Testing', 'Tooling', 'Security'],
+        url: 'https://quorumproof.com',
+        keywords: ['database migration', 'sha256', 'ed25519', 'rounding', 'mcp', 'testing', 'cli'],
+    },
 ]
