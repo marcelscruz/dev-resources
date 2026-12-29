@@ -1,5 +1,5 @@
 {
-"count": 1644,
+"count": 1645,
 "data": [
     {
         "name": "1001 Fonts",
@@ -13855,6 +13855,24 @@
             "Analytics"
         ],
         "url": "https://www.offen.dev/"
+    },
+    {
+        "name": "OfferWoo",
+        "description": "Resume-grounded technical interview prep & real-time coaching for engineers (macOS 15+, Windows 10/11, Web). 30m/14d free trial; one-time packs from $39.99.",
+        "categories": [
+            "Interview",
+            "AI",
+            "Productivity"
+        ],
+        "url": "https://offerwoo.com/en/",
+        "keywords": [
+            "interview prep",
+            "system design",
+            "coding interview",
+            "macos",
+            "windows",
+            "ai assistant"
+        ]
     },
     {
         "name": "Offline GIF Editor",
