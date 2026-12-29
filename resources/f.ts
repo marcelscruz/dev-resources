@@ -203,6 +203,14 @@ export const resources: Resource[] = [
         url: 'https://www.fiverr.com/',
     },
     {
+        name: 'FlashJSON',
+        description:
+            'Free JSON, YAML and CSV tools that run in your browser: formatter, diff, repair, converters and a cron explainer. Your data is not uploaded.',
+        categories: ['Tooling', 'Browser'],
+        url: 'https://flashjson.dev/',
+        keywords: ['json', 'yaml', 'csv', 'json formatter', 'json diff', 'client-side'],
+    },
+    {
         name: 'Flaticon',
         description: 'Download all icons in SVG, PSD, PNG, EPS format or as webfonts.',
         categories: ['Icon'],
