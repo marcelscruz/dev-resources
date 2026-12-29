@@ -1237,6 +1237,14 @@ export const resources: Resource[] = [
         keywords: ['student verification', 'saml', 'sso', 'edugain', 'university login', 'better-auth', 'auth', 'api'],
     },
     {
+        name: 'StyleLens',
+        description:
+            'Inspect CSS tokens, Tailwind classes, fonts, SVGs and WCAG contrast on any live URL or in your browser, with one-click token exports.',
+        categories: ['Accessibility', 'Color', 'Extension'],
+        url: 'https://stylelens.windseed.app',
+        keywords: ['css', 'tailwind', 'wcag', 'contrast', 'design tokens', 'svg', 'accessibility'],
+    },
+    {
         name: 'StyleShout',
         description:
             'Browse our collection of premium-like high-quality free website templates. Beautifully handcrafted designs. The best free website templates you can download.',
