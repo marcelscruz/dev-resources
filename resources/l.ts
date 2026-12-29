@@ -487,6 +487,14 @@ export const resources: Resource[] = [
         keywords: ['python', 'lucene', 'elasticsearch', 'query parser', 'search', 'dsl', 'developer tools'],
     },
     {
+        name: 'Luroa',
+        description:
+            'Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. Includes OpenAPI 3.1 REST endpoints and Hosted Streamable HTTP MCP.',
+        categories: ['AI', 'Animation', 'Audio', 'Image'],
+        url: 'https://luroa.ai/first-and-last-frame-ai-video',
+        keywords: ['two frame video transition AI', 'ai video generator', 'ai image generator', 'mcp', 'openapi'],
+    },
+    {
         name: 'Luthor',
         description: 'Grow organic traffic with programmatic SEO at scale.',
         categories: ['Marketing', 'SEO', 'AI'],
