@@ -2,6 +2,13 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'B2B SaaS Pricing & LLMs.txt Dataset',
+        categories: ['Public APIs', 'Tooling', 'Open Source'],
+        description:
+            'Open-source MIT dataset and JSON feed tracking B2B SaaS pricing tiers, auto-renewal windows, and AI credit limits.',
+        url: 'https://github.com/xiaomo945/b2b-saas-pricing-llms-txt-dataset',
+    },
+    {
         name: 'Backlink Checker',
         description:
             "With the world's biggest index of live backlinks (over 15 trillion), Ahrefs Backlink Checker will show you the most complete backlink profile for any website.",
