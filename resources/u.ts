@@ -218,6 +218,14 @@ export const resources: Resource[] = [
         keywords: ['database', 'redis', 'serverless', 'durable storage', 'low latency'],
     },
     {
+        name: 'UpvotePulse',
+        description:
+            'Read-only public Reddit data API, private Atom 1.0 feeds, webhooks, and 7-tool hosted MCP server. Unaffiliated with Reddit, Inc.',
+        categories: ['Scraping', 'Social Media', 'Tooling'],
+        url: 'https://upvotepulse.com/',
+        keywords: ['reddit', 'api', 'mcp', 'webhooks', 'atom-feed'],
+    },
+    {
         name: 'Upwatchly',
         description:
             'Monitor API endpoints, websites and cron jobs, then inspect incidents through MCP or publish updates on a status page.',
