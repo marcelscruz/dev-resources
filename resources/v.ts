@@ -334,6 +334,14 @@ export const resources: Resource[] = [
         keywords: ['unit testing', 'vite', 'vitest', 'test runner', 'javascript', 'typescript', 'esm', 'fast testing'],
     },
     {
+        name: 'VoceText',
+        description:
+            'Browser audio/video transcription to timestamped JSON, SRT, VTT, TXT, DOCX & PDF using local Ogg/Opus extraction, Whisper & Nova-3.',
+        categories: ['AI', 'Audio', 'Productivity'],
+        url: 'https://vocetext.com',
+        keywords: ['transcription', 'speech to text', 'srt', 'vtt', 'json', 'whisper', 'opus', 'audio'],
+    },
+    {
         name: 'Voibe',
         description: 'Fast, private, on device AI voice dictation app for Mac',
         categories: ['Productivity', 'AI', 'Writing'],
