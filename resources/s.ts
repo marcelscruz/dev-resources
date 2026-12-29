@@ -876,6 +876,14 @@ export const resources: Resource[] = [
         keywords: ['developer tool', 'api', 'youtube api', 'tiktok api'],
     },
     {
+        name: 'SocialScrape',
+        description:
+            'API for social media data. Read profiles, posts, comments, search results, ads and transcripts from 29 platforms in one JSON format, with Python and Node SDKs.',
+        categories: ['Scraping', 'Social Media', 'API Building'],
+        url: 'https://socialscrape.dev/',
+        keywords: ['developer tool', 'api', 'social media api', 'tiktok api', 'instagram api', 'mcp'],
+    },
+    {
         name: 'Soft Skills Engineering',
         description:
             'It takes more than great code to be a great engineer. Soft Skills Engineering is a weekly advice podcast for software developers about the non-technical stuff that goes into being a great software developer.',
