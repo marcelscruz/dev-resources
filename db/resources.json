@@ -1,5 +1,5 @@
 {
-"count": 1632,
+"count": 1635,
 "data": [
     {
         "name": "1001 Fonts",
@@ -1101,6 +1101,23 @@
             "multi-agent",
             "collaboration",
             "open source"
+        ]
+    },
+    {
+        "name": "Aman Jain Interview Prep",
+        "description": "Free interview preparation hub for ML, AI, and software engineers featuring a 16-part process playbook, an interactive 6-area readiness check, and a study-plan generator with Markdown export.",
+        "categories": [
+            "Interview",
+            "AI",
+            "Learn"
+        ],
+        "url": "https://amanjain.codes/prep/",
+        "keywords": [
+            "machine learning",
+            "ai engineering",
+            "interview prep",
+            "study plan",
+            "readiness check"
         ]
     },
     {
@@ -3088,6 +3105,22 @@
         ]
     },
     {
+        "name": "CapRounds",
+        "description": "Collect client annotations on staging websites and export revision tasks for Claude Code or Cursor.",
+        "categories": [
+            "Freelance",
+            "Productivity"
+        ],
+        "url": "https://caprounds.com/",
+        "keywords": [
+            "web development",
+            "staging",
+            "client feedback",
+            "Claude Code",
+            "Cursor"
+        ]
+    },
+    {
         "name": "Carbium",
         "description": "Solana RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and a quote API, with SDKs for TypeScript, Python, Rust and Go, a CLI and an MCP server.",
         "categories": [
@@ -3655,6 +3688,23 @@
             "image generation",
             "video generation",
             "creative tools"
+        ]
+    },
+    {
+        "name": "Claude Certification Practice Exams",
+        "description": "Free, unofficial Claude practice exams with explanations for developers working on API integrations, agent workflows and tool use.",
+        "categories": [
+            "AI",
+            "Learn"
+        ],
+        "url": "https://szymonpaluch.com/claude-certification-practice-exams",
+        "keywords": [
+            "claude",
+            "certification",
+            "practice exams",
+            "ccdv-f",
+            "ccar-f",
+            "mcp"
         ]
     },
     {
