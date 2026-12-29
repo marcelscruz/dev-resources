@@ -404,16 +404,7 @@ export const resources: Resource[] = [
             'Free, unauthenticated CORS JSON REST API (/api/), stateless Streamable HTTP MCP server (/mcp/), and MIT WGS-84 geodesic library covering 4,080+ scheduled airports.',
         categories: ['API Building', 'Open Source', 'AI'],
         url: 'https://flightmilecalculator.com/',
-        keywords: [
-            'api',
-            'mcp',
-            'geodesic',
-            'wgs84',
-            'airports',
-            'distance',
-            'cors',
-            'json',
-        ],
+        keywords: ['api', 'mcp', 'geodesic', 'wgs84', 'airports', 'distance', 'cors', 'json'],
     },
     {
         name: 'MinifyAssets',
