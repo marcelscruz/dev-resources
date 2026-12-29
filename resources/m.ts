@@ -531,7 +531,7 @@ export const resources: Resource[] = [
     {
         name: 'MockupTrace',
         description:
-            'Overlay a Figma mockup on a live website to check pixel perfect implementation. Free Chrome and Edge extension, runs locally.',
+            'Overlay a Figma mockup on a live website to check pixel perfect implementation. Free Chrome, Edge, and Firefox extension, runs locally.',
         categories: ['Extension', 'Design', 'Testing'],
         url: 'https://mockuptrace.com',
         keywords: ['pixel perfect', 'design overlay', 'figma', 'design to code', 'visual qa', 'browser extension'],
