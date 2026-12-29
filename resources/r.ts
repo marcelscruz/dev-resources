@@ -386,6 +386,14 @@ export const resources: Resource[] = [
         url: 'https://cassidoo.co/newsletter/',
     },
     {
+        name: 'Renderzy',
+        description:
+            'Pay-per-clip AI video and image generation studio and REST API for MiniMax H3, HappyWan (48kHz audio), Wan 3.0, Qwen Image 2.1, and Seedream 5.5 with never-expiring credit packs.',
+        categories: ['AI', 'API Building'],
+        url: 'https://renderzy.com',
+        keywords: ['ai video', 'ai image', 'rest api', 'minimax h3', 'wan 3.0', 'happywan', 'pay per use'],
+    },
+    {
         name: 'Rene Rehme',
         description: 'A web developer blog by Rene Rehme. This blog is about front- and backend techniques.',
         categories: ['Personal Website'],
