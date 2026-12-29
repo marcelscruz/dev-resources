@@ -128,6 +128,14 @@ export const resources: Resource[] = [
         keywords: ['markdown', 'pdf', 'docx', 'csv', 'file conversion', 'documentation'],
     },
     {
+        name: 'Findadomain',
+        description:
+            'Names for a project whose domain is still free, checked at the registries. JSON feeds, an MCP server and a plugin for coding assistants. No account.',
+        categories: ['Domain'],
+        url: 'https://findadomain.name',
+        keywords: ['domain name', 'domain search', 'mcp server', 'project name'],
+    },
+    {
         name: 'FinetuneFast',
         description: 'Finetune ML models in days, not weeks',
         categories: ['AI', 'Productivity', 'Programming'],
