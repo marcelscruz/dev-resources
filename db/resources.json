@@ -1,5 +1,5 @@
 {
-"count": 1641,
+"count": 1643,
 "data": [
     {
         "name": "1001 Fonts",
@@ -8016,6 +8016,29 @@
         ]
     },
     {
+        "name": "Fontsona",
+        "description": "MCP server and web tools that give AI coding tools your fonts, type scale and language pairings as ready-to-paste CSS.",
+        "categories": [
+            "Font",
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://fontsona.ai",
+        "keywords": [
+            "fonts",
+            "typography",
+            "font pairing",
+            "type scale",
+            "web fonts",
+            "css",
+            "tailwind",
+            "cjk fonts",
+            "mcp server",
+            "claude code",
+            "codex"
+        ]
+    },
+    {
         "name": "FontSpark",
         "description": "Fontspark is the best place for you. We are providing all the latest and professional free fonts for download that you can use on your projects.",
         "categories": [
@@ -14583,6 +14606,25 @@
             "conversion rate optimization",
             "landing pages",
             "cro audit"
+        ]
+    },
+    {
+        "name": "Panda Federation",
+        "description": "Open-source Python MCP servers, pay-per-event Apify Actors, and free browser tools for official public data: citations, federal grants, NPI, and DNS audits.",
+        "categories": [
+            "AI",
+            "Scraping",
+            "Tooling"
+        ],
+        "url": "https://pandafederation.com/",
+        "keywords": [
+            "mcp",
+            "public data",
+            "apify",
+            "citation checker",
+            "dns security",
+            "grants",
+            "ai agents"
         ]
     },
     {
