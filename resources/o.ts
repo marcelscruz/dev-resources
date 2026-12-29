@@ -36,6 +36,14 @@ export const resources: Resource[] = [
         url: 'https://www.offen.dev/',
     },
     {
+        name: 'OfferWoo',
+        description:
+            'Resume-grounded technical interview prep & real-time coaching for engineers (macOS 15+, Windows 10/11, Web). 30m/14d free trial; one-time packs from $39.99.',
+        categories: ['Interview', 'AI', 'Productivity'],
+        url: 'https://offerwoo.com/en/',
+        keywords: ['interview prep', 'system design', 'coding interview', 'macos', 'windows', 'ai assistant'],
+    },
+    {
         name: 'Offline GIF Editor',
         description:
             'Browser-local offline GIF, WebP, APNG, and MP4 toolkit for developers to compress README/PR demo recordings, inspect frames, remove backgrounds, and export sprite sheets with zero server uploads.',
