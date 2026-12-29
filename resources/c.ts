@@ -429,6 +429,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Claude Certification Practice Exams',
+        description:
+            'Free, unofficial Claude practice exams with explanations for developers working on API integrations, agent workflows and tool use.',
+        categories: ['AI', 'Learn'],
+        url: 'https://szymonpaluch.com/claude-certification-practice-exams',
+        keywords: ['claude', 'certification', 'practice exams', 'ccdv-f', 'ccar-f', 'mcp'],
+    },
+    {
         name: 'CleanIP.cc',
         description:
             'Free browser-vs-terminal network exit checker for developers running local CLIs and coding agents: IP type, ASN, WebRTC, and timezone/locale alignment.',
