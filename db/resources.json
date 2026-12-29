@@ -1,5 +1,5 @@
 {
-"count": 1638,
+"count": 1641,
 "data": [
     {
         "name": "1001 Fonts",
@@ -2689,6 +2689,26 @@
             "Free Bootstrap Templates",
             "Website Templates",
             "Templates"
+        ]
+    },
+    {
+        "name": "Bothosting",
+        "description": "Managed hosting for Discord, Telegram, WhatsApp, and Slack bots, static sites, Node.js, Python, Docker containers, and managed databases, with GitHub App deploys, PR previews, CLI, Agent MCP, and Bring Your Own Node VPS management. Includes a free Spark tier with no card required.",
+        "categories": [
+            "Hosting",
+            "Cloud Computing",
+            "Tooling"
+        ],
+        "url": "https://bothosting.dev",
+        "keywords": [
+            "hosting",
+            "static sites",
+            "bots",
+            "docker",
+            "nodejs",
+            "python",
+            "free tier",
+            "vps"
         ]
     },
     {
@@ -7462,6 +7482,20 @@
             "csv",
             "file conversion",
             "documentation"
+        ]
+    },
+    {
+        "name": "Findadomain",
+        "description": "Names for a project whose domain is still free, checked at the registries. JSON feeds, an MCP server and a plugin for coding assistants. No account.",
+        "categories": [
+            "Domain"
+        ],
+        "url": "https://findadomain.name",
+        "keywords": [
+            "domain name",
+            "domain search",
+            "mcp server",
+            "project name"
         ]
     },
     {
@@ -16699,6 +16733,25 @@
             "learning guide",
             "cli",
             "coding clients"
+        ]
+    },
+    {
+        "name": "Reverse UI",
+        "description": "Animated React components with live previews and full source code in Tailwind CSS or Emotion. 21 are free, and an MCP server adds them from your editor.",
+        "categories": [
+            "UI",
+            "Animation",
+            "Library"
+        ],
+        "url": "https://reverseui.com",
+        "keywords": [
+            "react",
+            "components",
+            "animated",
+            "tailwind css",
+            "motion",
+            "webgl",
+            "mcp"
         ]
     },
     {
