@@ -1,5 +1,5 @@
 {
-"count": 1635,
+"count": 1636,
 "data": [
     {
         "name": "1001 Fonts",
@@ -8801,6 +8801,26 @@
             "Social Media"
         ],
         "url": "https://gettheaudience.com/"
+    },
+    {
+        "name": "GetAPI",
+        "description": "Unified pay-as-you-go USD AI API gateway for coding LLMs, video, image and audio models with native Prompt Caching, 0% top-up fee, and per-request /v1/generation receipts.",
+        "categories": [
+            "AI",
+            "API Building",
+            "Programming"
+        ],
+        "url": "https://getapi.pro",
+        "keywords": [
+            "ai",
+            "api gateway",
+            "llm",
+            "claude",
+            "openai",
+            "gemini",
+            "prompt caching",
+            "video api"
+        ]
     },
     {
         "name": "getdataengineeringjobs.com",
