@@ -300,6 +300,14 @@ export const resources: Resource[] = [
         keywords: ['llm', 'ai gateway', 'openai compatible', 'deepseek', 'video generation', 'mcp', 'vps'],
     },
     {
+        name: 'Nodox',
+        description:
+            'Sandbox APIs compatible with Stripe, Slack, OpenAI and others that return 429s, 5xx errors and duplicate webhooks on request, to test retries.',
+        categories: ['Testing', 'API Building', 'AI'],
+        url: 'https://www.nodox.ai',
+        keywords: ['mock api', 'sandbox', 'rate limit', 'webhooks', 'ai agents', 'mcp'],
+    },
+    {
         name: 'Nomad List',
         description: 'Best places to live for a digital nomad',
         categories: ['Job', 'Job', 'Remote'],
