@@ -633,6 +633,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'BulkMail',
+        description:
+            'Email API for your own domain with DKIM signing, delivery logs and webhooks. Send login codes, receipts and alerts with one HTTP request.',
+        categories: ['Email'],
+        url: 'https://bulkmail.dev',
+        keywords: ['email', 'api', 'transactional', 'otp', 'webhook'],
+    },
+    {
         name: 'BulkPicTools',
         url: 'https://bulkpictools.com',
         description:
