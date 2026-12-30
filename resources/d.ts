@@ -655,6 +655,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'DutyMeter MCP',
+        description:
+            'Zero-auth Remote Streamable-HTTP MCP server and deterministic 2026–2028 cross-border landed cost, import duty, EU IOSS €3+€2, US Section 321 MPF, and 32-market tariff API on Cloudflare Workers.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://mcp.dutymeter.com/',
+        keywords: ['mcp', 'tariff', 'customs', 'ecommerce', 'api', 'cloudflare'],
+    },
+    {
         name: 'dygraphs',
         description:
             'dygraphs is a fast, flexible open source JavaScript charting library. It allows users to explore and interpret dense data sets.',
