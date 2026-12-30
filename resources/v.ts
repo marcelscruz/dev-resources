@@ -349,6 +349,14 @@ export const resources: Resource[] = [
         keywords: ['mac dictation', 'voice to text', 'speech to text', 'voice typing'],
     },
     {
+        name: 'VoiceAIEval',
+        description:
+            'Independent AI voice agent and speech API pricing benchmark with an interactive 10,000-minute cost calculator and open MIT pricing dataset.',
+        categories: ['AI', 'API Building', 'Audio'],
+        url: 'https://voiceaieval.com',
+        keywords: ['voice ai', 'speech api', 'tts', 'stt', 'pricing', 'benchmark', 'cost calculator'],
+    },
+    {
         name: 'Voiden API Client',
         description:
             'Offline, Git Native API Client - Design, Test & Document APIs in one place. Plain text executable files all the way. Community plugins.',
