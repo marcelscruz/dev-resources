@@ -1,5 +1,5 @@
 {
-"count": 1657,
+"count": 1659,
 "data": [
     {
         "name": "1001 Fonts",
@@ -6355,6 +6355,21 @@
             "Template"
         ],
         "url": "https://divjoy.com/"
+    },
+    {
+        "name": "DNS.Tools",
+        "description": "DNS, WHOIS, SSL and email security lookups for any domain, with a REST API and MCP server.",
+        "categories": [
+            "Domain",
+            "Tooling"
+        ],
+        "url": "https://dns.tools",
+        "keywords": [
+            "dns",
+            "whois",
+            "ssl",
+            "dmarc"
+        ]
     },
     {
         "name": "docs-to-rag",
@@ -17414,6 +17429,20 @@
             "mcp",
             "ai agents",
             "data extraction"
+        ]
+    },
+    {
+        "name": "ScrapeIt",
+        "description": "Fetch public pages as HTML or Markdown and extract structured search results with the REST API or Python and Node.js SDKs.",
+        "categories": [
+            "Scraping"
+        ],
+        "url": "https://www.scrapeit.io",
+        "keywords": [
+            "web scraping",
+            "markdown",
+            "serp",
+            "mcp"
         ]
     },
     {
