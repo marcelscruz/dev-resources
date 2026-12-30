@@ -420,6 +420,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Plainprobe URL to Markdown',
+        description:
+            'Hosted converter that turns web pages and PDF, Word, PowerPoint or Excel links into Markdown. API and MCP access through Apify, paid per page.',
+        categories: ['Scraping', 'AI', 'Tooling'],
+        url: 'https://apify.com/plainprobe/url-to-markdown',
+        keywords: ['url to markdown', 'html to markdown', 'pdf to markdown', 'docx', 'rag', 'mcp server'],
+    },
+    {
         name: 'Plausible',
         description:
             'Plausible is a lightweight and open-source web analytics tool. Your website data is 100% yours and the privacy of your visitors is respected.',
