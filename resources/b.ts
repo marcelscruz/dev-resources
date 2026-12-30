@@ -583,6 +583,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'broken-proxy',
+        description:
+            'Local HTTP proxy that fails on purpose (407, 429, 502, hang, drop, slow) to test how your code handles proxy errors. One Python file, MIT.',
+        categories: ['Testing', 'Open Source'],
+        url: 'https://github.com/geckoproxies/broken-proxy',
+        keywords: ['proxy', 'testing', 'http', 'fault-injection', 'python'],
+    },
+    {
         name: 'Browserling',
         description:
             'Try for free now! Cross browser test your website immediately in all web browsers - Internet Explorer, Edge, Chrome, Safari, Firefox, and Opera.',
