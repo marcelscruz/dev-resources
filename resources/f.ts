@@ -45,6 +45,14 @@ export const resources: Resource[] = [
         url: 'https://usefathom.com/',
     },
     {
+        name: 'Favicon Tools',
+        description:
+            "Free favicon generator and checker: build ICO, PNG, Apple touch and PWA icon kits, and verify a live site's favicons.",
+        categories: ['Icon', 'Image', 'Tooling'],
+        url: 'https://favicontools.com',
+        keywords: ['favicon', 'favicon generator', 'favicon checker', 'app icon', 'pwa', 'mcp'],
+    },
+    {
         name: 'favicondl',
         description:
             "Find and download any website's favicon in its best available size (SVG, PNG, ICO), bulk-download up to 100 sites, or call the free no-key favicon API.",
@@ -128,6 +136,14 @@ export const resources: Resource[] = [
         keywords: ['markdown', 'pdf', 'docx', 'csv', 'file conversion', 'documentation'],
     },
     {
+        name: 'Findadomain',
+        description:
+            'Names for a project whose domain is still free, checked at the registries. JSON feeds, an MCP server and a plugin for coding assistants. No account.',
+        categories: ['Domain'],
+        url: 'https://findadomain.name',
+        keywords: ['domain name', 'domain search', 'mcp server', 'project name'],
+    },
+    {
         name: 'FinetuneFast',
         description: 'Finetune ML models in days, not weeks',
         categories: ['AI', 'Productivity', 'Programming'],
@@ -201,6 +217,14 @@ export const resources: Resource[] = [
         description: 'One marketplace, millions of professional services. Browse. Buy. Done.',
         categories: ['Freelance'],
         url: 'https://www.fiverr.com/',
+    },
+    {
+        name: 'FlashJSON',
+        description:
+            'Free JSON, YAML and CSV tools that run in your browser: formatter, diff, repair, converters and a cron explainer. Your data is not uploaded.',
+        categories: ['Tooling', 'Browser'],
+        url: 'https://flashjson.dev/',
+        keywords: ['json', 'yaml', 'csv', 'json formatter', 'json diff', 'client-side'],
     },
     {
         name: 'Flaticon',
@@ -470,6 +494,26 @@ export const resources: Resource[] = [
             'macintosh',
             'mac fonts',
             'macintosh fonts',
+        ],
+    },
+    {
+        name: 'Fontsona',
+        description:
+            'MCP server and web tools that give AI coding tools your fonts, type scale and language pairings as ready-to-paste CSS.',
+        categories: ['Font', 'AI', 'Tooling'],
+        url: 'https://fontsona.ai',
+        keywords: [
+            'fonts',
+            'typography',
+            'font pairing',
+            'type scale',
+            'web fonts',
+            'css',
+            'tailwind',
+            'cjk fonts',
+            'mcp server',
+            'claude code',
+            'codex',
         ],
     },
     {

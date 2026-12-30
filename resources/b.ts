@@ -476,6 +476,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Bothosting',
+        description:
+            'Managed hosting for Discord, Telegram, WhatsApp, and Slack bots, static sites, Node.js, Python, Docker containers, and managed databases, with GitHub App deploys, PR previews, CLI, Agent MCP, and Bring Your Own Node VPS management. Includes a free Spark tier with no card required.',
+        categories: ['Hosting', 'Cloud Computing', 'Tooling'],
+        url: 'https://bothosting.dev',
+        keywords: ['hosting', 'static sites', 'bots', 'docker', 'nodejs', 'python', 'free tier', 'vps'],
+    },
+    {
         name: 'Botpool',
         description: 'Marketplace for AI-Powered Freelancers.',
         categories: ['Freelance', 'AI', 'Job'],

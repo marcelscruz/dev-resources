@@ -87,6 +87,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'CapRounds',
+        description:
+            'Collect client annotations on staging websites and export revision tasks for Claude Code or Cursor.',
+        categories: ['Freelance', 'Productivity'],
+        url: 'https://caprounds.com/',
+        keywords: ['web development', 'staging', 'client feedback', 'Claude Code', 'Cursor'],
+    },
+    {
         name: 'Carbium',
         description:
             'Solana RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and a quote API, with SDKs for TypeScript, Python, Rust and Go, a CLI and an MCP server.',
@@ -427,6 +435,14 @@ export const resources: Resource[] = [
             'video generation',
             'creative tools',
         ],
+    },
+    {
+        name: 'Claude Certification Practice Exams',
+        description:
+            'Free, unofficial Claude practice exams with explanations for developers working on API integrations, agent workflows and tool use.',
+        categories: ['AI', 'Learn'],
+        url: 'https://szymonpaluch.com/claude-certification-practice-exams',
+        keywords: ['claude', 'certification', 'practice exams', 'ccdv-f', 'ccar-f', 'mcp'],
     },
     {
         name: 'CleanIP.cc',

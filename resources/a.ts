@@ -65,6 +65,14 @@ export const resources: Resource[] = [
         url: 'https://learnui.design/tools/accessible-color-generator.html',
     },
     {
+        name: 'AccessTag',
+        description:
+            'ADA Title II, ISO 14289-1 (PDF/UA-1), and WCAG 2.2 AA accessibility auditor with a browser-local 0-import Wasm64 playground, REST API, and MCP server.',
+        categories: ['Accessibility', 'Testing', 'Tooling'],
+        url: 'https://accesstag.neuramance.com',
+        keywords: ['accessibility', 'wcag', 'pdf-ua', 'ada', 'a11y', 'wasm'],
+    },
+    {
         name: 'Achromatic',
         description:
             'Building your SaaS just got unfairly easy. Skip the noise and focus on your business with the best advanced Next.js SaaS starter kit on the market.',
@@ -172,6 +180,14 @@ export const resources: Resource[] = [
         categories: ['Open Source', 'Productivity', 'Tooling'],
         url: 'https://agent-island.dev/',
         keywords: ['claude code', 'codex', 'antigravity', 'grok', 'cursor', 'session monitoring', 'developer tools'],
+    },
+    {
+        name: 'Agent Parts',
+        description:
+            'Find AI tools by interface, compare MCP client and server requirements, and check setup steps against publisher documentation.',
+        categories: ['AI', 'Tooling', 'Documentation'],
+        url: 'https://agentparts.dev/',
+        keywords: ['mcp', 'coding agents', 'agent tools', 'api discovery', 'client compatibility'],
     },
     {
         name: 'Agent Security',
@@ -513,6 +529,14 @@ export const resources: Resource[] = [
         keywords: ['ai agents', 'coding agents', 'multi-agent', 'collaboration', 'open source'],
     },
     {
+        name: 'Aman Jain Interview Prep',
+        description:
+            'Free interview preparation hub for ML, AI, and software engineers featuring a 16-part process playbook, an interactive 6-area readiness check, and a study-plan generator with Markdown export.',
+        categories: ['Interview', 'AI', 'Learn'],
+        url: 'https://amanjain.codes/prep/',
+        keywords: ['machine learning', 'ai engineering', 'interview prep', 'study plan', 'readiness check'],
+    },
+    {
         name: 'AmazingPlugins',
         description: 'A house of plugins for WooCommerce. Small, sharp, free tools for real store problems.',
         categories: ['CMS'],
@@ -651,6 +675,14 @@ export const resources: Resource[] = [
             'Apigee, part of Google Cloud, helps leading companies design, secure, and scale application programming interfaces (APIs). Try Apigee Edge for free.',
         categories: ['API Building'],
         url: 'https://cloud.google.com/apigee',
+    },
+    {
+        name: 'ApiRuna',
+        description:
+            'Unified pay-as-you-go AI model API for developers in Russia, compatible with OpenAI and Anthropic protocols, for Claude Code, Codex and custom apps.',
+        categories: ['AI', 'API Building'],
+        url: 'https://apiruna.ai/',
+        keywords: ['llm', 'api gateway', 'openai', 'anthropic', 'claude code', 'codex'],
     },
     {
         name: 'APISign',

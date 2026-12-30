@@ -91,6 +91,14 @@ export const resources: Resource[] = [
         url: 'https://gettheaudience.com/',
     },
     {
+        name: 'GetAPI',
+        description:
+            'Unified pay-as-you-go USD AI API gateway for coding LLMs, video, image and audio models with native Prompt Caching, 0% top-up fee, and per-request /v1/generation receipts.',
+        categories: ['AI', 'API Building', 'Programming'],
+        url: 'https://getapi.pro',
+        keywords: ['ai', 'api gateway', 'llm', 'claude', 'openai', 'gemini', 'prompt caching', 'video api'],
+    },
+    {
         name: 'getdataengineeringjobs.com',
         description:
             'Job board with only data engineering roles, collected from across the web and updated several times a day.',

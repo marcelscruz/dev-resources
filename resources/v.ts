@@ -282,6 +282,14 @@ export const resources: Resource[] = [
         keywords: ['data', 'trends', 'short form content', 'content creators'],
     },
     {
+        name: 'virtax',
+        description:
+            'Source-available virtualization platform for your own servers: fast microVMs, orchestration, storage and networking under one API.',
+        categories: ['Cloud Computing', 'Tooling'],
+        url: 'https://virtax.dev',
+        keywords: ['virtualization', 'microvm', 'kvm', 'sandbox', 'self-hosted'],
+    },
+    {
         name: 'Virtual Coffee',
         description:
             'Virtual Coffee is an intimate community for developers at all stages of the journey. It is a place to ask questions, share knowledge, and build friendships.',

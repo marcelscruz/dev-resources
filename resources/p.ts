@@ -68,6 +68,14 @@ export const resources: Resource[] = [
         keywords: ['cro', 'conversion rate optimization', 'landing pages', 'cro audit'],
     },
     {
+        name: 'Panda Federation',
+        description:
+            'Open-source Python MCP servers, pay-per-event Apify Actors, and free browser tools for official public data: citations, federal grants, NPI, and DNS audits.',
+        categories: ['AI', 'Scraping', 'Tooling'],
+        url: 'https://pandafederation.com/',
+        keywords: ['mcp', 'public data', 'apify', 'citation checker', 'dns security', 'grants', 'ai agents'],
+    },
+    {
         name: 'Panoply',
         description: 'Independent directory of data tools',
         categories: ['Analytics', 'Database', 'Tooling'],
@@ -126,6 +134,14 @@ export const resources: Resource[] = [
         categories: ['CMS', 'Programming', 'Tooling'],
         url: 'https://www.payload-components.xyz/',
         keywords: ['payload cms', 'next.js', 'typescript', 'shadcn', 'component registry', 'open source'],
+    },
+    {
+        name: 'PcapDecoder',
+        description:
+            'Free browser-based PCAP/PCAPNG analyzer that parses captures locally without uploading them. Useful for quick network traffic review, protocol inspection, and incident investigation.',
+        categories: ['Security', 'Tooling'],
+        url: 'https://pcapdecoder.com/online-pcap-analyzer/',
+        keywords: ['pcap', 'pcapng', 'packet capture', 'network forensics', 'wireshark alternative', 'browser tool'],
     },
     {
         name: 'PCI DSS Script Inventory MCP',

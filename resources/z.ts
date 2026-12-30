@@ -46,6 +46,14 @@ export const resources: Resource[] = [
         url: 'https://zety.com/',
     },
     {
+        name: 'Zipline',
+        description:
+            'Linux runners for GitHub Actions, switched on with one runs-on line. $0.001 per vCPU-minute, billed by the millisecond, 12,000 vCPU-minutes free a month.',
+        categories: ['Cloud Computing', 'Testing', 'Tooling'],
+        url: 'https://zipline.fast',
+        keywords: ['github actions', 'ci', 'cd', 'runners', 'linux', 'docker', 'build'],
+    },
+    {
         name: 'ZoneBI',
         description:
             'Outside-in monitoring for domain expiry, DNS, SSL certificates, uptime, SPF/DKIM/DMARC and Spamhaus blocklists, with status pages. Free plan for 3 domains.',

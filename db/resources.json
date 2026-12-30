@@ -1,5 +1,5 @@
 {
-"count": 1629,
+"count": 1656,
 "data": [
     {
         "name": "1001 Fonts",
@@ -251,6 +251,24 @@
         "url": "https://learnui.design/tools/accessible-color-generator.html"
     },
     {
+        "name": "AccessTag",
+        "description": "ADA Title II, ISO 14289-1 (PDF/UA-1), and WCAG 2.2 AA accessibility auditor with a browser-local 0-import Wasm64 playground, REST API, and MCP server.",
+        "categories": [
+            "Accessibility",
+            "Testing",
+            "Tooling"
+        ],
+        "url": "https://accesstag.neuramance.com",
+        "keywords": [
+            "accessibility",
+            "wcag",
+            "pdf-ua",
+            "ada",
+            "a11y",
+            "wasm"
+        ]
+    },
+    {
         "name": "Achromatic",
         "description": "Building your SaaS just got unfairly easy. Skip the noise and focus on your business with the best advanced Next.js SaaS starter kit on the market.",
         "categories": [
@@ -482,6 +500,23 @@
             "cursor",
             "session monitoring",
             "developer tools"
+        ]
+    },
+    {
+        "name": "Agent Parts",
+        "description": "Find AI tools by interface, compare MCP client and server requirements, and check setup steps against publisher documentation.",
+        "categories": [
+            "AI",
+            "Tooling",
+            "Documentation"
+        ],
+        "url": "https://agentparts.dev/",
+        "keywords": [
+            "mcp",
+            "coding agents",
+            "agent tools",
+            "api discovery",
+            "client compatibility"
         ]
     },
     {
@@ -1104,6 +1139,23 @@
         ]
     },
     {
+        "name": "Aman Jain Interview Prep",
+        "description": "Free interview preparation hub for ML, AI, and software engineers featuring a 16-part process playbook, an interactive 6-area readiness check, and a study-plan generator with Markdown export.",
+        "categories": [
+            "Interview",
+            "AI",
+            "Learn"
+        ],
+        "url": "https://amanjain.codes/prep/",
+        "keywords": [
+            "machine learning",
+            "ai engineering",
+            "interview prep",
+            "study plan",
+            "readiness check"
+        ]
+    },
+    {
         "name": "AmazingPlugins",
         "description": "A house of plugins for WooCommerce. Small, sharp, free tools for real store problems.",
         "categories": [
@@ -1338,6 +1390,23 @@
             "API Building"
         ],
         "url": "https://cloud.google.com/apigee"
+    },
+    {
+        "name": "ApiRuna",
+        "description": "Unified pay-as-you-go AI model API for developers in Russia, compatible with OpenAI and Anthropic protocols, for Claude Code, Codex and custom apps.",
+        "categories": [
+            "AI",
+            "API Building"
+        ],
+        "url": "https://apiruna.ai/",
+        "keywords": [
+            "llm",
+            "api gateway",
+            "openai",
+            "anthropic",
+            "claude code",
+            "codex"
+        ]
     },
     {
         "name": "APISign",
@@ -2675,6 +2744,26 @@
         ]
     },
     {
+        "name": "Bothosting",
+        "description": "Managed hosting for Discord, Telegram, WhatsApp, and Slack bots, static sites, Node.js, Python, Docker containers, and managed databases, with GitHub App deploys, PR previews, CLI, Agent MCP, and Bring Your Own Node VPS management. Includes a free Spark tier with no card required.",
+        "categories": [
+            "Hosting",
+            "Cloud Computing",
+            "Tooling"
+        ],
+        "url": "https://bothosting.dev",
+        "keywords": [
+            "hosting",
+            "static sites",
+            "bots",
+            "docker",
+            "nodejs",
+            "python",
+            "free tier",
+            "vps"
+        ]
+    },
+    {
         "name": "Botpool",
         "description": "Marketplace for AI-Powered Freelancers.",
         "categories": [
@@ -3085,6 +3174,22 @@
             "cost tracking",
             "dashboard",
             "local-first"
+        ]
+    },
+    {
+        "name": "CapRounds",
+        "description": "Collect client annotations on staging websites and export revision tasks for Claude Code or Cursor.",
+        "categories": [
+            "Freelance",
+            "Productivity"
+        ],
+        "url": "https://caprounds.com/",
+        "keywords": [
+            "web development",
+            "staging",
+            "client feedback",
+            "Claude Code",
+            "Cursor"
         ]
     },
     {
@@ -3655,6 +3760,23 @@
             "image generation",
             "video generation",
             "creative tools"
+        ]
+    },
+    {
+        "name": "Claude Certification Practice Exams",
+        "description": "Free, unofficial Claude practice exams with explanations for developers working on API integrations, agent workflows and tool use.",
+        "categories": [
+            "AI",
+            "Learn"
+        ],
+        "url": "https://szymonpaluch.com/claude-certification-practice-exams",
+        "keywords": [
+            "claude",
+            "certification",
+            "practice exams",
+            "ccdv-f",
+            "ccar-f",
+            "mcp"
         ]
     },
     {
@@ -7270,6 +7392,24 @@
         "url": "https://usefathom.com/"
     },
     {
+        "name": "Favicon Tools",
+        "description": "Free favicon generator and checker: build ICO, PNG, Apple touch and PWA icon kits, and verify a live site's favicons.",
+        "categories": [
+            "Icon",
+            "Image",
+            "Tooling"
+        ],
+        "url": "https://favicontools.com",
+        "keywords": [
+            "favicon",
+            "favicon generator",
+            "favicon checker",
+            "app icon",
+            "pwa",
+            "mcp"
+        ]
+    },
+    {
         "name": "favicondl",
         "description": "Find and download any website's favicon in its best available size (SVG, PNG, ICO), bulk-download up to 100 sites, or call the free no-key favicon API.",
         "categories": [
@@ -7415,6 +7555,20 @@
         ]
     },
     {
+        "name": "Findadomain",
+        "description": "Names for a project whose domain is still free, checked at the registries. JSON feeds, an MCP server and a plugin for coding assistants. No account.",
+        "categories": [
+            "Domain"
+        ],
+        "url": "https://findadomain.name",
+        "keywords": [
+            "domain name",
+            "domain search",
+            "mcp server",
+            "project name"
+        ]
+    },
+    {
         "name": "FinetuneFast",
         "description": "Finetune ML models in days, not weeks",
         "categories": [
@@ -7512,6 +7666,23 @@
             "Freelance"
         ],
         "url": "https://www.fiverr.com/"
+    },
+    {
+        "name": "FlashJSON",
+        "description": "Free JSON, YAML and CSV tools that run in your browser: formatter, diff, repair, converters and a cron explainer. Your data is not uploaded.",
+        "categories": [
+            "Tooling",
+            "Browser"
+        ],
+        "url": "https://flashjson.dev/",
+        "keywords": [
+            "json",
+            "yaml",
+            "csv",
+            "json formatter",
+            "json diff",
+            "client-side"
+        ]
     },
     {
         "name": "Flaticon",
@@ -7912,6 +8083,29 @@
             "macintosh",
             "mac fonts",
             "macintosh fonts"
+        ]
+    },
+    {
+        "name": "Fontsona",
+        "description": "MCP server and web tools that give AI coding tools your fonts, type scale and language pairings as ready-to-paste CSS.",
+        "categories": [
+            "Font",
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://fontsona.ai",
+        "keywords": [
+            "fonts",
+            "typography",
+            "font pairing",
+            "type scale",
+            "web fonts",
+            "css",
+            "tailwind",
+            "cjk fonts",
+            "mcp server",
+            "claude code",
+            "codex"
         ]
     },
     {
@@ -8734,6 +8928,26 @@
             "Social Media"
         ],
         "url": "https://gettheaudience.com/"
+    },
+    {
+        "name": "GetAPI",
+        "description": "Unified pay-as-you-go USD AI API gateway for coding LLMs, video, image and audio models with native Prompt Caching, 0% top-up fee, and per-request /v1/generation receipts.",
+        "categories": [
+            "AI",
+            "API Building",
+            "Programming"
+        ],
+        "url": "https://getapi.pro",
+        "keywords": [
+            "ai",
+            "api gateway",
+            "llm",
+            "claude",
+            "openai",
+            "gemini",
+            "prompt caching",
+            "video api"
+        ]
     },
     {
         "name": "getdataengineeringjobs.com",
@@ -9827,6 +10041,23 @@
             "screenshot",
             "alpha channel",
             "app store connect"
+        ]
+    },
+    {
+        "name": "Icon Monks",
+        "description": "Free MIT icon library with over 6,000 icons in five weights, and packages for React, Vue, Flutter, SwiftUI and Jetpack Compose.",
+        "categories": [
+            "Icon",
+            "Design",
+            "Open Source"
+        ],
+        "url": "https://www.iconmonks.co/",
+        "keywords": [
+            "icons",
+            "svg icons",
+            "open source icons",
+            "react icons",
+            "vue icons"
         ]
     },
     {
@@ -11214,6 +11445,22 @@
         ]
     },
     {
+        "name": "LaunchQA Pre-Launch Website Check",
+        "description": "Free, open-source GitHub Action and CLI that checks up to 10 website pages for noindex tags, broken links and browser errors.",
+        "categories": [
+            "Testing",
+            "SEO",
+            "Open Source"
+        ],
+        "url": "https://github.com/davonwil3/launchqa-prelaunch-check",
+        "keywords": [
+            "website testing",
+            "pre-launch",
+            "broken links",
+            "github actions"
+        ]
+    },
+    {
         "name": "Layoutit Grid",
         "description": "Quickly design web layouts, and get HTML and CSS code. Learn CSS Grid visually and build web layouts with our interactive CSS Grid Generator.",
         "categories": [
@@ -11583,6 +11830,15 @@
             "mcp",
             "ai coding"
         ]
+    },
+    {
+        "name": "LLM Cost",
+        "description": "LLM API price comparison and cost calculator: 115 models from 12 providers, each price linked to the official page. Free, no signup.",
+        "categories": [
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://llmcost.tech"
     },
     {
         "name": "Lobsters",
@@ -12493,6 +12749,26 @@
         "url": "https://www.microsoft.com/en-us/sql-server"
     },
     {
+        "name": "MileArc",
+        "description": "Free, unauthenticated CORS JSON REST API (/api/), stateless Streamable HTTP MCP server (/mcp/), and MIT WGS-84 geodesic library covering 4,080+ scheduled airports.",
+        "categories": [
+            "API Building",
+            "Open Source",
+            "AI"
+        ],
+        "url": "https://flightmilecalculator.com/",
+        "keywords": [
+            "api",
+            "mcp",
+            "geodesic",
+            "wgs84",
+            "airports",
+            "distance",
+            "cors",
+            "json"
+        ]
+    },
+    {
         "name": "MinifyAssets",
         "description": "Free browser-based tools to minify, format, and validate CSS, JavaScript, HTML, JSON, and more — nothing leaves your browser.",
         "categories": [
@@ -12714,6 +12990,24 @@
         "url": "https://mockae.com/"
     },
     {
+        "name": "MockupTrace",
+        "description": "Overlay a Figma mockup on a live website to check pixel perfect implementation. Free Chrome, Edge, and Firefox extension, runs locally.",
+        "categories": [
+            "Extension",
+            "Design",
+            "Testing"
+        ],
+        "url": "https://mockuptrace.com",
+        "keywords": [
+            "pixel perfect",
+            "design overlay",
+            "figma",
+            "design to code",
+            "visual qa",
+            "browser extension"
+        ]
+    },
+    {
         "name": "ModelSpeeds",
         "description": "Compare live LLM API pricing, TTFT latency, and output token throughput across 80 models with free calculators and open JSON/CSV snapshots.",
         "categories": [
@@ -12906,6 +13200,28 @@
             "react-native",
             "expo",
             "flutter"
+        ]
+    },
+    {
+        "name": "MyAgents",
+        "description": "Open-source (Apache-2.0) local-first desktop AI agent workbench for macOS & Windows running Claude Code, Codex, and DeepSeek Harness with script-gated tasks.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://myagents.io",
+        "keywords": [
+            "ai agents",
+            "claude code",
+            "codex",
+            "deepseek",
+            "mcp",
+            "tauri",
+            "rust",
+            "desktop workbench",
+            "local-first",
+            "automation"
         ]
     },
     {
@@ -13483,6 +13799,24 @@
         ]
     },
     {
+        "name": "Nodox",
+        "description": "Sandbox APIs compatible with Stripe, Slack, OpenAI and others that return 429s, 5xx errors and duplicate webhooks on request, to test retries.",
+        "categories": [
+            "Testing",
+            "API Building",
+            "AI"
+        ],
+        "url": "https://www.nodox.ai",
+        "keywords": [
+            "mock api",
+            "sandbox",
+            "rate limit",
+            "webhooks",
+            "ai agents",
+            "mcp"
+        ]
+    },
+    {
         "name": "Nomad List",
         "description": "Best places to live for a digital nomad",
         "categories": [
@@ -13647,6 +13981,24 @@
             "Analytics"
         ],
         "url": "https://www.offen.dev/"
+    },
+    {
+        "name": "OfferWoo",
+        "description": "Resume-grounded technical interview prep & real-time coaching for engineers (macOS 15+, Windows 10/11, Web). 30m/14d free trial; one-time packs from $39.99.",
+        "categories": [
+            "Interview",
+            "AI",
+            "Productivity"
+        ],
+        "url": "https://offerwoo.com/en/",
+        "keywords": [
+            "interview prep",
+            "system design",
+            "coding interview",
+            "macos",
+            "windows",
+            "ai assistant"
+        ]
     },
     {
         "name": "Offline GIF Editor",
@@ -14418,6 +14770,25 @@
         ]
     },
     {
+        "name": "Panda Federation",
+        "description": "Open-source Python MCP servers, pay-per-event Apify Actors, and free browser tools for official public data: citations, federal grants, NPI, and DNS audits.",
+        "categories": [
+            "AI",
+            "Scraping",
+            "Tooling"
+        ],
+        "url": "https://pandafederation.com/",
+        "keywords": [
+            "mcp",
+            "public data",
+            "apify",
+            "citation checker",
+            "dns security",
+            "grants",
+            "ai agents"
+        ]
+    },
+    {
         "name": "Panoply",
         "description": "Independent directory of data tools",
         "categories": [
@@ -14531,6 +14902,23 @@
             "shadcn",
             "component registry",
             "open source"
+        ]
+    },
+    {
+        "name": "PcapDecoder",
+        "description": "Free browser-based PCAP/PCAPNG analyzer that parses captures locally without uploading them. Useful for quick network traffic review, protocol inspection, and incident investigation.",
+        "categories": [
+            "Security",
+            "Tooling"
+        ],
+        "url": "https://pcapdecoder.com/online-pcap-analyzer/",
+        "keywords": [
+            "pcap",
+            "pcapng",
+            "packet capture",
+            "network forensics",
+            "wireshark alternative",
+            "browser tool"
         ]
     },
     {
@@ -15817,6 +16205,22 @@
         "url": "https://www.raycast.com"
     },
     {
+        "name": "rdyrct",
+        "description": "Short links and QR codes with branded domains, UTM campaigns, and click analytics by country, referrer, device and time—without storing IP addresses.",
+        "categories": [
+            "Marketing"
+        ],
+        "url": "https://rdyrct.com",
+        "keywords": [
+            "URL shortener",
+            "QR codes",
+            "analytics",
+            "UTM",
+            "campaign tracking",
+            "marketing"
+        ]
+    },
+    {
         "name": "REA",
         "description": "Local CLI and MCP tools for agents to inspect binaries and JavaScript/Electron apps with evidence. Deep native analysis needs Hopper, Ghidra, or IDA.",
         "categories": [
@@ -16565,6 +16969,25 @@
             "learning guide",
             "cli",
             "coding clients"
+        ]
+    },
+    {
+        "name": "Reverse UI",
+        "description": "Animated React components with live previews and full source code in Tailwind CSS or Emotion. 21 are free, and an MCP server adds them from your editor.",
+        "categories": [
+            "UI",
+            "Animation",
+            "Library"
+        ],
+        "url": "https://reverseui.com",
+        "keywords": [
+            "react",
+            "components",
+            "animated",
+            "tailwind css",
+            "motion",
+            "webgl",
+            "mcp"
         ]
     },
     {
@@ -18221,6 +18644,22 @@
             "api",
             "youtube api",
             "tiktok api"
+        ]
+    },
+    {
+        "name": "Socketlist",
+        "description": "MCP server directory of servers from the official MCP Registry, each scored on maintenance, security hygiene and adoption.",
+        "categories": [
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://socketlist.com/",
+        "keywords": [
+            "mcp",
+            "model context protocol",
+            "mcp server directory",
+            "claude",
+            "cursor"
         ]
     },
     {
@@ -21533,6 +21972,22 @@
         ]
     },
     {
+        "name": "virtax",
+        "description": "Source-available virtualization platform for your own servers: fast microVMs, orchestration, storage and networking under one API.",
+        "categories": [
+            "Cloud Computing",
+            "Tooling"
+        ],
+        "url": "https://virtax.dev",
+        "keywords": [
+            "virtualization",
+            "microvm",
+            "kvm",
+            "sandbox",
+            "self-hosted"
+        ]
+    },
+    {
         "name": "Virtual Coffee",
         "description": "Virtual Coffee is an intimate community for developers at all stages of the journey. It is a place to ask questions, share knowledge, and build friendships.",
         "categories": [
@@ -22551,6 +23006,25 @@
             "Resume"
         ],
         "url": "https://zety.com/"
+    },
+    {
+        "name": "Zipline",
+        "description": "Linux runners for GitHub Actions, switched on with one runs-on line. $0.001 per vCPU-minute, billed by the millisecond, 12,000 vCPU-minutes free a month.",
+        "categories": [
+            "Cloud Computing",
+            "Testing",
+            "Tooling"
+        ],
+        "url": "https://zipline.fast",
+        "keywords": [
+            "github actions",
+            "ci",
+            "cd",
+            "runners",
+            "linux",
+            "docker",
+            "build"
+        ]
     },
     {
         "name": "ZoneBI",

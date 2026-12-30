@@ -399,6 +399,14 @@ export const resources: Resource[] = [
         url: 'https://www.microsoft.com/en-us/sql-server',
     },
     {
+        name: 'MileArc',
+        description:
+            'Free, unauthenticated CORS JSON REST API (/api/), stateless Streamable HTTP MCP server (/mcp/), and MIT WGS-84 geodesic library covering 4,080+ scheduled airports.',
+        categories: ['API Building', 'Open Source', 'AI'],
+        url: 'https://flightmilecalculator.com/',
+        keywords: ['api', 'mcp', 'geodesic', 'wgs84', 'airports', 'distance', 'cors', 'json'],
+    },
+    {
         name: 'MinifyAssets',
         description:
             'Free browser-based tools to minify, format, and validate CSS, JavaScript, HTML, JSON, and more — nothing leaves your browser.',
@@ -529,6 +537,14 @@ export const resources: Resource[] = [
         url: 'https://mockae.com/',
     },
     {
+        name: 'MockupTrace',
+        description:
+            'Overlay a Figma mockup on a live website to check pixel perfect implementation. Free Chrome, Edge, and Firefox extension, runs locally.',
+        categories: ['Extension', 'Design', 'Testing'],
+        url: 'https://mockuptrace.com',
+        keywords: ['pixel perfect', 'design overlay', 'figma', 'design to code', 'visual qa', 'browser extension'],
+    },
+    {
         name: 'ModelSpeeds',
         description:
             'Compare live LLM API pricing, TTFT latency, and output token throughput across 80 models with free calculators and open JSON/CSV snapshots.',
@@ -657,6 +673,25 @@ export const resources: Resource[] = [
             'react-native',
             'expo',
             'flutter',
+        ],
+    },
+    {
+        name: 'MyAgents',
+        description:
+            'Open-source (Apache-2.0) local-first desktop AI agent workbench for macOS & Windows running Claude Code, Codex, and DeepSeek Harness with script-gated tasks.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://myagents.io',
+        keywords: [
+            'ai agents',
+            'claude code',
+            'codex',
+            'deepseek',
+            'mcp',
+            'tauri',
+            'rust',
+            'desktop workbench',
+            'local-first',
+            'automation',
         ],
     },
     {
