@@ -1527,6 +1527,27 @@ export const resources: Resource[] = [
         url: 'https://cruip.com/',
     },
     {
+        name: 'cs2.sh',
+        description:
+            'The price API for Counter-Strike 2. Live listings, bid and ask every ~5 minutes, OHLC history from 5m to 1d, and sale history back to 2013.',
+        categories: ['Analytics', 'Tooling'],
+        url: 'https://cs2.sh/',
+        keywords: [
+            'cs2',
+            'counter-strike 2',
+            'skin prices',
+            'steam community market',
+            'price history',
+            'csfloat',
+            'live listings',
+            'buy orders',
+            'ohlc',
+            'sale history',
+            'item schema',
+            'rest api',
+        ],
+    },
+    {
         name: 'CS50',
         description:
             "This is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming. Demanding, but definitely doable. Social, but educational. A focused topic, but broadly applicable skills. CS50 is the quintessential Harvard (and Yale!) course.",
