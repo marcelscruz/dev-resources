@@ -644,6 +644,14 @@ export const resources: Resource[] = [
         keywords: ['developer jobs', 'software engineer jobs', 'job search', 'us', 'canada', 'mcp'],
     },
     {
+        name: 'Rootscan',
+        description:
+            'Free passive security check for public websites covering security headers, exposed files such as .env and .git, and leaked client-side keys, with paid signed-in AI pentests.',
+        categories: ['Security', 'Tooling', 'AI'],
+        url: 'https://rootscan.ai/',
+        keywords: ['security', 'website security', 'pentest', 'security headers', 'mcp'],
+    },
+    {
         name: 'Rosie',
         description: 'AI Phone Answering Service',
         categories: ['AI', 'Startup', 'Marketing'],
