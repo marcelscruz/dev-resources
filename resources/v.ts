@@ -118,8 +118,7 @@ export const resources: Resource[] = [
         name: 'Velocity',
         description: 'On-demand feedback for Figma prototypes',
         categories: ['UX', 'Prototyping', 'Testing'],
-        url:
-            'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
+        url: 'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
         keywords: ['feedback', 'figma', 'plugin', 'design review'],
     },
     {
@@ -280,6 +279,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Social Media', 'Video'],
         url: 'https://virlo.ai/',
         keywords: ['data', 'trends', 'short form content', 'content creators'],
+    },
+    {
+        name: 'virtax',
+        description:
+            'Source-available virtualization platform for your own servers: fast microVMs, orchestration, storage and networking under one API.',
+        categories: ['Cloud Computing', 'Tooling'],
+        url: 'https://virtax.dev',
+        keywords: ['virtualization', 'microvm', 'kvm', 'sandbox', 'self-hosted'],
     },
     {
         name: 'Virtual Coffee',
