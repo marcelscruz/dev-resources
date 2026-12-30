@@ -677,6 +677,14 @@ export const resources: Resource[] = [
         url: 'https://cloud.google.com/apigee',
     },
     {
+        name: 'ApiRuna',
+        description:
+            'Unified pay-as-you-go AI model API for developers in Russia, compatible with OpenAI and Anthropic protocols, for Claude Code, Codex and custom apps.',
+        categories: ['AI', 'API Building'],
+        url: 'https://apiruna.ai/',
+        keywords: ['llm', 'api gateway', 'openai', 'anthropic', 'claude code', 'codex'],
+    },
+    {
         name: 'APISign',
         description:
             'E-signature for AI agents: an MCP server, REST API and CLI that send legally binding contracts. $0.25 per contract, 20 free to start, no monthly fee.',
