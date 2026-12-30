@@ -1,5 +1,5 @@
 {
-"count": 1660,
+"count": 1661,
 "data": [
     {
         "name": "1001 Fonts",
@@ -17127,6 +17127,23 @@
             "job search",
             "us",
             "canada",
+            "mcp"
+        ]
+    },
+    {
+        "name": "Rootscan",
+        "description": "Free passive security check for public websites covering security headers, exposed files such as .env and .git, and leaked client-side keys, with paid signed-in AI pentests.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "AI"
+        ],
+        "url": "https://rootscan.ai/",
+        "keywords": [
+            "security",
+            "website security",
+            "pentest",
+            "security headers",
             "mcp"
         ]
     },
