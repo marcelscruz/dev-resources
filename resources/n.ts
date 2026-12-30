@@ -82,6 +82,14 @@ export const resources: Resource[] = [
         keywords: ['AI Interview Assistance', 'Assessments', 'AI'],
     },
     {
+        name: 'Neolit World',
+        description:
+            'Zero-auth remote MCP server, OpenAPI 3.1 REST API, A2A v0.3 Agent Cards, and portable SKILL.md for discovering proof-ranked builders, live businesses, supervised AI agents, freelance tenders, and goods.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://neolit.ai/world',
+        keywords: ['mcp', 'a2a', 'openapi', 'ai agents', 'agent skills', 'remote mcp', 'llms.txt'],
+    },
+    {
         name: 'NeoMundi',
         description:
             'Measure AI behavior during instrumented runs and generate verifiable evidence for technical reviews and audits.',
