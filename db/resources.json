@@ -1,5 +1,5 @@
 {
-"count": 1652,
+"count": 1653,
 "data": [
     {
         "name": "1001 Fonts",
@@ -7390,6 +7390,24 @@
             "Analytics"
         ],
         "url": "https://usefathom.com/"
+    },
+    {
+        "name": "Favicon Tools",
+        "description": "Free favicon generator and checker: build ICO, PNG, Apple touch and PWA icon kits, and verify a live site's favicons.",
+        "categories": [
+            "Icon",
+            "Image",
+            "Tooling"
+        ],
+        "url": "https://favicontools.com",
+        "keywords": [
+            "favicon",
+            "favicon generator",
+            "favicon checker",
+            "app icon",
+            "pwa",
+            "mcp"
+        ]
     },
     {
         "name": "favicondl",
