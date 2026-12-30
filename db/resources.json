@@ -1,5 +1,5 @@
 {
-"count": 1659,
+"count": 1660,
 "data": [
     {
         "name": "1001 Fonts",
@@ -16014,6 +16014,24 @@
             "mcp",
             "barcode",
             "open source"
+        ]
+    },
+    {
+        "name": "Quasarank",
+        "description": "Quasarank is an SEO platform with native MCP integration, built to grow organic search rankings, click-through rate, and AI visibility.",
+        "categories": [
+            "SEO",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://quasarank.com",
+        "keywords": [
+            "seo",
+            "technical seo",
+            "site audit",
+            "mcp",
+            "open source",
+            "cli"
         ]
     },
     {
