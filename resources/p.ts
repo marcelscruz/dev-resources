@@ -90,14 +90,6 @@ export const resources: Resource[] = [
         keywords: ['ai engineering', 'llm', 'inference cost', 'evals', 'tutorials'],
     },
     {
-        name: 'PcapDecoder',
-        description:
-            'Free browser-based PCAP/PCAPNG analyzer that parses captures locally without uploading them. Useful for quick network traffic review, protocol inspection, and incident investigation.',
-        categories: ['Security', 'Tooling'],
-        url: 'https://pcapdecoder.com/online-pcap-analyzer/',
-        keywords: ['pcap', 'pcapng', 'packet capture', 'network forensics', 'wireshark alternative', 'browser tool'],
-    },
-    {
         name: 'Patterninja',
         description:
             'Combine images from our free library or use your own. Produced patterns can be downloaded in high resolution and used for printing and the web.',
@@ -134,6 +126,14 @@ export const resources: Resource[] = [
         categories: ['CMS', 'Programming', 'Tooling'],
         url: 'https://www.payload-components.xyz/',
         keywords: ['payload cms', 'next.js', 'typescript', 'shadcn', 'component registry', 'open source'],
+    },
+    {
+        name: 'PcapDecoder',
+        description:
+            'Free browser-based PCAP/PCAPNG analyzer that parses captures locally without uploading them. Useful for quick network traffic review, protocol inspection, and incident investigation.',
+        categories: ['Security', 'Tooling'],
+        url: 'https://pcapdecoder.com/online-pcap-analyzer/',
+        keywords: ['pcap', 'pcapng', 'packet capture', 'network forensics', 'wireshark alternative', 'browser tool'],
     },
     {
         name: 'PCI DSS Script Inventory MCP',
