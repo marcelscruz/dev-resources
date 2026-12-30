@@ -1,5 +1,5 @@
 {
-"count": 1650,
+"count": 1651,
 "data": [
     {
         "name": "1001 Fonts",
@@ -16152,6 +16152,22 @@
             "Productivity"
         ],
         "url": "https://www.raycast.com"
+    },
+    {
+        "name": "rdyrct",
+        "description": "Short links and QR codes with branded domains, UTM campaigns, and click analytics by country, referrer, device and time—without storing IP addresses.",
+        "categories": [
+            "Marketing"
+        ],
+        "url": "https://rdyrct.com",
+        "keywords": [
+            "URL shortener",
+            "QR codes",
+            "analytics",
+            "UTM",
+            "campaign tracking",
+            "marketing"
+        ]
     },
     {
         "name": "REA",
