@@ -121,6 +121,14 @@ export const resources: Resource[] = [
         url: 'https://www.raycast.com',
     },
     {
+        name: 'rdyrct',
+        description:
+            'Short links and QR codes with branded domains, UTM campaigns, and click analytics by country, referrer, device and time—without storing IP addresses.',
+        categories: ['Marketing'],
+        url: 'https://rdyrct.com',
+        keywords: ['URL shortener', 'QR codes', 'analytics', 'UTM', 'campaign tracking', 'marketing'],
+    },
+    {
         name: 'REA',
         description:
             'Local CLI and MCP tools for agents to inspect binaries and JavaScript/Electron apps with evidence. Deep native analysis needs Hopper, Ghidra, or IDA.',
