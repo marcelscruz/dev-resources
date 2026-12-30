@@ -476,6 +476,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'BoringToolsKit',
+        description:
+            'Free browser calculators and everyday utilities for finance, conversions, text, and developer workflows with transparent formulas running locally.',
+        categories: ['Tooling', 'Productivity', 'Programming'],
+        url: 'https://boringtoolskit.com',
+        keywords: ['calculators', 'converters', 'utilities', 'formulas', 'developer-tools'],
+    },
+    {
         name: 'Bothosting',
         description:
             'Managed hosting for Discord, Telegram, WhatsApp, and Slack bots, static sites, Node.js, Python, Docker containers, and managed databases, with GitHub App deploys, PR previews, CLI, Agent MCP, and Bring Your Own Node VPS management. Includes a free Spark tier with no card required.',
