@@ -341,6 +341,13 @@ export const resources: Resource[] = [
         keywords: ['claude', 'claude code', 'anthropic', 'agent sdk', 'mcp', 'ai coding'],
     },
     {
+        name: 'LLM Cost',
+        description:
+            'LLM API price comparison and cost calculator: 115 models from 12 providers, each price linked to the official page. Free, no signup.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://llmcost.tech',
+    },
+    {
         name: 'Lobsters',
         description: 'Lobsters is a computing-focused community centered around link aggregation and discussion.',
         categories: ['Forum'],
