@@ -1,5 +1,5 @@
 {
-"count": 1647,
+"count": 1650,
 "data": [
     {
         "name": "1001 Fonts",
@@ -1390,6 +1390,23 @@
             "API Building"
         ],
         "url": "https://cloud.google.com/apigee"
+    },
+    {
+        "name": "ApiRuna",
+        "description": "Unified pay-as-you-go AI model API for developers in Russia, compatible with OpenAI and Anthropic protocols, for Claude Code, Codex and custom apps.",
+        "categories": [
+            "AI",
+            "API Building"
+        ],
+        "url": "https://apiruna.ai/",
+        "keywords": [
+            "llm",
+            "api gateway",
+            "openai",
+            "anthropic",
+            "claude code",
+            "codex"
+        ]
     },
     {
         "name": "APISign",
@@ -10009,6 +10026,23 @@
         ]
     },
     {
+        "name": "Icon Monks",
+        "description": "Free MIT icon library with over 6,000 icons in five weights, and packages for React, Vue, Flutter, SwiftUI and Jetpack Compose.",
+        "categories": [
+            "Icon",
+            "Design",
+            "Open Source"
+        ],
+        "url": "https://www.iconmonks.co/",
+        "keywords": [
+            "icons",
+            "svg icons",
+            "open source icons",
+            "react icons",
+            "vue icons"
+        ]
+    },
+    {
         "name": "IconAI.art",
         "description": "Create app icons from prompts or reference images. Compare styles, refine details with comments, and export PNGs and platform icon packs.",
         "categories": [
@@ -12920,6 +12954,24 @@
             "API Building"
         ],
         "url": "https://mockae.com/"
+    },
+    {
+        "name": "MockupTrace",
+        "description": "Overlay a Figma mockup on a live website to check pixel perfect implementation. Free Chrome, Edge, and Firefox extension, runs locally.",
+        "categories": [
+            "Extension",
+            "Design",
+            "Testing"
+        ],
+        "url": "https://mockuptrace.com",
+        "keywords": [
+            "pixel perfect",
+            "design overlay",
+            "figma",
+            "design to code",
+            "visual qa",
+            "browser extension"
+        ]
     },
     {
         "name": "ModelSpeeds",
