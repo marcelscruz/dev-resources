@@ -1,5 +1,5 @@
 {
-"count": 1651,
+"count": 1652,
 "data": [
     {
         "name": "1001 Fonts",
@@ -14868,6 +14868,23 @@
             "shadcn",
             "component registry",
             "open source"
+        ]
+    },
+    {
+        "name": "PcapDecoder",
+        "description": "Free browser-based PCAP/PCAPNG analyzer that parses captures locally without uploading them. Useful for quick network traffic review, protocol inspection, and incident investigation.",
+        "categories": [
+            "Security",
+            "Tooling"
+        ],
+        "url": "https://pcapdecoder.com/online-pcap-analyzer/",
+        "keywords": [
+            "pcap",
+            "pcapng",
+            "packet capture",
+            "network forensics",
+            "wireshark alternative",
+            "browser tool"
         ]
     },
     {
