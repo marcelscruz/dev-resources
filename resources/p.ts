@@ -136,6 +136,14 @@ export const resources: Resource[] = [
         keywords: ['payload cms', 'next.js', 'typescript', 'shadcn', 'component registry', 'open source'],
     },
     {
+        name: 'PcapDecoder',
+        description:
+            'Free browser-based PCAP/PCAPNG analyzer that parses captures locally without uploading them. Useful for quick network traffic review, protocol inspection, and incident investigation.',
+        categories: ['Security', 'Tooling'],
+        url: 'https://pcapdecoder.com/online-pcap-analyzer/',
+        keywords: ['pcap', 'pcapng', 'packet capture', 'network forensics', 'wireshark alternative', 'browser tool'],
+    },
+    {
         name: 'PCI DSS Script Inventory MCP',
         description:
             'Open-source MIT MCP server auditing PCI DSS v4.0.1 Req 6.4.3 checkout scripts, CSP headers, and EOL packages.',
