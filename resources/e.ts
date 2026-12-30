@@ -296,6 +296,14 @@ export const resources: Resource[] = [
         keywords: ['xrechnung', 'en16931', 'eudr', 'battery passport', 'openapi', 'mcp'],
     },
     {
+        name: 'Evalkeeper',
+        description:
+            'TypeScript eval harness that compares models on a person-confirmed answer key by accuracy, must-pass misses, speed and cost.',
+        categories: ['AI', 'Testing', 'Open Source'],
+        url: 'https://github.com/seanhudson/evalkeeper',
+        keywords: ['llm evals', 'eval harness', 'model comparison', 'typescript', 'regression testing'],
+    },
+    {
         name: 'EveryInfra',
         description:
             'One API key for structured data from 90 platforms (RedNote, Douyin, TikTok, Amazon and more), web search and CAPTCHA solving via REST, MCP or SDK.',
