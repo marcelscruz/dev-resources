@@ -1,5 +1,5 @@
 {
-"count": 1656,
+"count": 1657,
 "data": [
     {
         "name": "1001 Fonts",
@@ -14128,6 +14128,26 @@
             "ai agents",
             "ai infrastructure",
             "api"
+        ]
+    },
+    {
+        "name": "OnCallReady",
+        "description": "Learn Linux, Docker, Kubernetes and Terraform by fixing broken servers in a simulated browser terminal. All lessons are free, most labs are paid.",
+        "categories": [
+            "Learn",
+            "Terminal",
+            "Cloud Computing"
+        ],
+        "url": "https://oncallready.dev",
+        "keywords": [
+            "linux",
+            "kubernetes",
+            "docker",
+            "terraform",
+            "devops",
+            "sre",
+            "labs",
+            "incident"
         ]
     },
     {
