@@ -917,6 +917,14 @@ export const resources: Resource[] = [
         keywords: ['ai coding', 'coding agents', 'session history', 'usage tracking', 'desktop app'],
     },
     {
+        name: 'Automatio',
+        description:
+            'AI agent for coding, research and web tasks. Describe a job and it writes and runs code, uses a real browser and returns the result.',
+        categories: ['AI'],
+        url: 'https://automatio.ai',
+        keywords: ['ai agent', 'coding', 'research', 'browser'],
+    },
+    {
         name: 'Automation Tools Directory',
         description: 'Handpicked Automation Tools to Boost Your Productivity',
         categories: ['Productivity', 'Tooling', 'Marketing'],
