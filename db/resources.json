@@ -1,5 +1,5 @@
 {
-"count": 1645,
+"count": 1646,
 "data": [
     {
         "name": "1001 Fonts",
@@ -13096,6 +13096,28 @@
             "react-native",
             "expo",
             "flutter"
+        ]
+    },
+    {
+        "name": "MyAgents",
+        "description": "Open-source (Apache-2.0) local-first desktop AI agent workbench for macOS & Windows running Claude Code, Codex, and DeepSeek Harness with script-gated tasks.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://myagents.io",
+        "keywords": [
+            "ai agents",
+            "claude code",
+            "codex",
+            "deepseek",
+            "mcp",
+            "tauri",
+            "rust",
+            "desktop workbench",
+            "local-first",
+            "automation"
         ]
     },
     {
