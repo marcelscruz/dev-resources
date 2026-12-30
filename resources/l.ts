@@ -92,19 +92,19 @@ export const resources: Resource[] = [
         keywords: ['GitHub Runner', 'DevOps', 'CI/CD'],
     },
     {
-        name: 'Layoutit Grid',
-        description:
-            'Quickly design web layouts, and get HTML and CSS code. Learn CSS Grid visually and build web layouts with our interactive CSS Grid Generator.',
-        categories: ['Code Generator'],
-        url: 'https://grid.layoutit.com/',
-    },
-    {
         name: 'LaunchQA Pre-Launch Website Check',
         description:
             'Free, open-source GitHub Action and CLI that checks up to 10 website pages for noindex tags, broken links and browser errors.',
         categories: ['Testing', 'SEO', 'Open Source'],
         url: 'https://github.com/davonwil3/launchqa-prelaunch-check',
         keywords: ['website testing', 'pre-launch', 'broken links', 'github actions'],
+    },
+    {
+        name: 'Layoutit Grid',
+        description:
+            'Quickly design web layouts, and get HTML and CSS code. Learn CSS Grid visually and build web layouts with our interactive CSS Grid Generator.',
+        categories: ['Code Generator'],
+        url: 'https://grid.layoutit.com/',
     },
     {
         name: 'Learn CSS',
