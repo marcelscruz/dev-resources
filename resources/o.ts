@@ -99,6 +99,14 @@ export const resources: Resource[] = [
         keywords: ['developer tool', 'ai agents', 'ai infrastructure', 'api'],
     },
     {
+        name: 'OnCallReady',
+        description:
+            'Learn Linux, Docker, Kubernetes and Terraform by fixing broken servers in a simulated browser terminal. All lessons are free, most labs are paid.',
+        categories: ['Learn', 'Terminal', 'Cloud Computing'],
+        url: 'https://oncallready.dev',
+        keywords: ['linux', 'kubernetes', 'docker', 'terraform', 'devops', 'sre', 'labs', 'incident'],
+    },
+    {
         name: 'One Page Love',
         description:
             'One Page Love is a One Page website design gallery showcasing the best Single Page websites, templates and resources.',
