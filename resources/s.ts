@@ -117,6 +117,14 @@ export const resources: Resource[] = [
         keywords: ['scraping', 'web scraping', 'api', 'mcp', 'ai agents', 'data extraction'],
     },
     {
+        name: 'ScrapeIt',
+        description:
+            'Fetch public pages as HTML or Markdown and extract structured search results with the REST API or Python and Node.js SDKs.',
+        categories: ['Scraping'],
+        url: 'https://www.scrapeit.io',
+        keywords: ['web scraping', 'markdown', 'serp', 'mcp'],
+    },
+    {
         name: 'Scrapfly',
         description:
             'Scrapfly is an enterprise-grade solution providing Web Scraping API that aims to simplify the scraping process by managing everything: real browser rendering, rotating proxies, and fingerprints (TLS, HTTP, browser) to bypass all major anti-bots.',
