@@ -33,6 +33,22 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'ValidEmail',
+        description:
+            'Email verification API and list cleaning. Checks if an address can receive mail and flags disposable and role addresses. 10 free credits.',
+        categories: ['Email'],
+        url: 'https://validemail.net',
+        keywords: ['email verification', 'email validation', 'list cleaning', 'disposable email', 'api'],
+    },
+    {
+        name: 'Vaneform',
+        description:
+            'Website traffic estimates, domain intelligence, and bulk traffic REST API (up to 100 domains/call) plus a hosted MCP server with observation dates and confidence labels.',
+        categories: ['Analytics', 'Domain', 'SEO'],
+        url: 'https://vaneform.com',
+        keywords: ['website traffic', 'domain intelligence', 'seo', 'analytics', 'bulk api', 'mcp'],
+    },
+    {
         name: 'Vatis Tech',
         description:
             'Vatis Tech offers advanced speech-to-text technology, converting audio or video files into text with over 90% accuracy using proprietary deep-learning algorithms',
@@ -102,8 +118,7 @@ export const resources: Resource[] = [
         name: 'Velocity',
         description: 'On-demand feedback for Figma prototypes',
         categories: ['UX', 'Prototyping', 'Testing'],
-        url:
-            'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
+        url: 'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
         keywords: ['feedback', 'figma', 'plugin', 'design review'],
     },
     {
@@ -127,6 +142,30 @@ export const resources: Resource[] = [
         url: 'https://vercel.com/',
     },
     {
+        name: 'VeriFeeds',
+        description:
+            'Normalized, urgency-scored CISA Known Exploited Vulnerabilities (KEV) REST API enriched with OSV.dev affected packages and fixed versions, plus a zero-dependency Python CLI.',
+        categories: ['Security', 'API Building'],
+        url: 'https://verifeeds.com',
+        keywords: ['cisa kev', 'cve', 'vulnerability intelligence', 'osv', 'devsecops', 'security api'],
+    },
+    {
+        name: 'VeriSBOM',
+        description:
+            'Free CycloneDX and SPDX SBOM readiness checker, OSV/CISA KEV vulnerability triage, OpenVEX generator, and MIT CLI/GitHub Action for EU Cyber Resilience Act (CRA) pre-checks.',
+        categories: ['Security', 'Tooling'],
+        url: 'https://verisbom.com/',
+        keywords: ['sbom', 'cyclonedx', 'spdx', 'eu cra', 'supply chain security', 'openvex'],
+    },
+    {
+        name: 'Verpeak',
+        description:
+            'AI search visibility, technical SEO/GEO utilities (42-bot crawler checker, robots.txt, /llms.txt, /pricing.md, JSON-LD validators), MIT starter templates, and a read-only Remote MCP server.',
+        categories: ['SEO', 'AI', 'Tooling'],
+        url: 'https://verpeak.com/',
+        keywords: ['seo', 'geo', 'ai search', 'robots.txt', 'llms.txt', 'json-ld', 'mcp'],
+    },
+    {
         name: 'Verva',
         description:
             'Verva humanizes AI-generated text into natural writing that bypasses AI detectors while preserving its meaning. For writers, marketers, and creators.',
@@ -135,11 +174,27 @@ export const resources: Resource[] = [
         keywords: ['AI humanizer', 'humanize AI text', 'AI detector', 'AI writing', 'content creation', 'rewriting'],
     },
     {
+        name: 'Veselo AI',
+        description:
+            'Unified OpenAI-compatible AI API gateway (209+ LLM, image, video, audio, and TTS models) with remote OAuth 2.1 MCP server, CLI, multi-language SDKs, and 80+ free online developer tools.',
+        categories: ['AI', 'API Building'],
+        url: 'https://veselo.ai/en',
+        keywords: ['ai api', 'llm gateway', 'openai compatible', 'mcp server', 'developer tools'],
+    },
+    {
         name: 'Vesta',
         description: 'Vesta generates content in your style across any of your marketing channels.',
         categories: ['Writing', 'Marketing', 'Productivity'],
         url: 'https://www.vesta-app.com/',
         keywords: ['ai writing assistant', 'content marketing', 'content automation', 'content creation'],
+    },
+    {
+        name: 'VfxSmith',
+        description:
+            'AI-powered pixel art VFX studio for 2D game developers with 245 free MIT starter effects, live palette and layer editing, Godot 4 & Unity 2D exports, and a remote MCP server.',
+        categories: ['AI', 'Animation', 'Tooling'],
+        url: 'https://vfxsmith.com/',
+        keywords: ['pixel art', 'game vfx', 'sprite sheets', 'godot', 'unity 2d', 'mcp server', '2d animation'],
     },
     {
         name: 'Vibe Code Pipeline',
@@ -155,6 +210,22 @@ export const resources: Resource[] = [
         categories: ['Template'],
         url: 'https://vibeready.sh/',
         keywords: ['boilerplate'],
+    },
+    {
+        name: 'VibeShield',
+        description:
+            'Pre-launch web security scanner and MIT CLI for Next.js, Supabase, Firebase, and AI-built web apps. Audits live client JS bundles for 52 secret patterns, checks read-only PostgREST RLS & public storage buckets, scores 10 Observatory headers, and detects exposed .env/.git/.map files.',
+        categories: ['Security', 'Testing', 'Tooling'],
+        url: 'https://shipbastion.com/',
+        keywords: ['security', 'devsecops', 'supabase', 'nextjs', 'csp', 'vulnerability scanner'],
+    },
+    {
+        name: 'Vibeship Guard',
+        description:
+            'MIT-licensed local security scanner and VS Code extension checking AI-generated TypeScript, Supabase RLS policies, and hardcoded secrets offline.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/vibeship-guard-mcp',
+        keywords: ['security', 'typescript', 'supabase', 'rls', 'secret-scanning', 'open source'],
     },
     {
         name: 'VibeStack',
@@ -210,11 +281,27 @@ export const resources: Resource[] = [
         keywords: ['data', 'trends', 'short form content', 'content creators'],
     },
     {
+        name: 'virtax',
+        description:
+            'Source-available virtualization platform for your own servers: fast microVMs, orchestration, storage and networking under one API.',
+        categories: ['Cloud Computing', 'Tooling'],
+        url: 'https://virtax.dev',
+        keywords: ['virtualization', 'microvm', 'kvm', 'sandbox', 'self-hosted'],
+    },
+    {
         name: 'Virtual Coffee',
         description:
             'Virtual Coffee is an intimate community for developers at all stages of the journey. It is a place to ask questions, share knowledge, and build friendships.',
         categories: ['Podcast'],
         url: 'https://virtualcoffee.io/podcast/',
+    },
+    {
+        name: 'VisaPath',
+        description:
+            'Free zero-login search across 8.77M+ direct-ATS remote and visa-sponsored software engineering jobs cross-matched against official 10-country government sponsor registers.',
+        categories: ['Job', 'Remote'],
+        url: 'https://visaspaths.com/visa-jobs/',
+        keywords: ['visa sponsorship', 'jobs', 'remote', 'relocation', 'h1b', 'skilled worker'],
     },
     {
         name: 'Visily',
@@ -248,8 +335,8 @@ export const resources: Resource[] = [
     {
         name: 'Vitest',
         description:
-            'VitePress is a Vite-powered static site generator. It provides fast, modern, and lightweight documentation sites with native ESM support and instant hot reload.',
-        categories: ['Documentation'],
+            'Vitest is a Vite-native testing framework. It runs unit tests fast, supports ESM, TypeScript and JSX out of the box, and offers a Jest-compatible API.',
+        categories: ['Testing'],
         url: 'https://vitest.dev/',
         keywords: ['unit testing', 'vite', 'vitest', 'test runner', 'javascript', 'typescript', 'esm', 'fast testing'],
     },

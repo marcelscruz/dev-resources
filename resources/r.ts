@@ -43,6 +43,33 @@ export const resources: Resource[] = [
         keywords: ['random color', 'color generator'],
     },
     {
+        name: 'RandomPalette',
+        description:
+            'Free browser-local 2-10 color palette generator with WCAG contrast, image color picker, and CSS/Tailwind v4 OKLCH export.',
+        categories: ['Color', 'Design', 'Accessibility'],
+        url: 'https://randompalette.com/',
+        keywords: ['color palette', 'tailwind', 'oklch', 'wcag', 'css', 'contrast'],
+    },
+    {
+        name: 'RankNexus AI',
+        description:
+            'AI visibility platform helping brands get discovered across Google and AI search engines like ChatGPT, Gemini, Perplexity, and AI Overviews.',
+        categories: ['SEO'],
+        url: 'https://www.ranknexus.ai/',
+        keywords: [
+            'AI',
+            'SEO',
+            'AEO',
+            'GEO',
+            'AI Search',
+            'Search Visibility',
+            'Digital Marketing',
+            'SaaS',
+            'Marketing',
+            'Generative AI',
+        ],
+    },
+    {
         name: 'RankWizard',
         description:
             'RankWizard is a programmatic SEO writer that writes your content for you. All you need is keywords and we will deliver your content in minutes.',
@@ -92,6 +119,14 @@ export const resources: Resource[] = [
             'Raycast is a blazingly fast, totally extendable launcher. It lets you complete tasks, calculate, share common links, and much more.',
         categories: ['Productivity'],
         url: 'https://www.raycast.com',
+    },
+    {
+        name: 'rdyrct',
+        description:
+            'Short links and QR codes with branded domains, UTM campaigns, and click analytics by country, referrer, device and time—without storing IP addresses.',
+        categories: ['Marketing'],
+        url: 'https://rdyrct.com',
+        keywords: ['URL shortener', 'QR codes', 'analytics', 'UTM', 'campaign tracking', 'marketing'],
     },
     {
         name: 'REA',
@@ -208,6 +243,14 @@ export const resources: Resource[] = [
         url: 'https://www.realtimecolors.com',
     },
     {
+        name: 'RealUptime',
+        description:
+            'Uptime monitoring, server monitoring, status pages and error tracking on one plan. Free for 10 monitors.',
+        categories: ['Tooling'],
+        url: 'https://realuptime.io',
+        keywords: ['uptime', 'monitoring', 'status page', 'error tracking', 'heartbeat', 'mcp'],
+    },
+    {
         name: 'Recurse ML',
         description: 'Find bugs in AI Generated Code',
         categories: ['Testing', 'AI', 'Tooling'],
@@ -255,6 +298,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Productivity'],
         url: 'https://refinder.ai/',
         keywords: ['ai search', 'enterprise search', 'ai assistant', 'knowledge management'],
+    },
+    {
+        name: 'Refto Explore',
+        description:
+            'Free, no-signup gallery of curated web and product interface screenshots organized by category and visual style for design and frontend inspiration.',
+        categories: ['Inspiration', 'UI'],
+        url: 'https://refto.one/explore',
+        keywords: ['design inspiration', 'ui', 'web design', 'gallery', 'screenshots'],
     },
     {
         name: 'Related Repos',
@@ -322,6 +373,14 @@ export const resources: Resource[] = [
         url: 'https://www.remove.bg/',
     },
     {
+        name: 'RemoveZero',
+        description:
+            'Server-side AI background removal API and free web editor with e-commerce/ID presets, edge defringe, 2D EDT sticker outlines, and 4x6 print sheets.',
+        categories: ['Image', 'AI', 'API Building'],
+        url: 'https://removezero.com',
+        keywords: ['background removal', 'image processing', 'cutout', 'ecommerce', 'api'],
+    },
+    {
         name: 'Render',
         description:
             'Render is a unified platform to build and run all your apps and websites with free SSL, global CDN, private networks and auto deploys from Git.',
@@ -339,6 +398,14 @@ export const resources: Resource[] = [
         description: 'A web developer blog by Rene Rehme. This blog is about front- and backend techniques.',
         categories: ['Personal Website'],
         url: 'https://renerehme.dev/',
+    },
+    {
+        name: 'RepoDrop',
+        description:
+            'Trending GitHub repos explained in plain words, with tested setup guides, tech news, learning paths and a blog for developers.',
+        categories: ['Open Source', 'Learn', 'Blog'],
+        url: 'https://repodrop.app',
+        keywords: ['github trending', 'open source', 'setup guides', 'tech news', 'learning paths'],
     },
     {
         name: 'Repohistory',
@@ -362,6 +429,25 @@ export const resources: Resource[] = [
             'developer tools',
             'sdk',
             'saas',
+        ],
+    },
+    {
+        name: 'Reqode',
+        description:
+            'Reqode gives AI coding agents connected requirements and architecture context to build whole features, then helps teams verify implementation against specs.',
+        categories: ['Tooling'],
+        url: 'https://reqode.com',
+        keywords: [
+            'requirements management',
+            'AI coding agents',
+            'specifications',
+            'software architecture',
+            'MCP',
+            'traceability',
+            'code verification',
+            'test management',
+            'change requests',
+            'software engineering',
         ],
     },
     {
@@ -406,6 +492,14 @@ export const resources: Resource[] = [
         categories: ['Resume'],
         url: 'https://www.resume.com/',
         keywords: ['resume', 'builder', 'creator', 'templates'],
+    },
+    {
+        name: 'Resume Claim Guard',
+        description:
+            'Open-source agent skill that writes job-tailored resumes from confirmed facts only, then audits claims before an interview.',
+        categories: ['Resume', 'AI', 'Open Source'],
+        url: 'https://github.com/korey2028-prog/resume-claim-guard',
+        keywords: ['resume', 'agent skill', 'claude', 'codex', 'open source'],
     },
     {
         name: 'Resume Genius',
@@ -476,6 +570,14 @@ export const resources: Resource[] = [
         url: 'https://github.com/antfu/retypewriter',
     },
     {
+        name: 'ReUI',
+        description:
+            'Free Shadcn UI components and pro blocks for React and Tailwind CSS, plus hand-crafted icons, templates and a hosted MCP server for coding agents.',
+        categories: ['UI', 'Library', 'Template'],
+        url: 'https://reui.io',
+        keywords: ['shadcn', 'react', 'tailwind css', 'components', 'blocks', 'mcp'],
+    },
+    {
         name: 'Reverse Engineering Anything: Installation Guide',
         description:
             'Independent REA installation walkthrough: prerequisites, MCP client setup, provider selection, first static inspection, and readiness checks.',
@@ -484,10 +586,42 @@ export const resources: Resource[] = [
         keywords: ['reverse engineering', 'rea', 'learning guide', 'cli', 'coding clients'],
     },
     {
+        name: 'Reverse UI',
+        description:
+            'Animated React components with live previews and full source code in Tailwind CSS or Emotion. 21 are free, and an MCP server adds them from your editor.',
+        categories: ['UI', 'Animation', 'Library'],
+        url: 'https://reverseui.com',
+        keywords: ['react', 'components', 'animated', 'tailwind css', 'motion', 'webgl', 'mcp'],
+    },
+    {
+        name: 'Revolte',
+        description:
+            "Revolte's AI agents run development, testing, deployment, and production operations end to end. Not a coding assistant.",
+        categories: ['AI'],
+        url: 'https://revolte.ai/',
+        keywords: ['AI SDLC'],
+    },
+    {
         name: 'Rider',
         description: 'Develop .NET, ASP.NET, .NET Core, Xamarin or Unity applications on Windows, Mac, Linux.',
         categories: ['Editor', 'Programming'],
         url: 'https://www.jetbrains.com/rider/',
+    },
+    {
+        name: 'Rival Ads',
+        description:
+            'Tracks competitor ads across Meta, Google, TikTok and LinkedIn, archives every creative, and diffs weekly changes with an AI strategy read.',
+        categories: ['Marketing'],
+        url: 'https://rivalads.io',
+        keywords: ['competitor ads', 'ad intelligence', 'ad spy', 'Meta ads', 'Google ads'],
+    },
+    {
+        name: 'Rixl',
+        description:
+            'Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs.',
+        categories: ['Video', 'Image', 'Storage'],
+        url: 'https://rixl.com',
+        keywords: ['video', 'image', 'hls', 'transcoding', 'media api', 'cdn', 'sdk'],
     },
     {
         name: 'Roadmap SH',
@@ -500,6 +634,14 @@ export const resources: Resource[] = [
         description: 'The biggest list of Space jobs from New space companies.',
         categories: ['Job'],
         url: 'https://rocketcrew.space/',
+    },
+    {
+        name: 'RoleWeek',
+        description:
+            "Developer jobs in the US and Canada posted in the last 7 days, read daily from employers' own career pages. Free, no account. Has a read-only MCP connector.",
+        categories: ['Job'],
+        url: 'https://roleweek.com',
+        keywords: ['developer jobs', 'software engineer jobs', 'job search', 'us', 'canada', 'mcp'],
     },
     {
         name: 'Rosie',
@@ -523,6 +665,14 @@ export const resources: Resource[] = [
         categories: ['Database', 'Storage', 'Tooling'],
         url: 'https://rowsafe.sh',
         keywords: ['postgresql', 'backup', 'recovery', 'restore testing', 'database'],
+    },
+    {
+        name: 'rstream',
+        description:
+            'rstream routes traffic to services on private networks through outbound tunnels. Publish a service at a public URL or keep it private and connect by name.',
+        categories: ['Cloud Computing', 'Tooling'],
+        url: 'https://rstream.io',
+        keywords: ['tunneling', 'private services', 'Kubernetes', 'remote access', 'MCP'],
     },
     {
         name: 'RubyMine',

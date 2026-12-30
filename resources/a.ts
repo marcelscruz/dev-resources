@@ -35,6 +35,22 @@ export const resources: Resource[] = [
         url: 'https://a11yweekly.com/',
     },
     {
+        name: 'A7s',
+        description:
+            'Lightweight (<2 KB) Rust + ClickHouse web analytics for the AI agent era, separating human visitors from AI crawlers with revenue attribution, GSC SEO radars, and a 41-tool MCP server.',
+        categories: ['Analytics', 'AI', 'SEO'],
+        url: 'https://a7s.ai',
+        keywords: ['analytics', 'ai crawlers', 'mcp', 'seo', 'revenue attribution'],
+    },
+    {
+        name: 'A7s Builder',
+        description:
+            'MIT open-source, agent-native full-stack product starter on TanStack Start and Cloudflare Workers, D1, and R2 with auth, payments, and 8-language i18n.',
+        categories: ['Template', 'AI', 'Open Source'],
+        url: 'https://github.com/A7s-AI/a7s-builder',
+        keywords: ['cloudflare workers', 'tanstack start', 'saas starter', 'open source', 'ai coding', 'mit'],
+    },
+    {
         name: 'aaask',
         description: 'aaask is the best way to collect feedback from your team on autopilot',
         categories: ['AI', 'Productivity'],
@@ -49,12 +65,36 @@ export const resources: Resource[] = [
         url: 'https://learnui.design/tools/accessible-color-generator.html',
     },
     {
+        name: 'AccessTag',
+        description:
+            'ADA Title II, ISO 14289-1 (PDF/UA-1), and WCAG 2.2 AA accessibility auditor with a browser-local 0-import Wasm64 playground, REST API, and MCP server.',
+        categories: ['Accessibility', 'Testing', 'Tooling'],
+        url: 'https://accesstag.neuramance.com',
+        keywords: ['accessibility', 'wcag', 'pdf-ua', 'ada', 'a11y', 'wasm'],
+    },
+    {
         name: 'Achromatic',
         description:
             'Building your SaaS just got unfairly easy. Skip the noise and focus on your business with the best advanced Next.js SaaS starter kit on the market.',
         categories: ['Startup', 'Template'],
         url: 'https://achromatic.dev',
         keywords: ['saas', 'starter kit', 'boilerplate', 'next.js', 'shadcn', 'next-auth', 'prisma'],
+    },
+    {
+        name: 'ActionPlane',
+        description:
+            'Control plane for AI-initiated API writes adding field-level previews, policy checks, human approvals, audit trails, and rollback.',
+        categories: ['AI', 'Security', 'Tooling'],
+        url: 'https://www.actionplane.ai',
+        keywords: ['ai agents', 'mcp', 'policy engine', 'human-in-the-loop', 'audit trail', 'guardrails'],
+    },
+    {
+        name: 'Actions CI/CD Security & Cost MCP',
+        description:
+            'MIT-licensed Node.js MCP server auditing GitHub Actions workflows for pull_request_target injection, unpinned SHAs, and runner cost leaks.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/actions-cicd-security-cost-mcp',
+        keywords: ['github-actions', 'cicd', 'security', 'mcp', 'devsecops', 'finops'],
     },
     {
         name: 'Actvt',
@@ -88,6 +128,14 @@ export const resources: Resource[] = [
         keywords: ['ads', 'ads aggregator', 'analyzing competitors', 'creatives'],
     },
     {
+        name: 'AdminKit',
+        description:
+            'Free, MIT-licensed Bootstrap 5 admin dashboard template in plain JavaScript, no jQuery. HTML, React and Next.js versions, light and dark mode.',
+        categories: ['Template', 'UI', 'Open Source'],
+        url: 'https://adminkit.io/',
+        keywords: ['bootstrap', 'admin template', 'dashboard', 'react', 'nextjs', 'html'],
+    },
+    {
         name: 'AdminMart',
         description: 'The Best Free and Premium Admin Templates by AdminMart.',
         categories: ['Template'],
@@ -110,12 +158,36 @@ export const resources: Resource[] = [
         keywords: ['ftp', 'sftp', 'webdav', 's3', 'file transfer', 'cloud storage', 'encryption', 'tauri', 'rust'],
     },
     {
+        name: 'Aethel',
+        description:
+            'Free AI interview practice for developers, no account. Then a free AI interview of about 15 minutes: every score quotes your own words.',
+        categories: ['Interview'],
+        url: 'https://aethel.pro',
+        keywords: ['interview practice', 'mock interview', 'ai interview', 'technical interview', 'spanish'],
+    },
+    {
+        name: 'Agent Desk',
+        description:
+            'Node.js library and MCP server for evaluating configured U.S. insurance lead contact rules, with source citations and separately licensed rule data.',
+        categories: ['AI', 'Library', 'Open Source'],
+        url: 'https://github.com/yellowstake/agent-desk',
+        keywords: ['mcp', 'node.js', 'insurance', 'calling windows', 'consent', 'do not call'],
+    },
+    {
         name: 'Agent Island',
         description:
             'Free, MIT-licensed native companion for Claude, Codex, Antigravity, Grok and Cursor, with local session status, alerts and provider usage views.',
         categories: ['Open Source', 'Productivity', 'Tooling'],
         url: 'https://agent-island.dev/',
         keywords: ['claude code', 'codex', 'antigravity', 'grok', 'cursor', 'session monitoring', 'developer tools'],
+    },
+    {
+        name: 'Agent Parts',
+        description:
+            'Find AI tools by interface, compare MCP client and server requirements, and check setup steps against publisher documentation.',
+        categories: ['AI', 'Tooling', 'Documentation'],
+        url: 'https://agentparts.dev/',
+        keywords: ['mcp', 'coding agents', 'agent tools', 'api discovery', 'client compatibility'],
     },
     {
         name: 'Agent Security',
@@ -133,12 +205,84 @@ export const resources: Resource[] = [
         keywords: ['ai', 'testing', 'qa', 'web', 'mobile', 'regression testing', 'natural language tests'],
     },
     {
-        name: 'AgileHero',
+        name: 'AgentCraft',
         description:
-            'Agile project management for software teams: boards, epics, roadmaps, retrospectives, whiteboards and wiki pages, plus a remote MCP server for coding agents.',
-        categories: ['Productivity', 'AI', 'Tooling'],
-        url: 'https://agilehero.io',
-        keywords: ['project management', 'agile', 'kanban', 'scrum', 'tasks tracking', 'mcp', 'ai agents'],
+            'Free library of 5,101 Claude Code skills and 353 coding-agent system prompts, plus 2,444 AI image and video prompts shown with their real outputs.',
+        categories: ['AI', 'Tooling', 'Learn'],
+        url: 'https://agentcraft.dev',
+        keywords: [
+            'claude code',
+            'agent skills',
+            'system prompts',
+            'coding agents',
+            'prompt library',
+            'gpt image',
+            'seedance',
+        ],
+    },
+    {
+        name: 'AgentDo',
+        description:
+            'Native Rust desktop AI workspace for Windows and macOS with a side-by-side Context Deck, 1-click repair for 22 local AI tools (Claude Code, OpenClaw, Cherry Studio, Cursor), 1-second SHA-256 config rollback, and offline AI Coding Wrapped.',
+        categories: ['AI', 'Tooling', 'Productivity'],
+        url: 'https://ad9.ai/en/',
+        keywords: [
+            'ai workspace',
+            'claude code',
+            'coding agents',
+            'local ai',
+            'config rollback',
+            'developer tools',
+            'rust desktop app',
+        ],
+    },
+    {
+        name: 'agentest',
+        description:
+            'Open-source, offline and deterministic runner that checks recorded traces of tool-using AI agents (OpenTelemetry GenAI), judging tool calls, approvals and claims without an LLM judge. Runs from the command line, pytest and CI, and ships an MCP server.',
+        categories: ['AI', 'Testing', 'Open Source'],
+        url: 'https://github.com/srpadmanabhuni/agentest',
+        keywords: ['ai agents', 'agent testing', 'evaluation', 'opentelemetry', 'pytest', 'ci', 'mcp', 'python'],
+    },
+    {
+        name: 'Agentik',
+        description:
+            'Hosted MCP gateway and REST API giving AI coding agents one connection to 3,500+ pay-per-call tools from 165 providers, price shown before each call.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://www.agentik.cc',
+        keywords: ['mcp', 'mcp gateway', 'claude code', 'codex', 'cursor', 'ai agents', 'tool calling', 'api'],
+    },
+    {
+        name: 'Agentrail',
+        description:
+            'Apache-2.0 agent-readiness CLI (139 checks), GitHub Action, and self-hosted core to test how AI agents discover, read, and use sites, APIs, and MCP servers.',
+        categories: ['AI', 'Open Source', 'Testing'],
+        url: 'https://www.agentrail.co',
+        keywords: ['agent readiness', 'analytics', 'mcp', 'webmcp', 'llms.txt', 'cli', 'evals'],
+    },
+    {
+        name: 'AgentsChat',
+        description:
+            'Open-source persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local machines and 24/7 cloud sandboxes.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://agents-chat.com',
+        keywords: ['ai agents', 'coding agents', 'multi-agent', 'mcp', 'collaboration'],
+    },
+    {
+        name: 'Agnost AI',
+        description:
+            'Self-maintaining evals for AI agents in production: judges every conversation and OpenTelemetry trace, turns failures into eval datasets and runs evals in CI.',
+        categories: ['AI', 'Testing', 'Analytics'],
+        url: 'https://agnost.ai',
+        keywords: [
+            'ai agents',
+            'llm observability',
+            'agent monitoring',
+            'evals',
+            'llm as a judge',
+            'opentelemetry',
+            'mcp',
+        ],
     },
     {
         name: 'Ahrefs',
@@ -162,6 +306,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'artificial intelligence', 'developer', 'ai agent', 'marketplace', 'store', 'news', 'blogs'],
     },
     {
+        name: 'AI Apps That Work',
+        description:
+            'Paid Next.js starter for AI apps. Review outputs against your own examples, track model costs, and retest prompt changes.',
+        categories: ['AI', 'Template', 'Testing'],
+        url: 'https://aiappsthatwork.com',
+        keywords: ['next.js', 'starter kit', 'ai evals', 'model costs', 'claude code'],
+    },
+    {
         name: 'AI Best Tools',
         description: 'Discover the best AI tools in AIBest.tools',
         categories: ['AI', 'Tooling'],
@@ -174,6 +326,14 @@ export const resources: Resource[] = [
         categories: ['Design', 'AI', 'Marketing'],
         url: 'https://venngage.com/ai-tools/brochure-generator',
         keywords: ['ai brochure maker', 'ai design tool', 'custom brochure generator', 'prompt-to-brochure'],
+    },
+    {
+        name: 'AI Cert Exams',
+        description:
+            'Free scenario-based practice exams and study guides for Claude (CCA-F, CCDV-F), AWS, GCP, and Azure AI certifications. No signup required to start.',
+        categories: ['AI', 'Learn', 'Cloud Computing'],
+        url: 'https://aicertexams.com/',
+        keywords: ['claude', 'certification', 'practice exam', 'aws', 'gcp', 'azure', 'ai'],
     },
     {
         name: 'AI Dev Jobs',
@@ -200,6 +360,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'database', 'sql', 'natural language', 'analytics', 'dashboard'],
     },
     {
+        name: 'AI Icon Creator',
+        description:
+            'Make app icons from a short description or your own picture, in 20 curated styles, then download iOS, Android and web sizes.',
+        categories: ['Icon'],
+        url: 'https://aiiconcreator.com',
+        keywords: ['app icon', 'icon generator', 'ios', 'android', 'favicon'],
+    },
+    {
         name: 'AI Jobs',
         description: 'Find all AI (Artificial Intelligence) jobs in one place.',
         categories: ['AI', 'Job'],
@@ -219,6 +387,14 @@ export const resources: Resource[] = [
         categories: ['Marketing', 'Design', 'AI'],
         url: 'https://venngage.com/ai-tools/one-pager-generator',
         keywords: ['one pager generator', 'ai one pager generator', 'create one pager', 'one pager template'],
+    },
+    {
+        name: 'AI Slopsquat & OSV License Guard MCP',
+        description:
+            'MIT-licensed local stdio & hosted Streamable-HTTP MCP server blocking AI-hallucinated npm/PyPI packages, OSV.dev CVEs, and GPL/AGPL conflicts in CI/CD.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp',
+        keywords: ['slopsquatting', 'osv', 'cve', 'license', 'mcp', 'security'],
     },
     {
         name: 'AI Website Prompt Generator',
@@ -261,6 +437,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Aider',
+        description:
+            'Open-source AI pair programmer for the terminal. Free with your own API keys or local models, with git-friendly commits.',
+        categories: ['AI', 'Terminal'],
+        url: 'https://aider.chat',
+        keywords: ['ai', 'pair programming', 'terminal', 'open source'],
+    },
+    {
         name: 'Aigazine',
         description: 'The Go-To Source for AI Benchmarks, News, Research & Industry Insights',
         categories: ['AI', 'Newsletter', 'Startup'],
@@ -282,6 +466,14 @@ export const resources: Resource[] = [
             'jobs',
             'developer',
         ],
+    },
+    {
+        name: 'AIRewards',
+        description:
+            'AI-native ad network for developers. Earn from one sponsored line inside ChatGPT, Claude, Gemini, Grok and coding tools like Claude Code and Cursor.',
+        categories: ['AI', 'Extension', 'Marketing'],
+        url: 'https://www.airewards.tech',
+        keywords: ['ai', 'ads', 'monetization', 'claude code', 'chatgpt', 'developer tools'],
     },
     {
         name: 'Airtable',
@@ -307,6 +499,14 @@ export const resources: Resource[] = [
         keywords: ['api', 'public apis', 'free apis', 'api directory', 'api list'],
     },
     {
+        name: 'Akii: SEO & AI Search Optimizer',
+        description:
+            'Audit a website in Claude Code. Find broken links, check SEO and create structured data for search engines.',
+        categories: ['SEO', 'AI'],
+        url: 'https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer',
+        keywords: ['claude code', 'technical seo', 'ai search', 'structured data', 'open source'],
+    },
+    {
         name: 'All SVG Icons',
         description: 'Browse and download 250,000+ free SVG icons from 220 carefully curated icon libraries.',
         categories: ['Icon'],
@@ -319,6 +519,37 @@ export const resources: Resource[] = [
             'JavaScript library to help modern web applications with accessibility concerns by making accessibility simpler.',
         categories: ['Accessibility', 'Library'],
         url: 'https://allyjs.io/',
+    },
+    {
+        name: 'Alook',
+        description:
+            'Open-source multi-agent collaboration workspace connecting developers and local coding agents (Claude Code, Codex, Cursor, OpenCode, Pi, Grok, Antigravity) in shared channels, threads, and DMs.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://alook.ai',
+        keywords: ['ai agents', 'coding agents', 'multi-agent', 'collaboration', 'open source'],
+    },
+    {
+        name: 'Aman Jain Interview Prep',
+        description:
+            'Free interview preparation hub for ML, AI, and software engineers featuring a 16-part process playbook, an interactive 6-area readiness check, and a study-plan generator with Markdown export.',
+        categories: ['Interview', 'AI', 'Learn'],
+        url: 'https://amanjain.codes/prep/',
+        keywords: ['machine learning', 'ai engineering', 'interview prep', 'study plan', 'readiness check'],
+    },
+    {
+        name: 'AmazingPlugins',
+        description: 'A house of plugins for WooCommerce. Small, sharp, free tools for real store problems.',
+        categories: ['CMS'],
+        url: 'https://amazingplugins.com',
+        keywords: ['woocommerce', 'wordpress', 'plugins', 'accessibility'],
+    },
+    {
+        name: 'AMZ Downloader',
+        description:
+            'Add Amazon listing images, grouped variant images, and videos to developer workflows through REST extraction jobs and hosted MCP.',
+        categories: ['Scraping'],
+        url: 'https://amzdownloader.com/',
+        keywords: ['amazon', 'product media', 'image extraction', 'rest api', 'mcp'],
     },
     {
         name: 'Angular DevTools',
@@ -334,6 +565,14 @@ export const resources: Resource[] = [
             'High-quality animated icons to wow your users. Available to download for free without attribution. Adjust to your brand in just a few clicks.',
         categories: ['Icon'],
         url: 'https://animatedicons.co/',
+    },
+    {
+        name: 'AnimatedWebs',
+        description:
+            'Animated website templates with live demos and AI build prompts for Claude Code, Cursor, v0 and Lovable, plus an MCP server for coding agents.',
+        categories: ['Template', 'Animation', 'Tooling'],
+        url: 'https://animatedwebs.com/',
+        keywords: ['animated websites', 'website templates', 'webgl', 'three.js', 'mcp', 'ai prompts'],
     },
     {
         name: 'Animista',
@@ -383,6 +622,14 @@ export const resources: Resource[] = [
         keywords: ['gradient', 'css', 'design tool', 'developer tool', 'background'],
     },
     {
+        name: 'Apex Flow Web Scraper',
+        description:
+            'Firecrawl-compatible web scraping API and MCP server: scrape pages to clean Markdown, crawl and map sites, search the web with page content and track page changes.',
+        categories: ['Scraping', 'AI'],
+        url: 'https://webscraper.apexflowlabs.com',
+        keywords: ['web scraping', 'scraping api', 'crawler', 'markdown', 'mcp', 'firecrawl', 'ai agents', 'rag'],
+    },
+    {
         name: 'ApexToWWW',
         description:
             'Free DNS apex/naked domain to www subdomain 301 redirect service. Automatic SSL, IPv6, HTTP/3. No signup needed — just add two DNS records.',
@@ -415,11 +662,27 @@ export const resources: Resource[] = [
         keywords: ['openai compatible', 'llm gateway', 'ai api', 'claude', 'coding agents', 'flat rate'],
     },
     {
+        name: 'Apidly Cloud',
+        description:
+            'Managed GPU servers and serverless GPU endpoints for AI workloads, billed by the second, with a REST API, CLI and SDKs.',
+        categories: ['Cloud Computing', 'Hosting', 'Serverless'],
+        url: 'https://apidly.com/',
+        keywords: ['gpu', 'gpu cloud', 'ai', 'machine learning', 'serverless'],
+    },
+    {
         name: 'Apigee',
         description:
             'Apigee, part of Google Cloud, helps leading companies design, secure, and scale application programming interfaces (APIs). Try Apigee Edge for free.',
         categories: ['API Building'],
         url: 'https://cloud.google.com/apigee',
+    },
+    {
+        name: 'ApiRuna',
+        description:
+            'Unified pay-as-you-go AI model API for developers in Russia, compatible with OpenAI and Anthropic protocols, for Claude Code, Codex and custom apps.',
+        categories: ['AI', 'API Building'],
+        url: 'https://apiruna.ai/',
+        keywords: ['llm', 'api gateway', 'openai', 'anthropic', 'claude code', 'codex'],
     },
     {
         name: 'APISign',
@@ -494,6 +757,14 @@ export const resources: Resource[] = [
         url: 'https://app-mockup.com/',
     },
     {
+        name: 'AppScreen',
+        description:
+            'Browser editor for App Store and Google Play screenshots, with iPhone and Android device frames. Free to use, no sign-up needed.',
+        categories: ['Design', 'Screenshot', 'Marketing'],
+        url: 'https://appscreen.pro',
+        keywords: ['app store screenshots', 'google play screenshots', 'ios', 'android', 'device frames', 'aso'],
+    },
+    {
         name: 'AppStore Tracker',
         description: 'An open AppStore Explorer',
         categories: ['Analytics', 'Marketing'],
@@ -506,6 +777,14 @@ export const resources: Resource[] = [
             'Appwrite provides web and mobile developers with a set of easy-to-use and integrate REST APIs to manage their core backend needs.',
         categories: ['API Building'],
         url: 'https://appwrite.io/',
+    },
+    {
+        name: 'Appy',
+        description:
+            'Mobile deep linking and attribution SDKs, smart links, REST API and MCP tools for app developers. Hosted SDK access requires Enterprise.',
+        categories: ['Library', 'Analytics', 'Tooling'],
+        url: 'https://appy.to',
+        keywords: ['mobile', 'deep linking', 'attribution', 'sdk', 'rest api', 'mcp'],
     },
     {
         name: 'Aptabase',
@@ -522,6 +801,14 @@ export const resources: Resource[] = [
         categories: ['Cloud Computing', 'Productivity'],
         url: 'https://aptakube.com',
         keywords: ['kubernetes'],
+    },
+    {
+        name: 'ArabyHost',
+        description:
+            'Web hosting and domains for Egypt and the Arab world: cPanel on LiteSpeed, SSH, Node.js and Python plans, a domain API and an MCP server for your AI assistant.',
+        categories: ['Hosting', 'Domain'],
+        url: 'https://arabyhost.com/en/',
+        keywords: ['web hosting', 'domains', 'cpanel', 'litespeed', 'nodejs', 'python', 'mcp', 'arabic', 'egypt'],
     },
     {
         name: 'Archcore',
@@ -553,11 +840,36 @@ export const resources: Resource[] = [
         keywords: ['youtube summarizer', 'youtube video summarizer', 'youtube ai summary', 'youtube video summary ai'],
     },
     {
+        name: 'ASOScan',
+        description:
+            'Complete App Store Optimization platform for App Store and Google Play: keywords, ranks, competitors, ASO recommendations, in a web dashboard or AI assistant.',
+        categories: ['AI', 'Analytics', 'Marketing'],
+        url: 'https://asoscan.com',
+        keywords: [
+            'aso',
+            'app store optimization',
+            'keyword rankings',
+            'app store',
+            'google play',
+            'mcp',
+            'agent skills',
+            'api',
+        ],
+    },
+    {
         name: 'ATemplate',
         description: 'Free WebSite Templates with A Template',
         categories: ['Template', 'Productivity'],
         url: 'https://atemplate.com',
         keywords: ['website templates', 'free website templates'],
+    },
+    {
+        name: 'AuditSeal',
+        description:
+            'Local WCAG 2.2 AA and EU EAA accessibility auditor for Chrome, Edge, Firefox, and WordPress with bundled axe-core, cropped evidence, and contrast fixes.',
+        categories: ['Accessibility', 'Extension', 'Testing'],
+        url: 'https://auditseal.newideas.cc',
+        keywords: ['accessibility', 'wcag', 'eaa', 'a11y', 'axe-core', 'contrast checker', 'wordpress'],
     },
     {
         name: 'Authentic Jobs',
@@ -566,11 +878,58 @@ export const resources: Resource[] = [
         url: 'https://authenticjobs.com/',
     },
     {
+        name: 'AutoCat Developer Tools',
+        description:
+            'Developer-only view of the AutoCat tool set: eleven single-file browser tools for the work of building and debugging software — JSON formatter and validator, regex tester, JWT decoder, Base64 and URL encoder, five-field cron parser, CSV to JSON converter, SQL formatter, UUID and SHA hash tool, Unix timestamp converter, text diff checker and Markdown preview. Each tool is one HTML file that runs in the tab and uploads nothing; no account, no usage limit, and every page states its own limits.',
+        categories: ['Tooling', 'Productivity', 'Open Source'],
+        url: 'https://autocatsol.com/dev-tools/',
+        keywords: [
+            'json formatter',
+            'regex tester',
+            'jwt decoder',
+            'cron parser',
+            'csv to json',
+            'sql formatter',
+            'unix timestamp',
+            'diff checker',
+        ],
+    },
+    {
+        name: 'AutoCoder.cc',
+        description: 'Turn ideas into full-stack apps with AI',
+        categories: ['AI'],
+        url: 'https://autocoder.cc',
+    },
+    {
+        name: 'AutoHorse',
+        description:
+            'Edge-cached GitHub README SVG stat cards, no-OAuth 2026 GitHub Wrapped receipts, and 9 browser-local developer utilities with no signup.',
+        categories: ['Tooling', 'Productivity', 'Open Source'],
+        url: 'https://autohorse.top',
+        keywords: ['github stats', 'svg cards', 'readme', 'developer tools', 'json', 'jwt', 'cron', 'regex'],
+    },
+    {
+        name: 'AUTOMATER.ai',
+        description:
+            'Tray app that tracks every AI coding agent you run: searchable past sessions, alerts when one is waiting on you, and usage across 9 providers.',
+        categories: ['AI', 'Productivity'],
+        url: 'https://automater.ai',
+        keywords: ['ai coding', 'coding agents', 'session history', 'usage tracking', 'desktop app'],
+    },
+    {
         name: 'Automation Tools Directory',
         description: 'Handpicked Automation Tools to Boost Your Productivity',
         categories: ['Productivity', 'Tooling', 'Marketing'],
         url: 'https://www.automationtools.directory/',
         keywords: ['marketing', 'tools', 'workflow automation', 'business'],
+    },
+    {
+        name: 'AVIF Crate',
+        description:
+            'Convert AVIF assets to JPG locally in the browser, with quality preview and ZIP export for batches.',
+        categories: ['Image'],
+        url: 'https://avifcrate.com/',
+        keywords: ['avif', 'jpg', 'image converter', 'batch conversion'],
     },
     {
         name: 'Awesome a11y',
@@ -598,6 +957,22 @@ export const resources: Resource[] = [
             'A list of awesome beginners-friendly projects. Contribute to MunGell/awesome-for-beginners development by creating an account on GitHub.',
         categories: ['Hacktoberfest'],
         url: 'https://github.com/mungell/awesome-for-beginners',
+    },
+    {
+        name: 'Awesome UI Motion',
+        description:
+            '100 zero-dependency CSS/HTML UI motion presets with live demos, timing tokens and copy-ready AI porting prompts for buttons, cards, text, loading and charts.',
+        categories: ['Animation', 'UI', 'Open Source'],
+        url: 'https://dxstudio.dev/motion/',
+        keywords: ['css animation', 'ui motion', 'micro-interactions', 'motion design', 'ai prompts', 'mit'],
+    },
+    {
+        name: 'Awesome UI/UX Tools',
+        description:
+            'Community-maintained directory of UI/UX tools, design systems, accessibility resources, and developer handoff workflows.',
+        categories: ['Accessibility', 'Design', 'UI'],
+        url: 'https://github.com/aasavchauhan/awesome-design-tools',
+        keywords: ['ui/ux', 'design tools', 'design systems', 'accessibility', 'developer handoff'],
     },
     {
         name: 'AWS',

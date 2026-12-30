@@ -21,12 +21,12 @@ export const resources: Resource[] = [
         keywords: ['domain name', 'dev tools', 'AI', 'CLI'],
     },
     {
-        name: 'Nano Banana Live',
+        name: 'NanoGPT',
         description:
-            'Independent developer guide to Google Nano Banana (Gemini image API): Python quickstart, API error fixes, benchmarks and open-weight local alternatives.',
-        categories: ['AI', 'Learn', 'Documentation'],
-        url: 'https://www.nano-banana.live',
-        keywords: ['nano banana', 'gemini image api', 'image generation', 'image editing', 'python'],
+            'OpenAI-compatible API for hundreds of text, image and video models, paid per request with no subscription; deposits in card, crypto or Nano (XNO).',
+        categories: ['AI', 'API Building'],
+        url: 'https://nano-gpt.com',
+        keywords: ['llm', 'openai compatible', 'pay per request', 'image generation', 'nano', 'xno'],
     },
     {
         name: 'Narrow AI',
@@ -66,12 +66,36 @@ export const resources: Resource[] = [
         keywords: ['database', 'postgreSQL', 'dbaaS', 'postgres hosting'],
     },
     {
+        name: 'Neckrez',
+        description:
+            'Cloud VPS, GPU and bare metal servers billed hourly and paid with cryptocurrency, with a REST API, CLI and Terraform provider.',
+        categories: ['Cloud Computing', 'Hosting'],
+        url: 'https://neckrez.tech',
+        keywords: ['vps', 'cloud servers', 'hourly billing', 'crypto', 'api'],
+    },
+    {
         name: 'Neenja AI',
         description:
             'Neenja AI is a real-time AI platform that provides assistance during live interviews and assessments.',
         categories: ['Interview'],
         url: 'https://www.neenja.ai/',
         keywords: ['AI Interview Assistance', 'Assessments', 'AI'],
+    },
+    {
+        name: 'NeoMundi',
+        description:
+            'Measure AI behavior during instrumented runs and generate verifiable evidence for technical reviews and audits.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://neomundi.io/',
+        keywords: ['llm observability', 'ai measurement', 'evidence packs', 'ai governance'],
+    },
+    {
+        name: 'NerdKit',
+        description:
+            'Zero-upload browser developer tools for inspecting Parquet files, visualizing PostgreSQL EXPLAIN plans, redacting HAR secrets, and debugging JWT/WebAuthn payloads locally.',
+        categories: ['Tooling', 'Security', 'Database'],
+        url: 'https://global-utils.com/en',
+        keywords: ['developer tools', 'parquet', 'postgresql', 'har', 'jwt', 'offline'],
     },
     {
         name: 'Netlify',
@@ -93,6 +117,14 @@ export const resources: Resource[] = [
             'Production grade React applications that scale. The world’s leading companies use Next.js by Vercel to build static and dynamic websites and web applications.',
         categories: ['Programming'],
         url: 'https://nextjs.org/',
+    },
+    {
+        name: 'NextJSON',
+        description:
+            'Free online nested JSON parser, viewer and formatter with a JSON diff, schema generator, minifier and JSON to TOON converter that runs in the browser.',
+        categories: ['Tooling'],
+        url: 'https://nextjson.com',
+        keywords: ['json', 'json parser', 'json formatter', 'json diff', 'json schema'],
     },
     {
         name: 'Nextjsshop',
@@ -125,6 +157,14 @@ export const resources: Resource[] = [
         categories: ['Template', 'Programming'],
         url: 'https://nextready.dev',
         keywords: ['next.js', 'boilerplate', 'template', 'typescript', 'prisma', 'shadcn/ui'],
+    },
+    {
+        name: 'NextReset',
+        description:
+            'Independent Codex reset history and official AI incident reference, with a browser-local personal timer. No account eligibility check or guaranteed timing.',
+        categories: ['Productivity'],
+        url: 'https://nextreset.ai/',
+        keywords: ['Codex', 'reset history', 'AI incidents', 'developer reference'],
     },
     {
         name: 'NextUI',
@@ -177,11 +217,48 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Nijia',
+        description:
+            'Nijia is a macOS storage tool that maps disk usage and developer workspaces, then lets you review rebuildable artifacts before moving them to Trash.',
+        categories: ['Storage'],
+        url: 'https://nijia.app',
+        keywords: ['macOS', 'disk analysis', 'developer tools', 'storage cleanup'],
+    },
+    {
         name: 'Nitric',
         description: 'A fun and productive framework for building serverless apps',
         categories: ['API Building'],
         url: 'https://nitric.io',
         keywords: ['serverless', 'cloud', 'development', 'framework'],
+    },
+    {
+        name: 'NiuProxy',
+        description:
+            'NiuProxy provides reliable residential, ISP, mobile, and datacenter proxies for web scraping, AI agents, automation, SEO, and data collection.',
+        categories: ['Scraping'],
+        url: 'https://niuproxy.com',
+        keywords: [
+            'proxy',
+            'proxies',
+            'residential proxy',
+            'web scraping',
+            'AI agents',
+            'automation',
+            'data collection',
+            'SEO',
+            'ISP proxy',
+            'mobile proxy',
+            'datacenter proxy',
+            'API',
+        ],
+    },
+    {
+        name: 'NNZen',
+        description:
+            'Live OpenRouter AI model pricing, TTFT/throughput telemetry, and exact-ID Arena leaderboard rankings across 1,200+ models with a free read-only API and MCP server.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://nnzen.com',
+        keywords: ['ai', 'llm', 'openrouter', 'benchmarks', 'mcp', 'pricing'],
     },
     {
         name: 'No Code Website Builder',
@@ -200,10 +277,49 @@ export const resources: Resource[] = [
         keywords: ['icons', 'svg', 'png', 'free icons', 'no attribution'],
     },
     {
+        name: 'NoCert',
+        description: 'Discovers public and internal TLS certificates, tracks expiry dates and sends alerts.',
+        categories: ['Security', 'Tooling'],
+        url: 'https://nocert.io',
+        keywords: ['tls', 'ssl', 'certificates', 'monitoring', 'expiry alerts'],
+    },
+    {
+        name: 'NoctHost',
+        description:
+            'Hourly-billed VPS, GPU and bare metal on Hetzner, Vultr, DigitalOcean, Linode and OVHcloud from one prepaid balance, with an API.',
+        categories: ['Cloud Computing', 'Hosting'],
+        url: 'https://nocthost.com',
+        keywords: ['vps', 'cloud servers', 'gpu', 'hourly billing', 'api', 'terraform'],
+    },
+    {
+        name: 'NodeHelix',
+        description:
+            'OpenAI-compatible API for DeepSeek, GLM and Seed chat models, image and video generation, plus cloud servers and an MCP server. Prepaid, pay per use.',
+        categories: ['AI', 'API Building', 'Cloud Computing'],
+        url: 'https://nodehelix.io',
+        keywords: ['llm', 'ai gateway', 'openai compatible', 'deepseek', 'video generation', 'mcp', 'vps'],
+    },
+    {
+        name: 'Nodox',
+        description:
+            'Sandbox APIs compatible with Stripe, Slack, OpenAI and others that return 429s, 5xx errors and duplicate webhooks on request, to test retries.',
+        categories: ['Testing', 'API Building', 'AI'],
+        url: 'https://www.nodox.ai',
+        keywords: ['mock api', 'sandbox', 'rate limit', 'webhooks', 'ai agents', 'mcp'],
+    },
+    {
         name: 'Nomad List',
         description: 'Best places to live for a digital nomad',
         categories: ['Job', 'Job', 'Remote'],
         url: 'https://nomadlist.com/',
+    },
+    {
+        name: 'NoncePay',
+        description:
+            'Non-custodial crypto payment API: accept USDT, USDC, BTC, ETH, SOL and more with a deposit address per payment, forwarded to your wallet, with signed callbacks. No account, no API key.',
+        categories: ['Web3', 'Tooling'],
+        url: 'https://noncepay.app',
+        keywords: ['crypto payments', 'payment gateway', 'usdt', 'bitcoin', 'webhooks', 'non-custodial'],
     },
     {
         name: 'Nord',
@@ -225,6 +341,14 @@ export const resources: Resource[] = [
             'react',
             'arcticicestudio',
         ],
+    },
+    {
+        name: 'NOS Workspace',
+        description:
+            'Paste HTML, edit text on the rendered page, and share one link. For reports, presentations, portfolios and front-end prototypes.',
+        categories: ['Productivity'],
+        url: 'https://nos-workspace.com',
+        keywords: ['html', 'html editor', 'reports', 'presentations', 'portfolios', 'link sharing'],
     },
     {
         name: 'Notepad++',

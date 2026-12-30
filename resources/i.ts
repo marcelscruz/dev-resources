@@ -2,11 +2,41 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'IAP Screenshot Check',
+        description:
+            'Free browser-based App Store In-App Purchase review screenshot checker for size, format, and alpha channel across Apple platforms.',
+        categories: ['Screenshot', 'Testing', 'Tooling'],
+        url: 'https://iapscreenshot.com',
+        keywords: ['ios', 'app store', 'in-app purchase', 'iap', 'screenshot', 'alpha channel', 'app store connect'],
+    },
+    {
+        name: 'Icon Monks',
+        description:
+            'Free MIT icon library with over 6,000 icons in five weights, and packages for React, Vue, Flutter, SwiftUI and Jetpack Compose.',
+        categories: ['Icon', 'Design', 'Open Source'],
+        url: 'https://www.iconmonks.co/',
+        keywords: ['icons', 'svg icons', 'open source icons', 'react icons', 'vue icons'],
+    },
+    {
+        name: 'IconAI.art',
+        description:
+            'Create app icons from prompts or reference images. Compare styles, refine details with comments, and export PNGs and platform icon packs.',
+        categories: ['Icon'],
+        url: 'https://iconai.art/',
+    },
+    {
         name: 'Iconbuddy',
         description:
             'Search, download, customize, edit over 100k+ open source icons. Iconbuddy is a powerful icon search engine and manager. It helps you download icons in SVG, PNG, WEBP, JSX, VUE, Base64 formats.',
         categories: ['Icon'],
         url: 'https://iconbuddy.app',
+    },
+    {
+        name: 'Icondusk',
+        description:
+            'Free icons for websites, apps and presentations. Free SVG and PNG icons, free for commercial use, no signup and no attribution required.',
+        categories: ['Icon', 'Design'],
+        url: 'https://icondusk.com',
     },
     {
         name: 'Iconic',
@@ -117,10 +147,34 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'IconZebra',
+        description:
+            'Search and download 23,366 free SVG and PNG icons from 14 open-source sets. Free for commercial use, no sign-up, and no credit required.',
+        categories: ['Icon'],
+        url: 'https://www.iconzebra.com',
+        keywords: ['icons', 'svg icons', 'png icons', 'open source icons', 'free icons'],
+    },
+    {
         name: 'Icônes',
         description: 'Icon Explorer with Instant searching, powered by Iconify',
         categories: ['Icon'],
         url: 'https://icones.netlify.app/',
+    },
+    {
+        name: 'iKawn Mirror SDK',
+        description:
+            'Browser, iOS and Android SDKs for adding live virtual try-on to apps and stores. An alternative to Decart and AnyWear.studio.',
+        categories: ['AI', 'Video', 'Image'],
+        url: 'https://platform.ikawn.com',
+        keywords: ['virtual try-on', 'sdk', 'javascript', 'swift', 'kotlin', 'react', 'ecommerce'],
+    },
+    {
+        name: 'Illos',
+        description:
+            'Animated SVG illustrations for product sites in four themes, light and dark, 65 free. Skills and an MCP server let coding agents add them.',
+        categories: ['Illustration'],
+        url: 'https://illos.dev',
+        keywords: ['svg', 'animated illustrations', 'react', 'claude code', 'cursor', 'mcp'],
     },
     {
         name: 'Illustrations-figma',
@@ -128,6 +182,14 @@ export const resources: Resource[] = [
             'More than 5000 vector illustrations you can use inside Figma. All the figma illustrations are in SVG & PNG formats and includes styles like flat, lined, abstract and more.',
         categories: ['Illustration'],
         url: 'https://www.artify.co/illustrations-figma',
+    },
+    {
+        name: 'iLoveDevTool',
+        description:
+            'Free online developer tools: code playgrounds for Python, PHP, Java, C++, and Go, plus JSON/XML converters, formatters, text diff, and regex testing.',
+        categories: ['Tooling', 'Programming', 'Editor'],
+        url: 'https://www.ilovedevtool.com/en-US',
+        keywords: ['developer tools', 'playground', 'online compiler', 'json', 'formatter', 'diff', 'regex'],
     },
     {
         name: 'Image to ASCII',
@@ -138,10 +200,42 @@ export const resources: Resource[] = [
         keywords: ['ascii art', 'image to ascii', 'readme', 'ansi', 'markdown', 'local processing'],
     },
     {
+        name: 'Imagera Code',
+        description:
+            'AI coding agent for the terminal: reads and edits your project, runs commands and tests, and works with Claude, GPT, Gemini and hundreds of other models on one paid plan.',
+        categories: ['AI', 'Terminal', 'Code Generator'],
+        url: 'https://imagera.ai/code',
+        keywords: ['ai coding agent', 'cli', 'terminal', 'claude', 'gpt', 'gemini', 'mcp'],
+    },
+    {
+        name: 'imagetoolbox',
+        description:
+            'Converts images to WebP or AVIF and compresses JPG or WebP to fit a size you pick, in the browser. Also makes favicons. Nothing is uploaded.',
+        categories: ['Image', 'Performance'],
+        url: 'https://imagetoolbox.org',
+        keywords: [
+            'image converter',
+            'heic to jpg',
+            'webp',
+            'avif',
+            'image compressor',
+            'favicon generator',
+            'image to base64',
+        ],
+    },
+    {
         name: 'Img.Upscaler',
         description: 'Upscale and enhance your image by using the latest AI technology. Support batch process.',
         categories: ['AI', 'Image'],
         url: 'https://imgupscaler.com',
+    },
+    {
+        name: 'InboxIt DevOps',
+        description:
+            'Create temporary inboxes for automated email tests and send transactional email through an API or SMTP.',
+        categories: ['Email', 'Testing'],
+        url: 'https://inboxit.wtf/devops/',
+        keywords: ['email testing', 'sandbox', 'smtp', 'transactional email'],
     },
     {
         name: 'inboxsink',
@@ -345,6 +439,14 @@ export const resources: Resource[] = [
         description: 'Carefully crafted isometric icons.',
         categories: ['Icon'],
         url: 'https://www.isocons.app',
+    },
+    {
+        name: 'IT Playbook',
+        description:
+            'IT courses you can read or listen to: cloud, DevOps, Kubernetes, databases, security. Chapter 1 of every course is free; the rest is paid.',
+        categories: ['Learn'],
+        url: 'https://itplaybook.org',
+        keywords: ['devops', 'cloud', 'kubernetes', 'docker', 'terraform', 'linux', 'python', 'courses', 'audio'],
     },
     {
         name: 'ItsPaint',

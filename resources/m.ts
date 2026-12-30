@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'Maatha Khulo',
+        description:
+            'Learn to code in a browser game: fix machines with Python, SQL, Rust or MATLAB-compatible code. Tests check every task. Free to start, paid after that.',
+        categories: ['Learn', 'Programming', 'Code Challenge'],
+        url: 'https://maathakhulo.com',
+        keywords: ['python', 'sql', 'rust', 'matlab', 'octave', 'digital logic', 'exercises', 'game'],
+    },
+    {
         name: 'MacMD Viewer',
         description:
             'Read-only Markdown viewer for macOS 14+ for READMEs, docs and agent-written plans, with Mermaid, syntax highlighting, live reload and Quick Look.',
@@ -53,6 +61,14 @@ export const resources: Resource[] = [
         keywords: ['AI', 'photo editing', 'image editing', 'background remover'],
     },
     {
+        name: 'Magic Layers',
+        description:
+            'Separates a flat PNG or JPEG into layers: text, subject, decorations and background come back as named transparent PNG layers you can download and edit.',
+        categories: ['Image', 'AI'],
+        url: 'https://magiclayers.net/',
+        keywords: ['image to layers', 'separate image layers', 'layer decomposition', 'design'],
+    },
+    {
         name: 'Magic Potion',
         description: 'Visual AI Prompt Editor',
         categories: ['Productivity', 'AI', 'Editor'],
@@ -71,6 +87,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Tooling'],
         url: 'https://magicbox.tools',
         keywords: ['ai tools', 'ai tools navigation', 'ai tools directory'],
+    },
+    {
+        name: 'MailCheck',
+        description:
+            'Disposable email, alias and MX domain verification tool and public JSON API covering 95,000+ domains with OpenAPI spec and a free no-key tier.',
+        categories: ['Email', 'Security', 'API Building'],
+        url: 'https://mailcheck.moersbergerit.de',
+        keywords: ['disposable email', 'email validation', 'mx', 'anti-spam', 'api', 'openapi'],
     },
     {
         name: 'Mailchimp',
@@ -93,6 +117,30 @@ export const resources: Resource[] = [
         url: 'https://www.mailgun.com/',
     },
     {
+        name: 'Mailtrap',
+        description:
+            'Email API and SMTP for transactional and bulk email, with official SDKs, webhooks, email logs and inbound email.',
+        categories: ['Email'],
+        url: 'https://mailtrap.io/',
+        keywords: ['email api', 'smtp', 'transactional email', 'bulk email', 'webhooks', 'sdk'],
+    },
+    {
+        name: 'MailVeri',
+        description:
+            'MailVeri cleans email lists in bulk and in real time: deep SMTP, catch-all, disposable and role detection. $59 per 100K, credits never expire, 1,000 free credits.',
+        categories: ['Email'],
+        url: 'https://mailveri.com',
+        keywords: [
+            'email verification',
+            'email validation',
+            'list cleaning',
+            'disposable email',
+            'catch-all',
+            'api',
+            'mcp',
+        ],
+    },
+    {
         name: 'Majestic',
         description:
             '⚡ Zero config GUI for Jest. Contribute to Raathigesh/majestic development by creating an account on GitHub.',
@@ -104,6 +152,14 @@ export const resources: Resource[] = [
         description: 'Learn to bootstrap profitable startups the indie way.',
         categories: ['Book', 'Startup'],
         url: 'https://makebook.io/',
+    },
+    {
+        name: 'maliang-deai',
+        description:
+            'MIT-licensed CLI, SARIF 2.1.0 CI linter, Agent Skill, and TypeScript MCP server for scanning AI writing patterns in docs, READMEs, and manuscripts.',
+        categories: ['AI', 'Documentation', 'Tooling'],
+        url: 'https://github.com/Deng-m1/maliang-deai',
+        keywords: ['mcp', 'mcp-server', 'cli', 'sarif', 'linter', 'documentation', 'agent-skill', 'open source'],
     },
     {
         name: 'Mantine',
@@ -192,6 +248,14 @@ export const resources: Resource[] = [
         keywords: ['streaming markdown', 'ai chat', 'frontend', 'vue', 'react', 'svelte', 'angular'],
     },
     {
+        name: 'MarkupSprig',
+        description:
+            'XML to JSON and XML to CSV converters that run in the browser. Attributes are kept and repeated elements become arrays or rows.',
+        categories: ['Tooling'],
+        url: 'https://markupsprig.com',
+        keywords: ['xml', 'json', 'csv', 'converter'],
+    },
+    {
         name: 'Mastery Games',
         description:
             'Learn frontend development through play, repetition, and sleep. Each game builds up your skills from the ground up using the educational process of scaffolding. You learn one new concept at a time, and leverage spaced repetition to solidify each concept.',
@@ -232,18 +296,18 @@ export const resources: Resource[] = [
         url: 'https://github.com/themeselection/materio-mui-react-nextjs-admin-template-free',
     },
     {
-        name: 'Materix',
-        description:
-            'Curated directory of AI tools for game developers, organized by task, asset type and engine, with guides and practical workflows.',
-        categories: ['AI', 'Learn', 'Tooling'],
-        url: 'https://materix.org/',
-        keywords: ['game development', 'ai tools directory', 'unity', 'godot', 'unreal'],
-    },
-    {
         name: 'Matomo',
         description: 'Matomo',
         categories: ['Analytics'],
         url: 'https://matomo.org/',
+    },
+    {
+        name: 'MCP Security Token Auditor',
+        description:
+            'Zero-dependency MIT MCP server auditing agent MCP configs for least privilege, leaked secrets, and token waste.',
+        categories: ['AI', 'Security', 'Tooling'],
+        url: 'https://github.com/xiaomo945/mcp-security-token-auditor',
+        keywords: ['mcp', 'security', 'claude code', 'cursor', 'secret scanning', 'open source'],
     },
     {
         name: 'MDN Web Docs',
@@ -271,6 +335,14 @@ export const resources: Resource[] = [
             'Hybrid AI Search Engine: Instantly Get Accurate Answers from the Internet, Bookmarks, Notes, and Docs.',
         categories: ['AI', 'Productivity'],
         url: 'https://www.memfree.me/',
+    },
+    {
+        name: 'Memory Cloud',
+        description:
+            'Shared cloud memory for coding Agents such as Claude Code, Codex and Cursor, so a decision saved in one Agent can be recalled in another.',
+        categories: ['AI', 'Productivity', 'Tooling'],
+        url: 'https://www.memcloud.app',
+        keywords: ['agent memory', 'mcp', 'claude code', 'codex', 'cursor', 'coding agents'],
     },
     {
         name: 'Meridian',
@@ -327,11 +399,56 @@ export const resources: Resource[] = [
         url: 'https://www.microsoft.com/en-us/sql-server',
     },
     {
+        name: 'MileArc',
+        description:
+            'Free, unauthenticated CORS JSON REST API (/api/), stateless Streamable HTTP MCP server (/mcp/), and MIT WGS-84 geodesic library covering 4,080+ scheduled airports.',
+        categories: ['API Building', 'Open Source', 'AI'],
+        url: 'https://flightmilecalculator.com/',
+        keywords: ['api', 'mcp', 'geodesic', 'wgs84', 'airports', 'distance', 'cors', 'json'],
+    },
+    {
+        name: 'MinifyAssets',
+        description:
+            'Free browser-based tools to minify, format, and validate CSS, JavaScript, HTML, JSON, and more — nothing leaves your browser.',
+        categories: ['Tooling'],
+        url: 'https://minifyassets.com/',
+        keywords: [
+            'css minifier',
+            'js minifier',
+            'html minifier',
+            'json formatter',
+            'code validator',
+            'developer tools',
+            'web development',
+            'base64 encoder',
+            'regex tester',
+            'uuid generator',
+            'online tools',
+            'free tools',
+        ],
+    },
+    {
         name: 'Minimal Gallery',
         description: 'Hand-picked website inspiration, tools, domains and more.',
         categories: ['Design', 'UI', 'Inspiration'],
         url: 'https://minimal.gallery/',
         keywords: ['minimal', 'design', 'ui', 'inspiration'],
+    },
+    {
+        name: 'Mint',
+        description:
+            'AI 3D model generator, CC0 1.0 GLB model library (8,573+ free downloadable models), REST API, and hosted MCP server for Three.js, Blender, and game developers.',
+        categories: ['AI', 'Design', 'Tooling'],
+        url: 'https://mint.gg/',
+        keywords: ['3d', 'glb', 'mcp', 'cc0', 'threejs', 'gamedev', 'ai'],
+    },
+    {
+        name: 'Mirabase',
+        description:
+            'Open-source context system for AI agents with versioned files, search, and cited memory compiled into one context pack per task over MCP, REST, and SDKs.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://mirabase.io',
+        keywords: ['context engineering', 'agent memory', 'mcp', 'rag', 'semantic search', 'self-hosted'],
     },
     {
         name: 'Mirage Cloud IA',
@@ -348,6 +465,22 @@ export const resources: Resource[] = [
         categories: ['Design', 'Startup', 'Productivity'],
         url: 'https://www.miruni.io/',
         keywords: ['design tool', 'visual feedback', 'web development tools', 'website collaboration tools'],
+    },
+    {
+        name: 'MITNC.site',
+        description:
+            'Free browser-based MITNC-1.0 (MIT + No Claude) license generator for GitHub projects. Copy or download a LICENSE file without signup.',
+        categories: ['Legal', 'Code Generator', 'Tooling'],
+        url: 'https://mitnc.site',
+        keywords: ['license', 'mit', 'mitnc', 'license generator', 'github', 'no claude'],
+    },
+    {
+        name: 'MixAI',
+        description:
+            'Compare prices across routing groups and call DeepSeek, Qwen and Claude models through one OpenAI-compatible API.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://imixai.xyz',
+        keywords: ['llm', 'api gateway', 'openai', 'deepseek', 'qwen', 'claude'],
     },
     {
         name: 'Mkdirs',
@@ -402,6 +535,22 @@ export const resources: Resource[] = [
         description: 'Fake REST APIs powered by Lua.',
         categories: ['API Building'],
         url: 'https://mockae.com/',
+    },
+    {
+        name: 'MockupTrace',
+        description:
+            'Overlay a Figma mockup on a live website to check pixel perfect implementation. Free Chrome, Edge, and Firefox extension, runs locally.',
+        categories: ['Extension', 'Design', 'Testing'],
+        url: 'https://mockuptrace.com',
+        keywords: ['pixel perfect', 'design overlay', 'figma', 'design to code', 'visual qa', 'browser extension'],
+    },
+    {
+        name: 'ModelSpeeds',
+        description:
+            'Compare live LLM API pricing, TTFT latency, and output token throughput across 80 models with free calculators and open JSON/CSV snapshots.',
+        categories: ['AI', 'Performance', 'Tooling'],
+        url: 'https://modelspeeds.com/',
+        keywords: ['llm', 'api pricing', 'benchmarks', 'ttft', 'latency', 'throughput', 'openrouter'],
     },
     {
         name: 'MongoDB',
@@ -488,6 +637,62 @@ export const resources: Resource[] = [
         categories: ['CDN', 'Logo', 'Image'],
         url: 'https://motomarks.io',
         keywords: ['automotive', 'car', 'manufacturer', 'logo', 'cdn'],
+    },
+    {
+        name: 'MOTSELL',
+        description:
+            'European Linux VPS/VDS in Germany and Finland and HTTP/SOCKS5 proxies with portal and Partner API.',
+        categories: ['Hosting', 'Cloud Computing'],
+        url: 'https://motsell.com',
+        keywords: ['vps', 'vds', 'linux', 'hosting', 'cloud', 'proxy', 'docker'],
+    },
+    {
+        name: 'Mova UI',
+        description:
+            'Open-source (MIT) library of 220+ interactive React motion components, View Transitions, Liquid Glass controls, an offline CLI, and a coding-agent skill.',
+        categories: ['UI', 'Animation', 'Library'],
+        url: 'https://mova-ui.com',
+        keywords: ['react', 'motion', 'animation', 'components', 'ui library', 'view transitions', 'tailwind'],
+    },
+    {
+        name: 'MoveKit',
+        description:
+            '588 looping 3D exercise animation videos, posters, and JSON metadata for fitness apps, with a keyless sample API, MCP server, and TypeScript SDK.',
+        categories: ['Video', 'Animation', 'Library'],
+        url: 'https://movekit.com',
+        keywords: [
+            'exercise',
+            'fitness',
+            'workout',
+            '3d',
+            'animations',
+            'videos',
+            'api',
+            'mcp',
+            'metadata',
+            'react-native',
+            'expo',
+            'flutter',
+        ],
+    },
+    {
+        name: 'MyAgents',
+        description:
+            'Open-source (Apache-2.0) local-first desktop AI agent workbench for macOS & Windows running Claude Code, Codex, and DeepSeek Harness with script-gated tasks.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://myagents.io',
+        keywords: [
+            'ai agents',
+            'claude code',
+            'codex',
+            'deepseek',
+            'mcp',
+            'tauri',
+            'rust',
+            'desktop workbench',
+            'local-first',
+            'automation',
+        ],
     },
     {
         name: 'MyPerfectResume',

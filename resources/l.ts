@@ -45,6 +45,14 @@ export const resources: Resource[] = [
         url: 'https://gumroad.com/a/124908659',
     },
     {
+        name: 'Lantern Works',
+        description:
+            'GPU cloud rental prices compared across tracked providers, with source links and check dates. Free JSON API and a free, read-only MCP server for agents.',
+        categories: ['AI', 'Cloud Computing'],
+        url: 'https://thelanternworks.com',
+        keywords: ['gpu', 'gpu cloud', 'gpu pricing', 'mcp', 'ai agents', 'h100'],
+    },
+    {
         name: 'Lapa Ninja',
         description:
             'The best landing page design inspiration from around the web. Lapa Ninja is created to help designers find inspiration, learn and improve design skills. The contents are selected from the best designs, and daily updated.',
@@ -74,6 +82,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Productivity'],
         url: 'https://largemi.com',
         keywords: ['ai tools', 'ai directory', 'developer productivity', 'generative ai'],
+    },
+    {
+        name: 'Latchkey',
+        description:
+            'Run one command on a fresh ephemeral Linux machine that is destroyed after. Create a job, stream logs, poll status. For coding agents and CI systems.',
+        categories: ['Cloud Computing'],
+        url: 'https://latchkey.dev',
+        keywords: ['GitHub Runner', 'DevOps', 'CI/CD'],
     },
     {
         name: 'Layoutit Grid',
@@ -310,6 +326,20 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Little Cups of Claude',
+        description: 'Short, focused tips for Claude Code, the Claude API, the Agent SDK and MCP, one per weekday.',
+        categories: ['Blog', 'Learn', 'AI'],
+        url: 'https://littlecupsofclaude.com',
+        keywords: ['claude', 'claude code', 'anthropic', 'agent sdk', 'mcp', 'ai coding'],
+    },
+    {
+        name: 'LLM Cost',
+        description:
+            'LLM API price comparison and cost calculator: 115 models from 12 providers, each price linked to the official page. Free, no signup.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://llmcost.tech',
+    },
+    {
         name: 'Lobsters',
         description: 'Lobsters is a computing-focused community centered around link aggregation and discussion.',
         categories: ['Forum'],
@@ -321,6 +351,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Productivity', 'Security'],
         url: 'https://www.localchat.app/',
         keywords: ['ai chat', 'private', 'productivity tool', 'ollama alternative'],
+    },
+    {
+        name: 'LocalDevTools',
+        description:
+            'Free client-side developer utilities running in browser RAM: JSON/SQL formatters, Myers diff, regex AST tester, JWT decoder, CSS studio, and SEO tools.',
+        categories: ['Tooling', 'Browser', 'SEO'],
+        url: 'https://localdevtools.dev/',
+        keywords: ['developer tools', 'json', 'regex', 'diff', 'jwt', 'sql', 'seo', 'client-side'],
     },
     {
         name: 'LocalStack',
@@ -337,6 +375,14 @@ export const resources: Resource[] = [
             'cloud emulator',
             'serverless',
         ],
+    },
+    {
+        name: 'LogBrew',
+        description:
+            'Hosted error tracking, logs, traces, and metrics with native OpenTelemetry ingest and an MCP server so coding agents can read production data.',
+        categories: ['Logging', 'Performance', 'Tooling'],
+        url: 'https://logbrew.co',
+        keywords: ['error tracking', 'logs', 'tracing', 'opentelemetry', 'mcp', 'observability'],
     },
     {
         name: 'logoapi.sh',
@@ -369,10 +415,26 @@ export const resources: Resource[] = [
         url: 'https://logrocket.com/',
     },
     {
+        name: 'LokiProxy',
+        description:
+            'LokiProxy offers free trials, Residential Proxies from $0.48/GB, and Unlimited Proxies at $10/hour for flexible, reliable data scraping.',
+        categories: ['Scraping'],
+        url: 'https://www.lokiproxy.com/',
+        keywords: ['lokiproxy', 'residential proxies', 'unlimited proxies', 'data scraping'],
+    },
+    {
         name: 'Looka',
         description: 'Make a logo and build a brand you love with Looka.',
         categories: ['Logo'],
         url: 'https://looka.com',
+    },
+    {
+        name: 'Lookproof',
+        description:
+            "Checks for a domain's SPF, DKIM, DMARC, DNS, TLS and HTTP headers, as an API, an MCP server and free browser tools. Each problem comes with an explanation.",
+        categories: ['Email', 'Domain', 'Security'],
+        url: 'https://lookproof.dev',
+        keywords: ['spf', 'dkim', 'dmarc', 'dns', 'tls', 'mcp', 'api'],
     },
     {
         name: 'Lorem Picsum',
@@ -407,6 +469,14 @@ export const resources: Resource[] = [
             'Free Illustrations and Icons for everyone. Use them for anything you like. Free for commercial and personal use.',
         categories: ['Illustration'],
         url: 'https://lukaszadam.com/illustrations',
+    },
+    {
+        name: 'LumioUI',
+        description:
+            'React Native and Expo UI library with 75 free MIT components, 3,072 icons and screen templates, installed as source with Reanimated motion.',
+        categories: ['UI', 'Animation', 'Icon'],
+        url: 'https://lumioui.com',
+        keywords: ['react native', 'expo', 'ui library', 'components', 'reanimated', 'nativewind'],
     },
     {
         name: 'Luqum',

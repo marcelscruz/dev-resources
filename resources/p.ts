@@ -2,6 +2,22 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'PackDemo',
+        description:
+            'Chrome extension for recording interactive click-through product demos with local PII masking and self-hosted HTML, MP4, WebM, and Markdown exports.',
+        categories: ['Extension', 'Documentation', 'Tooling'],
+        url: 'https://packdemo.com',
+        keywords: ['chrome extension', 'product demo', 'interactive demo', 'documentation', 'self-hosted'],
+    },
+    {
+        name: 'PackOpt',
+        description:
+            'Deterministic pure-Rust 3D cartonization, 2027 carrier DIM-weight (UPS, FedEx, USPS, DHL, DPD, InPost, Nova Poshta), Pallet Ti-Hi, Zebra ZPL slip, and EU PPWR Art. 24 API and Remote MCP server with OpenAPI 3.1 spec and free developer tier.',
+        categories: ['API Building', 'Tooling'],
+        url: 'https://packopt.xyz',
+        keywords: ['api', 'mcp', 'rust', '3d-bin-packing', 'cartonization', 'shipping', 'logistics', 'openapi', 'zpl'],
+    },
+    {
         name: 'PageGuard',
         description:
             'Free all-in-one website health scanner. Checks SEO, ADA/WCAG accessibility, Core Web Vitals performance, and best practices in one scan. Paid plans add automated monitoring and alerts.',
@@ -52,6 +68,21 @@ export const resources: Resource[] = [
         keywords: ['cro', 'conversion rate optimization', 'landing pages', 'cro audit'],
     },
     {
+        name: 'Panda Federation',
+        description:
+            'Open-source Python MCP servers, pay-per-event Apify Actors, and free browser tools for official public data: citations, federal grants, NPI, and DNS audits.',
+        categories: ['AI', 'Scraping', 'Tooling'],
+        url: 'https://pandafederation.com/',
+        keywords: ['mcp', 'public data', 'apify', 'citation checker', 'dns security', 'grants', 'ai agents'],
+    },
+    {
+        name: 'Panoply',
+        description: 'Independent directory of data tools',
+        categories: ['Analytics', 'Database', 'Tooling'],
+        url: 'https://panoply.io/',
+        keywords: ['data tools directory', 'data stack', 'data warehouse', 'etl tools'],
+    },
+    {
         name: 'PassVult',
         description: 'Most private password manager',
         categories: ['Productivity', 'Security', 'Startup'],
@@ -65,14 +96,6 @@ export const resources: Resource[] = [
         categories: ['Blog', 'AI'],
         url: 'https://pastagi.com',
         keywords: ['ai engineering', 'llm', 'inference cost', 'evals', 'tutorials'],
-    },
-    {
-        name: 'Patronus Protect',
-        description:
-            'Hosted API to detect prompt injection in text, public webpages and documents for AI agents and RAG pipelines. Free tier available.',
-        categories: ['AI', 'Security'],
-        url: 'https://api.patronus.studio',
-        keywords: ['prompt injection', 'agent security', 'RAG', 'API'],
     },
     {
         name: 'Patterninja',
@@ -113,11 +136,35 @@ export const resources: Resource[] = [
         keywords: ['payload cms', 'next.js', 'typescript', 'shadcn', 'component registry', 'open source'],
     },
     {
+        name: 'PcapDecoder',
+        description:
+            'Free browser-based PCAP/PCAPNG analyzer that parses captures locally without uploading them. Useful for quick network traffic review, protocol inspection, and incident investigation.',
+        categories: ['Security', 'Tooling'],
+        url: 'https://pcapdecoder.com/online-pcap-analyzer/',
+        keywords: ['pcap', 'pcapng', 'packet capture', 'network forensics', 'wireshark alternative', 'browser tool'],
+    },
+    {
+        name: 'PCI DSS Script Inventory MCP',
+        description:
+            'Open-source MIT MCP server auditing PCI DSS v4.0.1 Req 6.4.3 checkout scripts, CSP headers, and EOL packages.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/pci-dss-script-inventory-mcp',
+        keywords: ['pci dss', 'csp', 'sri', 'script inventory', 'mcp', 'open source'],
+    },
+    {
         name: 'pCloudy',
         description:
             'Continuous testing platform that helps to speed up the app testing by enabling end to end continuous testing for enterprises.',
         categories: ['Testing'],
         url: 'https://www.pcloudy.com/',
+    },
+    {
+        name: 'PDFCraft',
+        description:
+            'Open-source (MIT) Python OCR library, REST API, and Remote MCP server that converts scanned PDFs into clean Markdown or EPUB and translates books across 22 languages while preserving tables, LaTeX math, and reading order.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://pdfcraft.ai',
+        keywords: ['pdf ocr', 'pdf to markdown', 'mcp server', 'rag', 'document parsing', 'python', 'open source'],
     },
     {
         name: 'pdforge',
@@ -201,19 +248,30 @@ export const resources: Resource[] = [
         url: 'https://phphub.net/',
     },
     {
+        name: 'PHPRunner',
+        description:
+            'Build database-driven PHP web apps with forms, search, dashboards, reports and user permissions. Design visually and deploy on your own infrastructure.',
+        categories: ['Code Generator'],
+        url: 'https://xlinesoft.com/',
+        keywords: [
+            'PHP',
+            'low-code',
+            'database',
+            'web application builder',
+            'code generator',
+            'forms',
+            'reports',
+            'dashboards',
+            'user permissions',
+            'self-hosted',
+        ],
+    },
+    {
         name: 'PhpStorm',
         description:
             'PhpStorm is a perfect PHP IDE for working with Symfony, Laravel, Drupal, WordPress, Laminas, Magento, Joomla!, CakePHP, Yii, and other frameworks.',
         categories: ['Editor', 'Programming'],
         url: 'https://www.jetbrains.com/phpstorm/',
-    },
-    {
-        name: 'pic2svg',
-        description:
-            'Hosted raster-to-vector converter that turns PNG/JPG images into editable SVG paths and exports PDF, EPS, AI, and DXF for design and CNC workflows.',
-        categories: ['Image', 'Design', 'Logo'],
-        url: 'https://pic2svg.com',
-        keywords: ['image to svg', 'raster to vector', 'png to svg', 'DXF export'],
     },
     {
         name: 'Pic2Vector',
@@ -222,14 +280,6 @@ export const resources: Resource[] = [
         categories: ['Image', 'Design', 'Tooling'],
         url: 'https://pic2vector.com',
         keywords: ['image to svg', 'png to svg', 'raster to vector', 'webassembly', 'vtracer', 'browser-based'],
-    },
-    {
-        name: 'PicPrepper',
-        description:
-            'Browser-based image preparation for web projects: compress, resize, and convert JPG, PNG, and WebP locally without uploading.',
-        categories: ['Image', 'Performance', 'Tooling'],
-        url: 'https://picprepper.com',
-        keywords: ['image compression', 'image resize', 'webp', 'frontend', 'browser-based'],
     },
     {
         name: 'Pictify',
@@ -260,6 +310,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Programming', 'Productivity'],
         url: 'https://pieces.app/',
         keywords: ['Productivity', 'Copilot', 'easy snippet search'],
+    },
+    {
+        name: 'Pik',
+        description:
+            'Native macOS menu bar color picker to sample any pixel on screen, save palettes, check contrast, and copy CSS/HEX/RGB/OKLCH values.',
+        categories: ['Color', 'Design'],
+        url: 'https://actnow.dev/pik',
+        keywords: ['color picker', 'macos', 'palette', 'hex', 'oklch', 'css', 'contrast'],
     },
     {
         name: 'Pilot Protocol',
@@ -316,11 +374,27 @@ export const resources: Resource[] = [
         url: 'https://pixabay.com/',
     },
     {
+        name: 'Pixel Hotbar',
+        description:
+            'Choose from 100 pixel icons and export a Godot 4.3+ hotbar of up to eight slots with the selected PNGs and licenses.',
+        categories: ['Icon', 'UI'],
+        url: 'https://agents.reseorch-ai.com/pixel-hotbar',
+        keywords: ['godot', 'pixel art', 'hotbar', 'game development'],
+    },
+    {
         name: 'Pixel Love',
         description: 'Download 15,000 icons in 6 distictive styles made for professionals.',
         categories: ['Icon'],
         url: 'https://www.pixellove.com/',
         keywords: ['icons', 'line icons', 'vector icons', 'iOS icons', 'Android icons'],
+    },
+    {
+        name: 'PixelFx Studio',
+        description:
+            "Free browser library and live customizer for 244 MIT-licensed pixel art game VFX (based on Patch\\'s open-source pixelfx). Recolor, mirror, and export transparent PNG sprite sheets with Aseprite-style JSON—no signup required.",
+        categories: ['Animation', 'Open Source', 'Tooling'],
+        url: 'https://pixelfx.io/',
+        keywords: ['pixel art', 'game vfx', 'sprite sheets', '2d animation', 'game assets', 'mit'],
     },
     {
         name: 'PixelVault',
@@ -329,14 +403,6 @@ export const resources: Resource[] = [
         categories: ['Image', 'Hosting', 'AI'],
         url: 'https://pixelvault.dev',
         keywords: ['image hosting', 'AI agents', 'screenshot hosting', 'image CDN', 'image transforms'],
-    },
-    {
-        name: 'PixVibe',
-        description:
-            'Image toolkit for developers and AI agents: compress, convert (HEIC, WebP, AVIF), resize, crop, upscale and remove backgrounds. Free tools run in the browser.',
-        categories: ['Image', 'Performance', 'AI'],
-        url: 'https://pixvibe.ai',
-        keywords: ['image compression', 'image converter', 'webp', 'avif', 'heic', 'background removal', 'AI agents'],
     },
     {
         name: 'Planet Cert',
@@ -379,6 +445,14 @@ export const resources: Resource[] = [
             'Build your IT toolkit with the skills you need to excel in your job, including security best practices, server infrastructure and virtualization. Explore our IT courses now.',
         categories: ['Learn', 'Programming'],
         url: 'https://www.pluralsight.com/',
+    },
+    {
+        name: 'PolyDraft',
+        description:
+            'An AI website builder with SEO and GEO on autopilot. Every week it recommends keywords your site can win, with the data behind each, and writes the content.',
+        categories: ['Website Builder', 'AI'],
+        url: 'https://polydraft.ai',
+        keywords: ['AI website builder', 'SEO', 'GEO', 'no-code'],
     },
     {
         name: 'Polypane',
@@ -447,18 +521,18 @@ export const resources: Resource[] = [
         keywords: ['interview', 'coding interview', 'leetcode alternative', 'system design', 'sql', 'machine learning'],
     },
     {
+        name: 'PreviewShip',
+        description:
+            'Instant frontend preview hosting for HTML, Markdown, PDF, and static build folders (dist/build/out) with fixed shareable HTTPS URLs, version rollback, CLI, and MCP server.',
+        categories: ['Hosting', 'Tooling', 'Prototyping'],
+        url: 'https://previewship.com',
+        keywords: ['static hosting', 'html preview', 'mcp', 'cli', 'prototyping', 'frontend'],
+    },
+    {
         name: 'Prime',
         description: 'Ultimate UI Framework.',
         categories: ['UI'],
         url: 'https://www.primefaces.org/',
-    },
-    {
-        name: 'PrintSocket',
-        description:
-            'Send PDFs, ZPL labels and ESC/POS receipts to printers you control, from any language, over a REST API.',
-        categories: ['API Building'],
-        url: 'https://www.printsocket.com',
-        keywords: ['printing', 'cloud printing', 'escpos', 'zpl', 'receipt printer', 'label printer', 'rest api'],
     },
     {
         name: 'Prisma',
@@ -475,6 +549,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Tooling'],
         url: 'https://prismix.dev',
         keywords: ['ai status', 'mcp servers', 'ai news', 'uptime monitoring', 'openai status', 'anthropic status'],
+    },
+    {
+        name: 'PrivateByte',
+        description:
+            'Developer cloud uniting unmetered KVM VPS ($1.99/mo), multi-model LLM inference, 48 pay-as-you-go data APIs, and static ISP proxies.',
+        categories: ['Cloud Computing', 'Hosting', 'AI'],
+        url: 'https://privatebyte.com',
+        keywords: ['vps', 'kvm', 'llm api', 'scraping api', 'proxies', 'unmetered'],
     },
     {
         name: 'Product Hunt',
@@ -544,6 +626,40 @@ export const resources: Resource[] = [
         categories: ['AI', 'Security', 'Authentication'],
         url: 'https://proxed.ai/',
         keywords: ['ai api security', 'ios api protection', 'secure ai integration', 'api key management'],
+    },
+    {
+        name: 'Proxy Workbench',
+        description:
+            'Open-source app, CLI and local API that checks HTTP/SOCKS proxies against your own site and serves the working ones on one rotating local port.',
+        categories: ['Scraping', 'Tooling', 'Open Source'],
+        url: 'https://github.com/DavidVoitenko/proxy-workbench',
+        keywords: [
+            'proxy',
+            'proxy checker',
+            'socks5',
+            'rotating proxy',
+            'web scraping',
+            'mcp',
+            'n8n',
+            'clash',
+            'sing-box',
+        ],
+    },
+    {
+        name: 'proxy.monster',
+        description:
+            'Residential, ISP, datacenter and IPv6 proxies for scraping and testing, with a REST API and an MCP server to buy and manage them from code or AI agents.',
+        categories: ['Scraping', 'Tooling', 'Testing'],
+        url: 'https://proxy.monster/',
+        keywords: ['proxy', 'residential proxies', 'socks5', 'web scraping', 'api', 'mcp'],
+    },
+    {
+        name: 'ProxyVendors',
+        description:
+            'Compare residential, ISP, datacenter, and mobile proxy providers by session, geo coverage, and pricing, plus a free exit IP check and sourcing notices.',
+        categories: ['Scraping', 'Tooling'],
+        url: 'https://proxyvendors.com',
+        keywords: ['proxy', 'residential proxy', 'isp proxy', 'web scraping', 'ip check', 'proxy comparison'],
     },
     {
         name: 'Pttrns',

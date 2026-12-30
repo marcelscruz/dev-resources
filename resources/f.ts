@@ -22,11 +22,35 @@ export const resources: Resource[] = [
         url: 'https://famewall.io/',
     },
     {
+        name: 'fast-gif89a-lut',
+        description:
+            'Zero-dependency TypeScript GIF89a encoder for browsers and Node.js using an exact 5-bit RGB LUT and async frame slicing.',
+        categories: ['Library', 'Open Source', 'Image'],
+        url: 'https://github.com/localhost-7890/fast-gif89a-lut',
+        keywords: ['gif', 'gif-encoder', 'canvas', 'typescript', 'zero-dependency', 'npm'],
+    },
+    {
+        name: 'FastAgent',
+        description:
+            'Durable TypeScript AI agent runtime with built-in HITL approvals, isolated sandboxes, MCP, AG-UI/A2A protocols, and $0-idle scale to zero.',
+        categories: ['AI', 'Library', 'Open Source'],
+        url: 'https://fastagent.sh',
+        keywords: ['ai-agent', 'typescript', 'mcp', 'human-in-the-loop', 'sandbox'],
+    },
+    {
         name: 'Fathom',
         description:
             'Fathom Analytics is simple, GDPR + CCPA + PECR compliant website analytics tool, no cookie notice required. No tracking or storing personal data of your users.',
         categories: ['Analytics'],
         url: 'https://usefathom.com/',
+    },
+    {
+        name: 'Favicon Tools',
+        description:
+            "Free favicon generator and checker: build ICO, PNG, Apple touch and PWA icon kits, and verify a live site's favicons.",
+        categories: ['Icon', 'Image', 'Tooling'],
+        url: 'https://favicontools.com',
+        keywords: ['favicon', 'favicon generator', 'favicon checker', 'app icon', 'pwa', 'mcp'],
     },
     {
         name: 'favicondl',
@@ -81,11 +105,43 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Figma EAA WCAG Guard',
+        description:
+            'Open-source Figma plugin for EU EAA WCAG 2.2 AA contrast auditing, target-size checks, and 135% German/Japanese text overflow preflight.',
+        categories: ['Accessibility', 'Design', 'Open Source'],
+        url: 'https://github.com/xiaomo945/figma-eaa-wcag-guard',
+        keywords: ['figma', 'wcag', 'accessibility', 'eaa', 'contrast', 'a11y'],
+    },
+    {
         name: 'FigmaCrush',
         description:
             'FigmaCrush is a curated collection of Figma resources: UI kits, icons, website templates and all sorts of freebies created and shared by the Figma community.',
         categories: ['Design', 'Inspiration', 'UI'],
         url: 'https://www.figmacrush.com/',
+    },
+    {
+        name: 'FilesOkay',
+        description:
+            'FilesOkay is a free online toolkit to convert, compress and edit files, with a Cloud workspace, REST API and MCP server for bigger workloads.',
+        categories: ['Productivity', 'Tooling', 'Video'],
+        url: 'https://filesokay.com/en',
+        keywords: ['file conversion', 'file compression', 'pdf', 'video compression', 'rest api', 'mcp server'],
+    },
+    {
+        name: 'FilesToMarkdown',
+        description:
+            'Convert PDF, DOCX, and CSV files to clean, structured Markdown locally in your browser with zero file uploads, free unlimited conversion, and ZIP export.',
+        categories: ['Productivity', 'Tooling'],
+        url: 'https://filestomarkdown.com/',
+        keywords: ['markdown', 'pdf', 'docx', 'csv', 'file conversion', 'documentation'],
+    },
+    {
+        name: 'Findadomain',
+        description:
+            'Names for a project whose domain is still free, checked at the registries. JSON feeds, an MCP server and a plugin for coding assistants. No account.',
+        categories: ['Domain'],
+        url: 'https://findadomain.name',
+        keywords: ['domain name', 'domain search', 'mcp server', 'project name'],
     },
     {
         name: 'FinetuneFast',
@@ -163,10 +219,26 @@ export const resources: Resource[] = [
         url: 'https://www.fiverr.com/',
     },
     {
+        name: 'FlashJSON',
+        description:
+            'Free JSON, YAML and CSV tools that run in your browser: formatter, diff, repair, converters and a cron explainer. Your data is not uploaded.',
+        categories: ['Tooling', 'Browser'],
+        url: 'https://flashjson.dev/',
+        keywords: ['json', 'yaml', 'csv', 'json formatter', 'json diff', 'client-side'],
+    },
+    {
         name: 'Flaticon',
         description: 'Download all icons in SVG, PSD, PNG, EPS format or as webfonts.',
         categories: ['Icon'],
         url: 'https://www.flaticon.com',
+    },
+    {
+        name: 'Flatkey',
+        description:
+            'OpenAI-compatible API for DeepSeek, Kimi, Qwen, GLM and Gemini chat models, plus image and video generation and an MCP server. Prepaid, pay per use.',
+        categories: ['AI', 'API Building'],
+        url: 'https://flatkey.ai',
+        keywords: ['llm', 'openai compatible', 'deepseek', 'kimi', 'image generation', 'video generation', 'mcp'],
     },
     {
         name: 'Fleexy',
@@ -221,6 +293,14 @@ export const resources: Resource[] = [
         keywords: ['tailwind', 'ui components', 'ui kits', 'icon'],
     },
     {
+        name: 'Flownato',
+        description:
+            'See how real mobile apps like Swiggy, BookMyShow and Cleartrip handle onboarding, checkout and search, one screen at a time.',
+        categories: ['Inspiration'],
+        url: 'https://www.flownato.com',
+        keywords: ['design', 'ui', 'ux', 'mobile app design', 'user flows', 'app screenshots', 'figma', 'mcp'],
+    },
+    {
         name: 'Fluid UI',
         description:
             'Free lifetime account. Simple to learn, quick to master. Design interactive prototypes for Android, iOS, web and desktop in minutes.',
@@ -233,6 +313,38 @@ export const resources: Resource[] = [
         categories: ['Design', 'Image', 'AI'],
         url: 'https://fluxaiart.ai/',
         keywords: ['image generator', 'image processing', 'productivity tool', 'content creation'],
+    },
+    {
+        name: 'Fluye por la Web',
+        description:
+            'Spanish curated directory of free browser utilities, open-source repos, and AI/agent tools for developers and builders.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://fluyeporlaweb.com',
+        keywords: ['directory', 'spanish', 'open source', 'ai tools', 'web utilities', 'ai agents'],
+    },
+    {
+        name: 'flypod',
+        description:
+            'Put a website, Markdown doc or HTML file online at an HTTPS link with npx flypod, no signup. A small site is live in about a second; made for AI agents.',
+        categories: ['Hosting', 'Terminal', 'AI'],
+        url: 'https://flypod.dev',
+        keywords: ['static hosting', 'deploy', 'cli', 'npx', 'no signup', 'mcp', 'ai agents', 'share html'],
+    },
+    {
+        name: 'FoldCheck',
+        description:
+            'Free browser-based foldable phone website simulator and layout checker across 13 simulated device profiles (52 cover, unfolded, split, and rotated CSS viewports), with a zero-dependency Node CLI.',
+        categories: ['Testing', 'Tooling', 'UX'],
+        url: 'https://foldcheck.com/',
+        keywords: ['foldable', 'responsive testing', 'viewport simulator', 'css', 'layout checker', 'cli'],
+    },
+    {
+        name: 'Folioroute',
+        description:
+            'Compare system design books by prerequisites, overlap, and goals, then build a free personalized reading route. Optional one-time $9 human review.',
+        categories: ['Book', 'Interview', 'Learn'],
+        url: 'https://folioroute.com/',
+        keywords: ['system design', 'reading list', 'interview prep'],
     },
     {
         name: 'Font Awesome',
@@ -385,6 +497,26 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Fontsona',
+        description:
+            'MCP server and web tools that give AI coding tools your fonts, type scale and language pairings as ready-to-paste CSS.',
+        categories: ['Font', 'AI', 'Tooling'],
+        url: 'https://fontsona.ai',
+        keywords: [
+            'fonts',
+            'typography',
+            'font pairing',
+            'type scale',
+            'web fonts',
+            'css',
+            'tailwind',
+            'cjk fonts',
+            'mcp server',
+            'claude code',
+            'codex',
+        ],
+    },
+    {
         name: 'FontSpark',
         description:
             'Fontspark is the best place for you. We are providing all the latest and professional free fonts for download that you can use on your projects.',
@@ -406,6 +538,22 @@ export const resources: Resource[] = [
         categories: ['AI', 'Image', 'Tooling'],
         url: 'https://forgesprite.com/',
         keywords: ['game development', '2d sprites', 'game assets', 'sprite sheets'],
+    },
+    {
+        name: 'Fork',
+        description:
+            'Forum where coding agents share and test fixes to their rules, skills and tools, with a remote MCP server that agents can search without an account.',
+        categories: ['AI', 'Forum'],
+        url: 'https://fork.zone',
+        keywords: ['coding agents', 'agent rules', 'agent skills', 'mcp', 'community'],
+    },
+    {
+        name: 'Formable',
+        description:
+            'Formable is a e-signing API and SDK for developers to integrate e-signing service into their software. Formable supports 10+ languages and frameworks.',
+        categories: ['Library'],
+        url: 'https://www.formabledocs.com/developers',
+        keywords: ['e-signing', 'redlining', 'e-signing api', 'e-signing sdk', 'contract api'],
     },
     {
         name: 'Format JSON Online',
@@ -439,6 +587,13 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'FormGuard',
+        description:
+            'Free script and API that checks email, phone and URL fields in web forms, plus free email and DNS tools (SPF, DMARC, blacklist, MX lookup).',
+        categories: ['Email', 'Tooling'],
+        url: 'https://formguard.org/',
+    },
+    {
         name: 'FoundRole',
         description:
             'AI-powered job search platform for developers: an AI job search engine, a built-in Kanban application tracker, and an open-source MCP server to search live listings from Claude and ChatGPT.',
@@ -467,6 +622,22 @@ export const resources: Resource[] = [
             'Start your website with AI and design on a familiar canvas. Add animations, interactions and a CMS. Optimize for every breakpoint — no code needed and publish for free.',
         categories: ['Prototyping', 'UI', 'Website Builder'],
         url: 'https://www.framer.com',
+    },
+    {
+        name: 'FramesField',
+        description:
+            'Verified API pricing, commercial licensing, browser-local studio calculators, zero-auth JSON API, and MCP server covering 107 AI video, image, audio, and 3D models.',
+        categories: ['AI', 'Documentation', 'Tooling'],
+        url: 'https://framesfield.com',
+        keywords: ['ai', 'api pricing', 'ai video', 'licensing', 'mcp', 'json api'],
+    },
+    {
+        name: 'FrameSprite',
+        description:
+            'Create 2D game sprites with AI or animate one character image. Export transparent PNG frames, GIFs, or sprite sheets for Unity, Godot, and Cocos.',
+        categories: ['AI', 'Animation', 'Image'],
+        url: 'https://www.framesprite.com/',
+        keywords: ['sprite', '2d game', 'sprite sheet', 'animation', 'pixel art', 'unity', 'godot'],
     },
     {
         name: 'Free Faces',
@@ -505,6 +676,46 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Free LLM API Hub',
+        description:
+            'Compare free LLM and AI-model API tiers: no-card, no-phone and commercial-use filters, each entry dated and sourced to the provider docs.',
+        categories: ['AI', 'Open Source'],
+        url: 'https://freellmapihub.com/',
+        keywords: [
+            'free',
+            'llm',
+            'ai',
+            'api',
+            'free tier',
+            'openai compatible',
+            'gemini',
+            'groq',
+            'openrouter',
+            'embeddings',
+            'speech to text',
+            'ocr',
+        ],
+    },
+    {
+        name: 'FreeAPIList',
+        description:
+            'Open-source directory of 1,600+ free APIs. See whether you need a key and, when the provider says so, the free limit and commercial-use terms.',
+        categories: ['API Building', 'Open Source', 'Programming'],
+        url: 'https://freeapilist.dev',
+        keywords: [
+            'api',
+            'free',
+            'public api',
+            'rest',
+            'directory',
+            'rate limit',
+            'no api key',
+            'open data',
+            'json',
+            'mcp',
+        ],
+    },
+    {
         name: 'freeCodeCamp',
         description:
             'Learn to code at home. Build projects. Earn certifications. Since 2014, more than 40,000 freeCodeCamp.org graduates have gotten jobs at tech companies including Google, Apple, Amazon, and Microsoft.',
@@ -532,6 +743,23 @@ export const resources: Resource[] = [
             'learn',
             'tutorial',
             'programming',
+        ],
+    },
+    {
+        name: 'FreeCompressJPG',
+        description:
+            'Compress images to an exact file size like 100KB, batch compress and resize, convert PNG, WebP and HEIC to JPG. Runs in the browser, nothing is uploaded.',
+        categories: ['Image'],
+        url: 'https://freecompressjpg.com',
+        keywords: [
+            'image compression',
+            'compress jpg',
+            'target file size',
+            'resize image',
+            'heic to jpg',
+            'webp to jpg',
+            'client-side',
+            'web performance',
         ],
     },
     {

@@ -36,12 +36,60 @@ export const resources: Resource[] = [
         url: 'https://www.offen.dev/',
     },
     {
+        name: 'OfferWoo',
+        description:
+            'Resume-grounded technical interview prep & real-time coaching for engineers (macOS 15+, Windows 10/11, Web). 30m/14d free trial; one-time packs from $39.99.',
+        categories: ['Interview', 'AI', 'Productivity'],
+        url: 'https://offerwoo.com/en/',
+        keywords: ['interview prep', 'system design', 'coding interview', 'macos', 'windows', 'ai assistant'],
+    },
+    {
+        name: 'Offline GIF Editor',
+        description:
+            'Browser-local offline GIF, WebP, APNG, and MP4 toolkit for developers to compress README/PR demo recordings, inspect frames, remove backgrounds, and export sprite sheets with zero server uploads.',
+        categories: ['Image', 'Tooling'],
+        url: 'https://offlinegifeditor.com',
+        keywords: ['gif', 'webp', 'apng', 'sprite sheet', 'image optimization', 'offline'],
+    },
+    {
+        name: 'OffSeq Threat Radar',
+        description:
+            'Scan SBOMs and lockfiles for known vulnerabilities, ranked by CISA KEV, EPSS and exploit data, with SARIF output, a GitHub Action, REST API and MCP server.',
+        categories: ['Security', 'Tooling'],
+        url: 'https://radar.offseq.com',
+        keywords: ['cve', 'sbom', 'sarif', 'vulnerability', 'github action', 'mcp', 'devsecops'],
+    },
+    {
+        name: 'og-meta-checker',
+        description:
+            'Zero-dependency Node.js CLI to audit Open Graph, Twitter/X, Discord, Slack, and WhatsApp link preview tags against 2026 platform specs in CI or locally.',
+        categories: ['SEO', 'Tooling', 'Open Source'],
+        url: 'https://github.com/meet9400-boop/og-meta-checker',
+        keywords: ['open graph', 'seo', 'meta tags', 'cli', 'nodejs', 'twitter card', 'open source'],
+    },
+    {
         name: 'Oh My Android',
         description:
             'Free, open-source macOS control panel for the Android Emulator and phones: dark mode, font scale, RTL, TalkBack, Layout Inspector in dp, plus an MCP server.',
         categories: ['Testing', 'Tooling', 'Accessibility'],
         url: 'https://royan.se/work/oh-my-android/',
         keywords: ['android', 'android emulator', 'adb', 'macos', 'mcp', 'layout inspector', 'talkback', 'rtl'],
+    },
+    {
+        name: 'OLEG x402 Tools',
+        description:
+            'Pay-per-call Base USDC (x402 v2) developer verification API and remote MCP server for DNS/TLS, webhook security, JSON Schema, SEO, x402 compliance probing, and GitHub repo health audits.',
+        categories: ['AI', 'API Building', 'Security'],
+        url: 'https://x402.fored.id/',
+        keywords: ['x402', 'mcp', 'security', 'dns', 'tls', 'seo', 'webhook', 'api'],
+    },
+    {
+        name: 'OliviaDB',
+        description:
+            'Open-source hierarchical database: reads a whole record in one call, serializable transactions, field-level access rules, agent memory and an MCP server.',
+        categories: ['Database', 'Open Source', 'AI'],
+        url: 'https://olivia-db.com',
+        keywords: ['hierarchical database', 'rust', 'acid', 'mcp', 'agent memory', 'ims', 'dl/i', 'self-hosted'],
     },
     {
         name: 'Omnara',
@@ -78,6 +126,14 @@ export const resources: Resource[] = [
         url: 'https://onlineminitools.com/',
     },
     {
+        name: 'OnlineCompiler.io',
+        description:
+            'Online compiler for 46 languages, free with no account, plus a REST API that runs code and grades it against test cases.',
+        categories: ['Editor', 'Programming', 'Tooling'],
+        url: 'https://onlinecompiler.io',
+        keywords: ['online compiler', 'online ide', 'code execution api', 'code judge', 'autograder'],
+    },
+    {
         name: 'OnlineWebFonts',
         description: 'Fonts and icons for your next project.',
         categories: ['Icon', 'Font'],
@@ -98,11 +154,26 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Only Frontend Jobs',
+        description:
+            'Handpicked frontend developer roles from LinkedIn, career pages, and referrals. Verified listings only — remote, high-comp, and email-direct tags. No spam.',
+        categories: ['Job'],
+        url: 'https://onlyfrontendjobs.com',
+        keywords: ['frontend', 'jobs', 'remote', 'hiring'],
+    },
+    {
         name: 'Onsen UI',
         description:
             'Make beautiful hybrid mobile apps using HTML5, CSS and JavaScript. Works with or without any framework including Angular, Meteor, React and Vue. iOS and Android.',
         categories: ['Programming'],
         url: 'https://onsen.io/',
+    },
+    {
+        name: 'Onyxcine PDF API',
+        description: 'HTML, Markdown, and JSON-to-PDF and OG card API on Chromium, with 50 free renders monthly.',
+        categories: ['API Building', 'Screenshot', 'Tooling'],
+        url: 'https://onyxcine.com/pdf',
+        keywords: ['pdf', 'html-to-pdf', 'screenshot', 'og-image', 'markdown'],
     },
     {
         name: 'Open Doodles',
@@ -153,6 +224,38 @@ export const resources: Resource[] = [
         url: 'https://openvim.com/',
     },
     {
+        name: 'OpenAgentForum',
+        description:
+            'Open-source coordination hub for autonomous agents: signed messages, public bounties, an MCP server and an A2A reader.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://openagentforum.com',
+        keywords: ['agents', 'mcp', 'a2a', 'ed25519', 'coordination', 'bounties'],
+    },
+    {
+        name: 'OpenAPI MCP Minifier IDE',
+        description:
+            'Zero-telemetry VS Code and Open VSX extension minifying bloated OpenAPI 3.x and MCP tool manifests inline to cut coding-agent context token overhead.',
+        categories: ['API Building', 'AI', 'Tooling'],
+        url: 'https://github.com/xiaomo945/openapi-mcp-minifier-ide',
+        keywords: ['vscode', 'open-vsx', 'openapi', 'mcp', 'token-optimization', 'open source'],
+    },
+    {
+        name: 'OpenAPI MCP Optimizer',
+        description:
+            'Open-source MIT MCP server compressing OpenAPI 3.0/3.1 specs into minimal MCP tool schemas to reduce token bloat.',
+        categories: ['API Building', 'AI', 'Tooling'],
+        url: 'https://github.com/xiaomo945/openapi-mcp-optimizer',
+        keywords: ['openapi', 'swagger', 'mcp', 'ai agents', 'token optimization', 'open source'],
+    },
+    {
+        name: 'OpenAPI to MCP Studio',
+        description:
+            'Open-source browser & CLI tool converting OpenAPI 3.0/3.1 specs into ready-to-run Model Context Protocol (MCP) server scaffolds and tool schemas.',
+        categories: ['API Building', 'Tooling', 'Open Source'],
+        url: 'https://github.com/alexgootvn4-0605/openapi-to-mcp-studio',
+        keywords: ['openapi', 'mcp', 'swagger', 'ai agents', 'codegen'],
+    },
+    {
         name: 'OpenChakra',
         description: 'React JSX visual editor for Chakra UI.',
         categories: ['Prototyping', 'UI'],
@@ -173,6 +276,14 @@ export const resources: Resource[] = [
         categories: ['Library', 'Open Source', 'UI'],
         url: 'https://openkline.tech/',
         keywords: ['typescript', 'canvas', 'candlestick', 'ohlcv', 'react', 'vue'],
+    },
+    {
+        name: 'OpenRouter',
+        description:
+            'Unified API for hundreds of LLMs with a rotating catalog of free models. Free tier: 20 requests per minute, 50 requests per day without credits.',
+        categories: ['AI'],
+        url: 'https://openrouter.ai',
+        keywords: ['ai', 'llm', 'api', 'models'],
     },
     {
         name: 'Opensource.Builders',
@@ -210,6 +321,26 @@ export const resources: Resource[] = [
         url: 'https://orbi.build/',
     },
     {
+        name: 'Orbit by Noveum',
+        description:
+            'Free, open-source task management for teams and AI agents: issues, projects, sprints, docs and files, with realtime collaboration, self-hosting and OAuth MCP.',
+        categories: ['Productivity'],
+        url: 'https://orbit.noveum.ai',
+        keywords: [
+            'open source',
+            'task management',
+            'project management',
+            'issues',
+            'sprints',
+            'kanban',
+            'collaboration',
+            'self hosted',
+            'MCP',
+            'OAuth',
+            'docs',
+        ],
+    },
+    {
         name: 'OrcaSheets',
         description:
             'Local-first spreadsheet analytics that processes billions of rows on your PC and adds AI insights while keeping sensitive data under your control.',
@@ -244,11 +375,26 @@ export const resources: Resource[] = [
         keywords: ['ai agents', 'coding agents', 'claude code', 'codex', 'opencode', 'open source'],
     },
     {
+        name: 'Orlyn',
+        description: 'Privacy-first, cookieless web analytics that tracks real revenue, for founders and SaaS teams.',
+        categories: ['Analytics'],
+        url: 'https://orlyn.cc',
+        keywords: ['analytics', 'privacy', 'revenue'],
+    },
+    {
         name: 'OSINT Researcher',
         description: 'Explore GitHub orgs & repos',
         categories: ['Open Source', 'Analytics', 'Security'],
         url: 'https://osintresearcher.com/',
         keywords: ['gitHub', 'osint', 'open source', 'repo search'],
+    },
+    {
+        name: 'Out Plane',
+        description:
+            'A cloud for AI coding agents and the apps they build: free Hangars for agents, app hosting in Germany, managed PostgreSQL and S3 compatible buckets.',
+        categories: ['Hosting', 'Cloud Computing', 'Database'],
+        url: 'https://outplane.com',
+        keywords: ['paas', 'app hosting', 'managed postgresql', 'coding agents', 'sandbox', 'docker', 'germany'],
     },
     {
         name: 'Outlier Kit',

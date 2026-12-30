@@ -45,12 +45,11 @@ export const resources: Resource[] = [
         ],
     },
     {
-        name: 'barcodegen.net',
-        description:
-            'Free online barcode generator and image API for 35 symbologies: Code 128, EAN-13, UPC-A, QR Code, Data Matrix, PDF417. No API key, signup or watermark.',
-        categories: ['API Building', 'Image', 'Tooling'],
-        url: 'https://www.barcodegen.net/',
-        keywords: ['barcode', 'qr code', 'ean-13', 'upc-a', 'code 128', 'image api', 'svg'],
+        name: 'BanglaTools',
+        description: 'Bengali Unicode and Bijoy text conversion tools for writers, students, and developers.',
+        categories: ['Writing'],
+        url: 'https://banglatools.com',
+        keywords: ['Bengali', 'Unicode', 'Bijoy', 'translation'],
     },
     {
         name: 'Barra',
@@ -58,6 +57,14 @@ export const resources: Resource[] = [
         categories: ['Marketing', 'UX', 'Analytics'],
         url: 'https://www.barra.ai/',
         keywords: ['navigation bar', 'action bar', 'offer bar', 'floating action bar'],
+    },
+    {
+        name: 'Barrion',
+        description:
+            'Agentic pentesting for web apps and APIs. Run it on demand, on a schedule or from your CI/CD pipeline.',
+        categories: ['Security', 'Testing', 'AI'],
+        url: 'https://barrion.io',
+        keywords: ['penetration testing', 'pentest', 'api security', 'web app security', 'security testing'],
     },
     {
         name: 'BatchSet',
@@ -75,6 +82,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'battle.training',
+        description:
+            'Write a JavaScript controller for a squad of vehicles, compete in ranked matches and use deterministic replays to debug your strategy.',
+        categories: ['Code Challenge', 'AI'],
+        url: 'https://battle.training',
+        keywords: ['javascript', 'bot programming', 'coding agents', 'replays'],
+    },
+    {
         name: 'Bazzly',
         description: 'Get Customers From Reddit on Autopilot',
         categories: ['Marketing', 'AI', 'Social Media'],
@@ -87,6 +102,14 @@ export const resources: Resource[] = [
             'BCMS, a headless CMS provides flexible content modeling for creative projects in Next.js, Gatsby.js, and Nuxt.js.',
         categories: ['Productivity', 'Website Builder'],
         url: 'https://thebcms.com/',
+    },
+    {
+        name: 'Beamfar',
+        description:
+            'EU-hosted website uptime, SSL/DNS/SEO drift, and passive security monitoring with a read-only MCP server.',
+        categories: ['Performance', 'Security', 'SEO'],
+        url: 'https://beamfar.com',
+        keywords: ['uptime monitoring', 'website security', 'ssl', 'seo', 'mcp'],
     },
     {
         name: 'beampipe',
@@ -160,6 +183,30 @@ export const resources: Resource[] = [
         keywords: ['directory', 'tools', 'development'],
     },
     {
+        name: 'BestJSON',
+        description:
+            'Free browser-based tools to format, validate, repair, compare, query, and convert JSON locally without uploading input.',
+        categories: ['Tooling'],
+        url: 'https://bestjson.com/',
+        keywords: ['json', 'formatter', 'validator', 'repair', 'diff', 'converter'],
+    },
+    {
+        name: 'BestMCPServers',
+        description:
+            'Open directory of 4,900+ Model Context Protocol (MCP) servers with copy-paste install configs for Claude, Cursor, VS Code, and other AI clients.',
+        categories: ['AI', 'Tooling', 'Open Source'],
+        url: 'https://bestmcpservers.ai',
+        keywords: ['mcp', 'model context protocol', 'ai agents', 'claude', 'cursor'],
+    },
+    {
+        name: 'BestWebsiteTemplate.com',
+        description:
+            'Free library of 1,000+ hand-reviewed Webflow, Framer and Shopify website templates, each scored for design and build quality.',
+        categories: ['Template', 'Website Builder', 'Inspiration'],
+        url: 'https://bestwebsitetemplate.com/',
+        keywords: ['webflow templates', 'framer templates', 'shopify themes', 'website templates', 'no-code'],
+    },
+    {
         name: 'BetaList',
         description:
             'BetaList provides an overview of upcoming internet startups. Discover and get early access to the future.',
@@ -181,6 +228,14 @@ export const resources: Resource[] = [
         categories: ['Analytics', 'Performance', 'Testing'],
         url: 'https://betterloopai.com',
         keywords: ['website audit', 'web analytics', 'web vitals', 'mcp'],
+    },
+    {
+        name: 'BetterToken',
+        description:
+            'Paid multi-model AI API gateway with one API key for text, image, and video models, offering OpenAI- and Anthropic-compatible endpoints.',
+        categories: ['AI'],
+        url: 'https://bettertoken.ai/en/',
+        keywords: ['ai', 'llm', 'api', 'gateway', 'models'],
     },
     {
         name: 'BigDevSoon',
@@ -264,6 +319,13 @@ export const resources: Resource[] = [
         keywords: ['bitcoin', 'blockchain', 'cryptocurrency', 'decentralized finance (defi)'],
     },
     {
+        name: 'Bklit UI',
+        description: 'Open-source (MIT) animated chart components for React, installed as source with the shadcn CLI.',
+        categories: ['UI', 'Library', 'Open Source'],
+        url: 'https://bklit.com',
+        keywords: ['react', 'charts', 'data visualization', 'shadcn', 'tailwind'],
+    },
+    {
         name: 'Black Illustrations',
         description:
             'Black illustrations is a series of FREE digital designs of black people for your next online project. Free for commercial and personal use.',
@@ -304,6 +366,14 @@ export const resources: Resource[] = [
         keywords: ['writer', 'ai', 'article', 'marketing'],
     },
     {
+        name: 'Blokbay',
+        description:
+            "Non-custodial crypto payment API and open source store plugins. Buyers pay in USDT, USDC, BTC, ETH or SOL straight to the merchant's wallet, 1% per payment.",
+        categories: ['Web3'],
+        url: 'https://blokbay.com/crypto-payment-gateway',
+        keywords: ['crypto payments', 'payment gateway', 'stablecoin', 'usdc', 'usdt', 'webhooks', 'woocommerce'],
+    },
+    {
         name: 'Blurbackground AI',
         description: 'Blurbackground.AI is a free online tool to edit background swiftly.',
         categories: ['AI', 'Image', 'Design'],
@@ -332,6 +402,13 @@ export const resources: Resource[] = [
         categories: ['Productivity', 'Template', 'Startup'],
         url: 'https://boilerplatehunt.com/',
         keywords: ['boilerplates', 'starter kits', 'frameworks', 'development', 'low code'],
+    },
+    {
+        name: 'Boilerplates Directory',
+        description: 'Compare SaaS starter kits and boilerplates by stack, pricing model and included features.',
+        categories: ['Productivity', 'Template', 'Startup'],
+        url: 'https://boilerplates.directory',
+        keywords: ['boilerplates', 'starter kits', 'saas', 'next.js', 'react', 'templates'],
     },
     {
         name: 'Bootify',
@@ -407,11 +484,27 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Bothosting',
+        description:
+            'Managed hosting for Discord, Telegram, WhatsApp, and Slack bots, static sites, Node.js, Python, Docker containers, and managed databases, with GitHub App deploys, PR previews, CLI, Agent MCP, and Bring Your Own Node VPS management. Includes a free Spark tier with no card required.',
+        categories: ['Hosting', 'Cloud Computing', 'Tooling'],
+        url: 'https://bothosting.dev',
+        keywords: ['hosting', 'static sites', 'bots', 'docker', 'nodejs', 'python', 'free tier', 'vps'],
+    },
+    {
         name: 'Botpool',
         description: 'Marketplace for AI-Powered Freelancers.',
         categories: ['Freelance', 'AI', 'Job'],
         url: 'https://www.botpool.ai/',
         keywords: ['freelance marketplace', 'marketplace', 'hiring', 'llm developer'],
+    },
+    {
+        name: 'BounceNot',
+        description:
+            'Email validation API for signup and onboarding. Check syntax, mail records and disposable domains, with batch checks and a free browser checker.',
+        categories: ['Email', 'Tooling'],
+        url: 'https://bouncenot.com/',
+        keywords: ['email validation', 'disposable email', 'signup', 'rest api'],
     },
     {
         name: 'Boxicons',
@@ -465,6 +558,24 @@ export const resources: Resource[] = [
         url: 'https://brave.com/',
     },
     {
+        name: 'BrewPage',
+        description:
+            'Free hosting for HTML and Markdown pages, static sites, files, JSON and KV: one API call or MCP tool returns an HTTPS link. No signup; content expires.',
+        categories: ['Hosting', 'AI', 'Tooling'],
+        url: 'https://brewpage.app',
+        keywords: [
+            'static hosting',
+            'html hosting',
+            'markdown',
+            'mcp',
+            'ai agents',
+            'api',
+            'json',
+            'kv',
+            'file sharing',
+        ],
+    },
+    {
         name: 'Briks',
         description: 'The AI Spreadsheet to Create Reports, Presentations, Charts, and Visuals',
         categories: ['AI', 'Productivity'],
@@ -487,11 +598,27 @@ export const resources: Resource[] = [
         url: 'https://www.browserling.com/',
     },
     {
+        name: 'BrowserSolver',
+        description:
+            'Web unlocker API that fetches pages behind Cloudflare and DataDome, with JS rendering, crawling and screenshots.',
+        categories: ['Scraping', 'Browser'],
+        url: 'https://www.browsersolver.com/',
+        keywords: ['web unlocker', 'anti-bot', 'cloudflare', 'headless browser', 'web scraping api'],
+    },
+    {
         name: 'BrowserStack',
         description:
             'Instant access to 2000+ browsers and real iOS and Android devices for cross browser testing. Ship apps and websites that work for everyone, every time. Get Free Trial.',
         categories: ['Browser', 'Testing'],
         url: 'https://www.browserstack.com/',
+    },
+    {
+        name: 'Buddy.Works',
+        description:
+            'Agentic cloud for pipelines, deployments, visual tests and isolated Linux sandboxes for AI agents, driven from a UI, YAML, CLI, API or MCP server.',
+        categories: ['Cloud Computing', 'AI', 'Tooling'],
+        url: 'https://buddy.works',
+        keywords: ['ci/cd', 'pipelines', 'deployment', 'sandboxes', 'mcp', 'ai agents', 'visual testing', 'devops'],
     },
     {
         name: 'Build you SaaS',

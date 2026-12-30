@@ -25,13 +25,6 @@ export const resources: Resource[] = [
         keywords: ['typescript', 'mcp', 'model context protocol', 'framework', 'developer tools'],
     },
     {
-        name: 'Xora',
-        description: 'Cloud FFmpeg API for media jobs',
-        categories: ['Video', 'Cloud Computing', 'Tooling'],
-        url: 'https://xora.sh/',
-        keywords: ['developer tool', 'ffmpeg', 'video api', 'media processing'],
-    },
-    {
         name: 'Xquik',
         description:
             'Hosted X data platform with REST, MCP, SDKs, monitoring, HMAC webhooks, and approval-gated automation. Not affiliated with X Corp.',
@@ -45,5 +38,21 @@ export const resources: Resource[] = [
             'The #1 Manual & Automated Testing App for Jira. Plan, Execute and Track your Quality Assurance with Requirements Traceability.',
         categories: ['Testing'],
         url: 'https://www.getxray.app/',
+    },
+    {
+        name: 'XShots',
+        description:
+            'Native Mac app for designing, localizing, and batch-exporting app store screenshot sets. Three-day full trial, then paid access.',
+        categories: ['Screenshot', 'Design'],
+        url: 'https://selfark.com/xshots',
+        keywords: ['app store screenshots', 'google play', 'localization', 'batch export'],
+    },
+    {
+        name: 'XXF Tools',
+        description:
+            'Compare JSON responses, format large IDs without rounding, generate TypeScript interfaces and convert Java properties to YAML in the browser.',
+        categories: ['Tooling', 'Code Generator'],
+        url: 'https://xxf.app/',
+        keywords: ['json', 'diff', 'typescript', 'yaml', 'api debugging'],
     },
 ]

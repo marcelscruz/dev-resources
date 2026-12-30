@@ -18,6 +18,23 @@ export const resources: Resource[] = [
         keywords: ['design', 'ui', 'figma', 'free-figma-templates', 'uiKitsAndLibraries'],
     },
     {
+        name: 'SaaSCity',
+        description:
+            'Gamified directory of 1,700+ SaaS, startups and AI tools on a live city map. List free, launch every Monday, get a DR 66 dofollow backlink.',
+        categories: ['Marketing'],
+        url: 'https://saascity.io',
+        keywords: [
+            'saas directory',
+            'startup directory',
+            'ai tools directory',
+            'product launch',
+            'launch platform',
+            'backlinks',
+            'indie hackers',
+            'marketing',
+        ],
+    },
+    {
         name: 'SaaSCurate',
         description: 'SaaSCurate is a community-driven platform where SaaS founders launch and grow their products.',
         categories: ['Marketing', 'Startup'],
@@ -47,6 +64,14 @@ export const resources: Resource[] = [
         url: 'https://developer.apple.com/safari/technology-preview/',
     },
     {
+        name: 'Saqr',
+        description:
+            'AI security testing for live web apps: agents run a penetration test from the outside and return each finding with proof and a fix prompt for your coding tool.',
+        categories: ['Security', 'Testing', 'AI'],
+        url: 'https://usesaqr.com',
+        keywords: ['ai security testing', 'penetration testing', 'pentest', 'web app security', 'vibe coding'],
+    },
+    {
         name: 'Say About Us',
         description: 'Collect unlimited video and text testimonials',
         categories: ['Marketing', 'Social Media', 'Startup'],
@@ -59,6 +84,14 @@ export const resources: Resource[] = [
             'Top-quality illustrations, 100% free - no attribution, no IP-related restrictions. Pick an illustration and customize to your branding using our color picker.',
         categories: ['Illustration'],
         url: 'https://2.flexiple.com/scale/all-illustrations',
+    },
+    {
+        name: 'Scalekit',
+        description:
+            'Auth for AI agents: agents call 55,000+ tools across 1,100+ apps with per-user OAuth, scoped tool access and audit logs. Also MCP auth, SSO and SCIM.',
+        categories: ['Authentication', 'AI', 'Security'],
+        url: 'https://www.scalekit.com',
+        keywords: ['agent auth', 'ai agents', 'oauth', 'tool calling', 'mcp', 'sso', 'scim'],
     },
     {
         name: 'Schedul',
@@ -74,6 +107,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Productivity'],
         url: 'https://www.scopebird.com/',
         keywords: ['product', 'scoping', 'ai', 'product management'],
+    },
+    {
+        name: 'Scrape.ly',
+        description:
+            'Cloud platform of ready-made web scrapers with a REST API, Python and JavaScript SDKs, a CLI and an MCP server for AI agents.',
+        categories: ['Scraping', 'AI'],
+        url: 'https://scrape.ly',
+        keywords: ['scraping', 'web scraping', 'api', 'mcp', 'ai agents', 'data extraction'],
     },
     {
         name: 'Scrapfly',
@@ -106,12 +147,28 @@ export const resources: Resource[] = [
         keywords: ['video', 'editor', 'mac', 'app', 'screen', 'recorder'],
     },
     {
+        name: 'Screenmint',
+        description:
+            'Create thumbnails for a site directory, record scrolling product demos or generate social previews using a REST API. Includes a Postman collection.',
+        categories: ['Screenshot', 'Video', 'Image'],
+        url: 'https://screenmint.dev/',
+        keywords: ['screenshot api', 'web page', 'thumbnails', 'open graph', 'pdf', 'mp4'],
+    },
+    {
         name: 'Screenshot Scout',
         description:
             'Screenshot Scout is a screenshot API for developers that delivers clean, production-ready screenshots of any URL with a single HTTP request.',
         categories: ['Screenshot'],
         url: 'https://screenshotscout.com/',
         keywords: ['screenshot api', 'screenshot automation', 'screenshot service'],
+    },
+    {
+        name: 'screenshot-mockup-specs',
+        description:
+            'Zero-dependency Node.js CLI and JSON spec registry to validate PNG screenshot dimensions and aspect ratios for Product Hunt, X, LinkedIn, GitHub, and App Store launches.',
+        categories: ['Screenshot', 'Tooling', 'Open Source'],
+        url: 'https://github.com/meet9400-boop/screenshot-mockup-specs',
+        keywords: ['screenshot', 'mockup', 'png', 'cli', 'nodejs', 'launch assets', 'open source'],
     },
     {
         name: 'ScreenSize',
@@ -140,6 +197,14 @@ export const resources: Resource[] = [
             'Drive more traffic and revenue with the SearchAtlas SEO Software platform! Get better results from your SEO campaigns with cutting-edge marketing and SEO tools.',
         categories: ['SEO', 'Marketing'],
         url: 'https://searchatlas.com',
+    },
+    {
+        name: 'Seele AI',
+        description:
+            'Generate game code and assets from prompts, test the gameplay in a browser, and publish a web build.',
+        categories: ['AI', 'Code Generator'],
+        url: 'https://www.seeles.ai/',
+        keywords: ['game development', 'three.js', 'game assets'],
     },
     {
         name: 'seenode',
@@ -231,6 +296,22 @@ export const resources: Resource[] = [
             'schema',
             'performance',
         ],
+    },
+    {
+        name: 'seo-console-mcp',
+        description:
+            'An MIT MCP server and CLI with 43 tools for Search Console, the App Store, Google Play and WordPress.org. A missing row is reported as unknown, never as zero.',
+        categories: ['SEO'],
+        url: 'https://seo-console.verdelic.com/',
+        keywords: ['SEO', 'MCP', 'CLI', 'Open Source'],
+    },
+    {
+        name: 'SEOAgent',
+        description:
+            'AI SEO software that finds winnable Google queries, writes and scores SEO articles, publishes to your CMS and tracks rankings and AI answers.',
+        categories: ['AI'],
+        url: 'https://seoagent.bot',
+        keywords: ['seo', 'ai seo', 'content marketing', 'organic traffic', 'rank tracking', 'ai visibility'],
     },
     {
         name: 'Seotisfy',
@@ -332,6 +413,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Shader Learn',
+        description:
+            'Learn GLSL with English and Chinese lessons, editable examples, a function reference, and a browser-based shader playground.',
+        categories: ['Learn', 'Editor', 'Programming'],
+        url: 'https://shader-learn.com/',
+        keywords: ['glsl', 'shaders', 'webgl', 'graphics programming', 'creative coding'],
+    },
+    {
         name: 'Shape',
         description:
             '26000+ Icons & Illustrations to SVG, Lottie, React. Shape lets you customize the style, colors and border of static & animated icons and illustrations. You can export to React, SVG and Lottie code.',
@@ -402,12 +491,28 @@ export const resources: Resource[] = [
         url: 'https://shipped.club',
     },
     {
+        name: 'ShipReady Metrics',
+        description:
+            'Read-only readiness scanner that checks AI-built and vibe-coded apps for security and vulnerability gaps and ranks the top fixes to make next.',
+        categories: ['Security', 'AI'],
+        url: 'https://shipreadymetrics.com',
+        keywords: ['security', 'vulnerability', 'code-scanning', 'devsecops', 'readiness'],
+    },
+    {
         name: 'Shipvela',
         description:
             'Host static websites and React/Vite frontends from GitHub or the CLI, with custom domains and managed HTTPS.',
         categories: ['Hosting', 'Cloud Computing'],
         url: 'https://shipvela.com/',
         keywords: ['static hosting', 'react', 'vite', 'github', 'cli', 'deployment', 'https'],
+    },
+    {
+        name: 'Shopify XRechnung & ScriptTag Guard',
+        description:
+            'MIT-licensed Shopify Embedded App (zero storefront JS injection) generating German XRechnung 3.0 EN 16931 UBL XML and auditing March-2027 deprecated ScriptTags.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/shopify-xrechnung-scripttag-app',
+        keywords: ['shopify', 'xrechnung', 'en-16931', 'scripttag', 'e-invoicing', 'gdpr'],
     },
     {
         name: 'ShopTalkShow',
@@ -472,6 +577,14 @@ export const resources: Resource[] = [
         url: 'https://simpleanalytics.com/',
     },
     {
+        name: 'Simple But How',
+        description:
+            'Ad-free typography reference and web toolkit featuring open-licence alternatives to 112 commercial typefaces with glyph specimens, live CSS font testers, and a 1,011-symbol Unicode/HTML/CSS copy table.',
+        categories: ['Font', 'Design', 'Tooling'],
+        url: 'https://www.simplebuthow.com/',
+        keywords: ['fonts', 'typography', 'open source fonts', 'unicode', 'css'],
+    },
+    {
         name: 'Simple Icons',
         description: '1493 Free SVG icons for popular brands.',
         categories: ['Icon'],
@@ -519,6 +632,22 @@ export const resources: Resource[] = [
         url: 'https://www.siteinspire.com/',
     },
     {
+        name: 'Sitepeel',
+        description:
+            'Website cloner to copy pages or elements, export HTML/CSS, and extract design details and assets.',
+        categories: ['Extension'],
+        url: 'https://sitepeel.dev/',
+        keywords: ['developer tools', 'design tools', 'browser extension', 'web design', 'website cloner'],
+    },
+    {
+        name: 'SiteReady AI',
+        description:
+            'Stateless web scanner that runs automated WCAG 2.2 AA DOM checks, generates spec-compliant llms.txt v2.1 files, and builds public scorecards.',
+        categories: ['Accessibility', 'SEO', 'Testing'],
+        url: 'https://siteready.agiscorecard.com',
+        keywords: ['accessibility', 'a11y', 'wcag', 'llms.txt', 'ai agents', 'mcp', 'seo checker'],
+    },
+    {
         name: 'SiteSee',
         description: 'A curated gallery of beautiful, modern websites meant to inspire web developers and designers.',
         categories: ['Design', 'Inspiration', 'UI'],
@@ -563,6 +692,14 @@ export const resources: Resource[] = [
         url: 'https://sizzy.co/',
     },
     {
+        name: 'SkaleAgents',
+        description:
+            'Control plane for AI DevOps agents. Sign in with Google, publish specialist agents, connect MCP from your IDE.',
+        categories: ['AI'],
+        url: 'https://skaleagents.com',
+        keywords: ['ai agents', 'devops', 'mcp', 'developer tools', 'ai devops', 'automation'],
+    },
+    {
         name: 'Skelementor',
         description: 'The largest ready-to-use, free Elementor component library',
         categories: ['Template', 'UI', 'Design'],
@@ -593,6 +730,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'SkillXP',
+        description:
+            'Practice SQL, Python, Rust, and TypeScript in the browser with hands-on coding exercises and immediate feedback. Beginner lessons are free.',
+        categories: ['Learn', 'Programming'],
+        url: 'https://skill-xp.com',
+        keywords: ['sql', 'python', 'rust', 'typescript', 'data engineering'],
+    },
+    {
         name: 'SkimAI',
         description: 'The ultimate AI copilot for your email inbox',
         categories: ['Email', 'AI', 'Startup'],
@@ -609,11 +754,27 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Slashtype',
+        description:
+            'Native Swift macOS menu-bar text expander with multi-Mac cloud snippet sync and one-click import from TextExpander, Alfred, Espanso, and Raycast.',
+        categories: ['Productivity', 'Tooling'],
+        url: 'https://slashtype.co',
+        keywords: ['macos', 'text expander', 'snippets', 'productivity', 'alfred', 'raycast', 'espanso'],
+    },
+    {
         name: 'Slate',
         description: 'Automation platform for SEO, Web and Content Teams',
         categories: ['Marketing', 'SEO', 'AI'],
         url: 'https://slatehq.com/',
         keywords: ['ai seo', 'content automation', 'seo tools', 'ai writing'],
+    },
+    {
+        name: 'SlateRule',
+        description:
+            'Unified compliance and security verification suite combining free live web scanners, MIT CLIs, and MCP servers for CycloneDX/SPDX SBOMs, DMARC/SPF/DKIM, WCAG 2.2 AA accessibility, PCI DSS 6.4.3 SRI/CSP, security.txt, and breach-cost modeling.',
+        categories: ['Security', 'Testing'],
+        url: 'https://slaterule.com',
+        keywords: ['compliance', 'security', 'devsecops', 'sbom', 'dmarc', 'accessibility', 'pci-dss', 'mcp'],
     },
     {
         name: 'SlingSite',
@@ -628,6 +789,14 @@ export const resources: Resource[] = [
             'privacy focused',
             'web performance',
         ],
+    },
+    {
+        name: 'Slopsquat CI/CD Guard',
+        description:
+            'Zero-telemetry VS Code and Open VSX extension blocking AI-hallucinated npm/PyPI packages, OSV CVEs, and GitHub Actions injection risks.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/slopsquat-cicd-guard',
+        keywords: ['vscode', 'open-vsx', 'slopsquatting', 'osv', 'github-actions', 'security'],
     },
     {
         name: 'Slow & Steady',
@@ -651,17 +820,25 @@ export const resources: Resource[] = [
         url: 'https://www.smashingmagazine.com/the-smashing-newsletter/',
     },
     {
+        name: 'SMSala',
+        description:
+            'SMSala is a global business messaging platform providing reliable SMS, Voice, WhatsApp, and communication solutions for businesses worldwide.',
+        categories: ['Marketing'],
+        url: 'https://smsala.com/en/',
+    },
+    {
+        name: 'SnapApp',
+        description:
+            'Native macOS screenshot, annotation, PII redaction, and offline OCR app for bug reports and docs, installable via Homebrew Cask or Mac App Store.',
+        categories: ['Screenshot', 'Tooling', 'Productivity'],
+        url: 'https://snapapp.im',
+        keywords: ['screenshot', 'macos', 'redaction', 'annotation', 'ocr', 'bug report', 'homebrew'],
+    },
+    {
         name: 'snappify',
         description: 'Snappify helps you to create beautiful code snippets with ease.',
         categories: ['Code Snippet'],
         url: 'https://snappify.io/',
-    },
-    {
-        name: 'SnappyKit',
-        description:
-            '40+ free browser-based image tools with a developer focus: favicon/ICO generation, image-to-Base64, image-to-PDF, plus 40+ conversion pairs (incl. HEIC), compression, resizing and EXIF cleanup. All processing runs client-side; files never leave the device.',
-        categories: ['Image', 'Design', 'Productivity'],
-        url: 'https://snappykit.site',
     },
     {
         name: 'Snipit',
@@ -748,6 +925,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'SOMA AI Emission Factors',
+        description:
+            'Python package and MCP server that estimate the carbon, energy and water of AI API calls from token counts, with integrations for LiteLLM, LangChain, LlamaIndex, Haystack, OpenTelemetry, Langfuse and Helicone. Free for non-commercial use.',
+        categories: ['AI'],
+        url: 'https://somaai.earth/ai-footprint/developers',
+        keywords: ['ai carbon footprint', 'llm emissions', 'token carbon', 'mcp server', 'emission factors'],
+    },
+    {
         name: 'Soro',
         description: 'SEO Autopilot & Content Writer',
         categories: ['Marketing', 'SEO', 'AI'],
@@ -808,12 +993,28 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Spare Mailbox',
+        description:
+            'Disposable inboxes with OTP extraction, a REST API and hosted MCP server for testing signup flows in your own applications.',
+        categories: ['Email', 'Testing', 'AI'],
+        url: 'https://sparemailbox.com',
+        keywords: ['email', 'testing', 'otp', 'mcp', 'api'],
+    },
+    {
         name: 'Sparqo AI',
         description:
             'Sparqo is an AI CMO platform that helps founders and small teams grow through content, SEO, and Reddit.',
         categories: ['Marketing'],
         url: 'https://sparqo.ai/',
         keywords: ['marketing'],
+    },
+    {
+        name: 'SpecQuill',
+        description:
+            'Chrome and Edge side-panel UI inspector that extracts OKLCH design tokens, checks WCAG 2.1 contrast, and exports clean Tailwind CSS v4 and React JSX.',
+        categories: ['Extension', 'UI', 'Tooling'],
+        url: 'https://apps.orzi.me/specquill/',
+        keywords: ['chrome extension', 'edge extension', 'css inspector', 'tailwind css', 'design tokens', 'oklch'],
     },
     {
         name: 'SpeedUp AI',
@@ -863,6 +1064,14 @@ export const resources: Resource[] = [
             'Squarespace is the all-in-one solution for anyone looking to create a beautiful website. Domains, eCommerce, hosting, galleries, analytics, and 24/7 support all included.',
         categories: ['Website Builder'],
         url: 'https://www.squarespace.com/',
+    },
+    {
+        name: 'SqueezyBridge',
+        description:
+            'Drop-in Lemon Squeezy /v1/licenses/* compatibility bridge for Stripe Checkout and webhooks, with live curl sandbox, MIT spec, and self-hosted Worker kit.',
+        categories: ['API Building', 'Tooling', 'Open Source'],
+        url: 'https://tools.intellifin.org/squeezy-bridge',
+        keywords: ['lemon squeezy alternative', 'stripe licensing', 'cloudflare workers', 'license api', 'webhooks'],
     },
     {
         name: 'Squoosh',
@@ -942,6 +1151,14 @@ export const resources: Resource[] = [
         url: 'https://startups.gallery/',
     },
     {
+        name: 'StaticBox',
+        description:
+            'Real Chrome for AI agents and scripts on a US home IP, with REST, Playwright CDP and a remote MCP server. Keeps your logins. 7 days free, then $5 a month',
+        categories: ['AI', 'Browser', 'Testing'],
+        url: 'https://staticbox.co',
+        keywords: ['ai agents', 'mcp', 'playwright', 'cdp', 'browser automation', 'staging', 'claude code'],
+    },
+    {
         name: 'Stormkit',
         description:
             'Stormkit integrates perfectly with your git flow. It builds, deploys and scales your javascript apps seamlessly.',
@@ -1012,6 +1229,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Studid',
+        description:
+            'Verify students and university staff through their own university login (SAML, eduGAIN). Two REST calls, free, no account. Better Auth plugin available.',
+        categories: ['Authentication'],
+        url: 'https://studid.io',
+        keywords: ['student verification', 'saml', 'sso', 'edugain', 'university login', 'better-auth', 'auth', 'api'],
+    },
+    {
         name: 'StyleShout',
         description:
             'Browse our collection of premium-like high-quality free website templates. Beautifully handcrafted designs. The best free website templates you can download.',
@@ -1033,11 +1258,35 @@ export const resources: Resource[] = [
         url: 'https://www.sublimetext.com/',
     },
     {
+        name: 'SubmitMyStartup',
+        description:
+            'An MCP server, planner and API that find where to submit your startup: free startup directories, launch sites and Product Hunt alternatives.',
+        categories: ['Startup'],
+        url: 'https://submitmystartup.com/',
+        keywords: [
+            'mcp server',
+            'startup directories',
+            'launch directories',
+            'product hunt alternatives',
+            'saas directories',
+            'submit your startup',
+            'ai tools for founders',
+        ],
+    },
+    {
         name: 'Supabase',
         description:
             'Create a backend in less than 2 minutes. Start your project with a Postgres Database, Authentication, instant APIs, and realtime subscriptions.',
         categories: ['Serverless', 'Database'],
         url: 'https://supabase.io/',
+    },
+    {
+        name: 'Supabase Postgres RLS Linter MCP',
+        description:
+            'Open-source MIT MCP server linting PostgreSQL & Supabase SQL migrations for missing RLS and policy leaks offline.',
+        categories: ['Database', 'Security', 'Tooling'],
+        url: 'https://github.com/xiaomo945/supabase-postgres-rls-linter-mcp',
+        keywords: ['supabase', 'postgresql', 'rls', 'sql linter', 'mcp', 'database security'],
     },
     {
         name: 'Supabase UI',
@@ -1058,6 +1307,14 @@ export const resources: Resource[] = [
         categories: ['Productivity', 'AI', 'Analytics'],
         url: 'https://supercamp.ai/',
         keywords: ['ai workspace', 'ai assistant', 'ai agents', 'workflow automation'],
+    },
+    {
+        name: 'SuperToken',
+        description:
+            'Prepaid AI API marketplace for developers offering 50+ LLMs through OpenAI- and Anthropic-compatible endpoints, including free-tier models and one-time IDR or USDT top-ups.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://supertoken.id',
+        keywords: ['ai api', 'llm', 'openai compatible', 'anthropic compatible', 'free llm', 'indonesia'],
     },
     {
         name: 'Surfer',
@@ -1091,6 +1348,14 @@ export const resources: Resource[] = [
             'json forms',
             'dynamic forms',
         ],
+    },
+    {
+        name: 'SuZhe AI Pricing MCP',
+        description:
+            'Zero-auth, read-only remote Streamable HTTP & stdio MCP server (v1.4.0) for 15-model AI API cost math, 15-min status radar, and 23 billing/429 error codes.',
+        categories: ['AI', 'API Building', 'Open Source'],
+        url: 'https://github.com/suzhe-ai/ai-pricing-mcp',
+        keywords: ['mcp', 'ai pricing', 'llm', 'api', 'open source', 'claude', 'cursor'],
     },
     {
         name: 'SVG Backgrounds',
@@ -1159,5 +1424,13 @@ export const resources: Resource[] = [
             'Full Stack Developers Wes Bos and Scott Tolinski dive deep into web development topics, explaining how they work and talking about their own experiences. They cover from JavaScript frameworks like React, to the latest advancements in CSS to simplifying web tooling.',
         categories: ['Podcast', 'Programming'],
         url: 'https://syntax.fm',
+    },
+    {
+        name: 'System Designer',
+        description:
+            'Free open-source browser game for practising system design. Simulate a day of traffic and read the debrief. No account or email needed to play.',
+        categories: ['Interview', 'Learn'],
+        url: 'https://systemdesigner.io/',
+        keywords: ['system design', 'architecture', 'interview preparation'],
     },
 ]

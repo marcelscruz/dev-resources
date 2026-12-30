@@ -140,6 +140,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'DeadBro',
+        description:
+            'Performance monitoring and error tracking for Ruby on Rails. Request traces, SQL timings and N+1 query detection. Free plan, no credit card.',
+        categories: ['Performance', 'Tooling'],
+        url: 'https://www.deadbro.com',
+        keywords: ['apm', 'rails', 'ruby', 'monitoring', 'error tracking', 'n+1', 'performance monitoring'],
+    },
+    {
         name: 'DebugBear Speed Test',
         description: 'Test the speed of your website and get recommendations on how to make it faster.',
         categories: ['Performance', 'Tooling'],
@@ -182,12 +190,12 @@ export const resources: Resource[] = [
         ],
     },
     {
-        name: 'DeepZero',
+        name: 'Depot',
         description:
-            'MIT-licensed Python engine for building resumable security-analysis pipelines with custom processors, Ghidra, Semgrep, and optional LLM assessment.',
-        categories: ['Security', 'Open Source', 'Tooling'],
-        url: 'https://blog.ahmadz.ai/DeepZero/en/',
-        keywords: ['python', 'pipeline', 'reverse engineering', 'windows drivers', 'ghidra', 'semgrep'],
+            'Managed GitHub Actions runners, remote container image builds and a shared build cache for faster CI. Also has cloud sandboxes for coding agents.',
+        categories: ['Cloud Computing', 'Testing', 'Tooling'],
+        url: 'https://depot.dev',
+        keywords: ['ci', 'cicd', 'github actions', 'runners', 'docker', 'build cache', 'sandbox'],
     },
     {
         name: 'Design Resources',
@@ -279,29 +287,19 @@ export const resources: Resource[] = [
         ],
     },
     {
-        name: 'Dev Tools',
-        description:
-            '600+ free developer tools in the browser: JSON, Base64, regex, JWT, cron, subnet, SQL, PDF and image utilities. Most run client-side, no sign-up.',
-        categories: ['Tooling', 'Productivity', 'Programming'],
-        url: 'https://tools.bubble.ro/',
-        keywords: [
-            'json formatter',
-            'base64',
-            'regex tester',
-            'jwt decoder',
-            'cron',
-            'subnet calculator',
-            'developer tools',
-            'online tools',
-            'privacy',
-        ],
-    },
-    {
         name: 'devChallenges',
         description:
             'devChallenges.io is a community and a platform for anyone who wants to become a Software Engineer by building real-life projects and solving practical tasks. devChallenges.io is built with the goal of enabling you to build an outstanding portfolio.',
         categories: ['Code Challenge'],
         url: 'https://devchallenges.io/',
+    },
+    {
+        name: 'DevData Kit',
+        description:
+            'Browser-local developer workbench for JSON viewer/diff, SQL ERD/cron, JWT/regex debugging, responsive HTML email building, and Consent Mode v2 GTM audits.',
+        categories: ['Tooling', 'Analytics', 'Email'],
+        url: 'https://devdata.windseed.app',
+        keywords: ['json', 'sql', 'jwt', 'regex', 'html email', 'gtm', 'consent mode', 'datalayer'],
     },
     {
         name: 'DevDocs',
@@ -315,6 +313,13 @@ export const resources: Resource[] = [
         description: 'A podcast for developers designed to fit inside your tea break',
         categories: ['Podcast', 'Programming'],
         url: 'https://spec.fm/podcasts/developer-tea',
+    },
+    {
+        name: 'DeveloperJobs.io',
+        description:
+            'Niche job board for software developers featuring 2,500+ live openings across 1,500+ companies, remote filters, and open quarterly hiring and salary reports.',
+        categories: ['Job'],
+        url: 'https://developerjobs.io/',
     },
     {
         name: 'Devhints',
@@ -335,6 +340,14 @@ export const resources: Resource[] = [
         description: 'An iconic font made for developers.',
         categories: ['Icon'],
         url: 'https://vorillaz.github.io/devicons',
+    },
+    {
+        name: 'DevIntel MCP Lite',
+        description:
+            'MIT-licensed zero-dependency TypeScript MCP server (stdio + Cloudflare Workers Streamable HTTP) exposing live CISA Known Exploited Vulnerabilities (KEV) search.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/alexgootvn4-0605/devintel-mcp-lite',
+        keywords: ['mcp', 'cisa-kev', 'security', 'cybersecurity', 'cloudflare-workers', 'typescript'],
     },
     {
         name: 'DevNews',
@@ -359,6 +372,14 @@ export const resources: Resource[] = [
         keywords: ['HTML CSS Javascript Web Development Coding Design'],
     },
     {
+        name: 'Dezigma',
+        description:
+            'Find brand logos, interface icons and emoji for websites and apps. Download available SVG or PNG assets, or use the public API to look up assets and get direct file URLs.',
+        categories: ['Icon'],
+        url: 'https://dezigma.com/en/',
+        keywords: ['svg', 'brand logos', 'icons', 'emoji', 'frontend'],
+    },
+    {
         name: 'Dhiwise',
         description:
             'Build React and Flutter Apps at blazing fast speed without compromising on code-quality and developer-experience.',
@@ -367,12 +388,49 @@ export const resources: Resource[] = [
         keywords: ['android', 'kotlin', 'node.js', 'sql', 'no-sql', 'design to code'],
     },
     {
+        name: 'DHTMLX Planning Engine',
+        description:
+            'Headless scheduling and resource planning SDK for developers, with automatic scheduling, resource leveling, critical path analysis, and what-if scenarios.',
+        categories: ['Library'],
+        url: 'https://dhtmlx.com/docs/products/planning-engine/',
+        keywords: [
+            'scheduling engine',
+            'resource planning',
+            'resource leveling',
+            'project scheduling',
+            'SDK',
+            'headless library',
+            'JavaScript',
+            'TypeScript',
+            'Rust',
+            '.NET',
+            'Java',
+            'WebAssembly',
+        ],
+    },
+    {
+        name: 'DidItReset',
+        description:
+            'Free web tracker of verified OpenAI Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.',
+        categories: ['AI', 'Productivity', 'Tooling'],
+        url: 'https://diditreset.com',
+        keywords: ['codex', 'openai', 'usage limits', 'rate limits', 'reset tracker'],
+    },
+    {
         name: 'dif',
         description:
             'Feature flags and A/B tests as Markdown files in your git repo. A CLI validates them and compiles a typed TypeScript client. Open source, no signup.',
         categories: ['Open Source', 'Testing', 'Tooling'],
         url: 'https://www.dif.sh',
         keywords: ['feature flags', 'ab testing', 'experimentation', 'cli', 'typescript'],
+    },
+    {
+        name: 'DiffFind',
+        description:
+            'DiffFind helps you compare text, documents, and API requests with AI-powered analysis for meaningful insights.',
+        categories: ['Productivity'],
+        url: 'https://difffind.com',
+        keywords: ['text comparison', 'ai tools', 'document comparison', 'semantic analysis', 'api comparison'],
     },
     {
         name: 'Diploi',
@@ -435,6 +493,14 @@ export const resources: Resource[] = [
         url: 'https://divjoy.com/',
     },
     {
+        name: 'docs-to-rag',
+        description:
+            'Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader.',
+        categories: ['AI', 'Scraping', 'Open Source'],
+        url: 'https://github.com/librevlad/docs-to-rag',
+        keywords: ['rag', 'llm', 'chunking', 'markdown', 'crawler', 'chroma', 'embeddings', 'python'],
+    },
+    {
         name: 'Doculator',
         description:
             'Doculator offers online AI translation across all file formats, with support for over 100 languages.',
@@ -484,11 +550,26 @@ export const resources: Resource[] = [
         url: 'https://khushmeen.com/icons.html',
     },
     {
+        name: 'Dotdat.AI',
+        description: 'All-in-one AI marketing platform. Rank, publish, and get cited.',
+        categories: ['Marketing', 'AI', 'SEO'],
+        url: 'https://dotdat.ai/',
+        keywords: ['ai marketing', 'seo', 'ai seo', 'content marketing'],
+    },
+    {
         name: 'Dotnet Gig',
         description: 'Find .NET developer jobs',
         categories: ['Job'],
         url: 'https://dotnetgig.com/',
         keywords: ['dotnet', 'remote', 'jobs'],
+    },
+    {
+        name: 'DotRelay',
+        description:
+            'Under-2 KB cookie-less web analytics on Cloudflare edge with a hosted MCP server, one-prompt agent setup, and Meta/TikTok conversion relay.',
+        categories: ['Analytics', 'Marketing', 'Tooling'],
+        url: 'https://dotrelay.app',
+        keywords: ['analytics', 'cookie-less', 'mcp', 'cloudflare', 'web analytics', 'privacy'],
     },
     {
         name: 'Dracula theme',
@@ -528,6 +609,14 @@ export const resources: Resource[] = [
         keywords: ['file sharing', 'file transfer', 'file hosting'],
     },
     {
+        name: 'DropRouter',
+        description:
+            'One API for GPT, Claude, Gemini and more. Works with OpenAI and Anthropic clients and shows the live price of every model.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://droprouter.com',
+        keywords: ['llm', 'api gateway', 'openai', 'anthropic', 'claude code', 'codex'],
+    },
+    {
         name: 'Droxy AI',
         description: 'Customer facing AI agents for your business',
         categories: ['AI', 'Productivity', 'Marketing'],
@@ -549,6 +638,21 @@ export const resources: Resource[] = [
         categories: ['AI', 'Open Source', 'Programming'],
         url: 'https://dshplugins.com/',
         keywords: ['DeepSeek Harness', 'plugins', 'plugin directory', 'AI agents', 'developer tools'],
+    },
+    {
+        name: 'dstz',
+        description:
+            'Python library for Dempster-Shafer evidence theory, belief functions, random permutation and graph sets, and evidential deep learning.',
+        categories: ['Library', 'AI', 'Open Source'],
+        url: 'https://github.com/ztxtech/dstz',
+        keywords: [
+            'python',
+            'evidence theory',
+            'belief functions',
+            'dempster-shafer',
+            'uncertainty',
+            'information fusion',
+        ],
     },
     {
         name: 'dygraphs',

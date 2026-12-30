@@ -67,14 +67,6 @@ export const resources: Resource[] = [
         url: 'https://www.wappalyzer.com/',
     },
     {
-        name: 'WarpNav',
-        description:
-            'Chinese-language directory of AI coding assistants, GitHub open-source projects, developer software, UI libraries and icon sets, with short usage notes.',
-        categories: ['AI', 'Open Source', 'Tooling'],
-        url: 'https://warpnav.com/',
-        keywords: ['chinese', 'tools directory', 'ai tools', 'github projects', 'developer tools'],
-    },
-    {
         name: 'Warrant',
         description: 'Hosted enterprise-grade authorization and access control service for your apps.',
         categories: ['Authentication'],
@@ -110,6 +102,14 @@ export const resources: Resource[] = [
         categories: ['Web3'],
         url: 'https://wealthville.net',
         keywords: ['DeFi', 'liquidity pools', 'Solana', 'EVM', 'API', 'MCP'],
+    },
+    {
+        name: 'Weave Router',
+        description:
+            'Model-routing proxy for coding agents with streaming and tool calls. Self-host the Apache-2.0 proxy or use the hosted service.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://weaveos.com/products/router',
+        keywords: ['llm routing', 'coding agents', 'claude code', 'codex', 'self-hosted'],
     },
     {
         name: 'Web Code Tools',
@@ -276,11 +276,33 @@ export const resources: Resource[] = [
         keywords: ['website builder', 'tailwind css builder', 'drag and drop builder'],
     },
     {
+        name: 'WireGuard Manager',
+        description:
+            'Manage WireGuard servers and peers in one place: automatic IP allocation, encrypted key storage, .conf downloads and QR codes. Free for 1 server and 3 peers.',
+        categories: ['Tooling', 'Security', 'Cloud Computing'],
+        url: 'https://wg.vpnsmith.com/',
+        keywords: ['wireguard', 'vpn', 'devops', 'networking', 'peer management', 'qr code'],
+    },
+    {
         name: 'Wix',
         description:
             'Create a free website with Wix.com. Choose a stunning template and customize anything with the Wix website builder—no coding skills needed. Create yours today!',
         categories: ['Website Builder'],
         url: 'https://www.wix.com/',
+    },
+    {
+        name: 'WoofAPI',
+        description:
+            'Unified OpenAI-compatible AI API gateway routing GPT, Claude, Gemini, and DeepSeek behind one key with quota-capped sub-keys and pay-as-you-go billing from $1.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://woofapi.com/',
+        keywords: [
+            'ai api gateway',
+            'openai compatible api',
+            'llm routing',
+            'quota-capped api keys',
+            'multi-model api',
+        ],
     },
     {
         name: 'WordCraftApp',

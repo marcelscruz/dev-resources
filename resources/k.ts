@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'Kaeso',
+        description:
+            'MIT-licensed, self-hosted AI gateway in Rust, with OpenAI- and Anthropic-compatible APIs, SSO, budgets and request logs.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://kaeso.app',
+        keywords: ['ai gateway', 'llm', 'self-hosted', 'rust', 'openai'],
+    },
+    {
         name: 'KarmaLinks',
         description:
             'KarmaLinks is an AI powered backlink exchange platform. Users are able receive backlinks from others and must give backlinks in exchange.',
@@ -45,6 +53,14 @@ export const resources: Resource[] = [
         url: 'https://www.keybr.com/',
     },
     {
+        name: 'Keybrum',
+        description:
+            'Automated penetration test for live web apps built with Lovable, Bolt, Cursor, Replit or v0: Supabase, Firebase, APIs, exposed files and leaked keys.',
+        categories: ['Security', 'Testing'],
+        url: 'https://keybrum.com',
+        keywords: ['pentest', 'security testing', 'supabase rls', 'firebase rules', 'vibe coding'],
+    },
+    {
         name: 'Keysearch',
         description:
             'An easy-to-use web-based keyword research tool with in-depth competition analysis, keyword difficulty checker, keyword suggestions and more.',
@@ -75,6 +91,14 @@ export const resources: Resource[] = [
         keywords: ['hosting', 'cloud', 'javascript', 'php'],
     },
     {
+        name: 'Kite',
+        description:
+            'Design tool your AI agents and your team share. Agents connect through a hosted MCP server and draw editable layers; export frames as HTML, React or Tailwind.',
+        categories: ['Design', 'AI', 'Prototyping'],
+        url: 'https://kite.new',
+        keywords: ['design', 'mcp', 'figma alternative', 'ui design', 'ai agents'],
+    },
+    {
         name: 'KitOps',
         description: 'Simple, secure, and reproducible packaging for AI/ML projects',
         categories: ['AI', 'Productivity'],
@@ -82,19 +106,12 @@ export const resources: Resource[] = [
         keywords: ['ai', 'ml', 'productivity', 'devops'],
     },
     {
-        name: 'Klaruvo',
+        name: 'Kling AI Skills',
         description:
-            'Local AI image editor for Windows and macOS: remove watermarks, cut out objects, erase backgrounds and upscale photos fully offline. No upload, one-time purchase.',
-        categories: ['Image', 'AI', 'Productivity'],
-        url: 'https://www.powersoftware.app/en-US/product/detail/klaruvo',
-        keywords: [
-            'ai image editor',
-            'remove watermark',
-            'background remover',
-            'image upscaler',
-            'offline ai',
-            'batch image',
-        ],
+            'MIT-licensed Agent Skills and Remote OAuth 2.1 MCP server for integrating Kling AI video and image generation into Claude Code, Cursor, and coding agents.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://github.com/klingai-tech/skills',
+        keywords: ['mcp', 'agent skills', 'claude code', 'cursor', 'video api'],
     },
     {
         name: 'Kometa UI Kit',

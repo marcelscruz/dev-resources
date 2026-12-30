@@ -2,14 +2,6 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
-        name: 'Jaabz',
-        description:
-            'Tech job board with filters for remote, visa sponsorship, and relocation roles for international candidates.',
-        categories: ['Job', 'Remote'],
-        url: 'https://jaabz.com/',
-        keywords: ['remote jobs', 'visa sponsorship', 'relocation', 'tech jobs'],
-    },
-    {
         name: 'Jam',
         description: '890+ handcrafted SVG icons to make your web app awesome.',
         categories: ['Icon'],
@@ -21,6 +13,14 @@ export const resources: Resource[] = [
             'A show all about the JAMstack, a new way to build fast & secure apps or websites. Brought to you by Heavybit.',
         categories: ['Podcast', 'Programming'],
         url: 'https://www.heavybit.com/library/podcasts/jamstack-radio/',
+    },
+    {
+        name: 'Jarbird',
+        description:
+            'OpenRouter-compatible Claude and GPT API router with live relay pricing feed (/api/v1/sightings) and open-source bill-diff CLI.',
+        categories: ['AI', 'API Building'],
+        url: 'https://jarbird.com',
+        keywords: ['ai', 'llm', 'openrouter', 'claude', 'api'],
     },
     {
         name: 'JavaScript for impatient programmers',
@@ -102,12 +102,28 @@ export const resources: Resource[] = [
         keywords: ['remote jobs', 'remote work', 'jobs', 'employment'],
     },
     {
+        name: 'Jobs Every Hour',
+        description:
+            "Search about 850,000 open jobs from 25,000 employers' own career pages, free, with a free JSON jobs API (no key) and a remote MCP server for AI assistants.",
+        categories: ['Job', 'Remote', 'Resume'],
+        url: 'https://jobseveryhour.com',
+        keywords: ['jobs', 'job search', 'remote jobs', 'jobs api', 'mcp', 'salaries', 'resume builder'],
+    },
+    {
         name: 'Jobs in Javascript',
         description:
             'A job board for the Javascript industry. Filter by experience level or location. 100% free, no sign-up required.',
         categories: ['Job'],
         url: 'https://jobsinjs.com/',
         keywords: ['javascript', 'jobs', 'job board'],
+    },
+    {
+        name: 'JobsInCrypto',
+        description:
+            '1,000+ manually checked crypto and web3 jobs, plus a talent pool: create an anonymous profile and companies message you first. Free.',
+        categories: ['Job', 'Web3'],
+        url: 'https://jobsincrypto.net/',
+        keywords: ['crypto jobs', 'web3 jobs', 'job board'],
     },
     {
         name: 'Jobspresso',

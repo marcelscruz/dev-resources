@@ -2,12 +2,28 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'EAA WCAG Source Linter',
+        description:
+            'Open-source MIT linter catching EU EAA & WCAG 2.2 defects in HTML, JSX, TSX, Vue, Svelte, and CSS locally.',
+        categories: ['Accessibility', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eaa-wcag-source-linter',
+        keywords: ['accessibility', 'wcag', 'eaa', 'linter', 'vscode', 'open source'],
+    },
+    {
         name: 'Eagle App',
         description:
             'Unify your creative inspiration in one place. Store anything – inspiring images, design mockups, illustrations, screenshots and more.',
         categories: ['Design', 'Inspiration', 'UI'],
         url: 'https://en.eagle.cool/',
         keywords: ['file manager', 'image browser', 'color filter', 'designer tool', 'design file organization'],
+    },
+    {
+        name: 'EarlyStageStartups.com',
+        description:
+            "Join a startup while it's still early. EarlyStageStartups.com lists open jobs at pre-seed, seed, and Series A startups.",
+        categories: ['Job'],
+        url: 'https://earlystagestartups.com',
+        keywords: ['jobs', 'startups', 'careers', 'recruiting'],
     },
     {
         name: 'EASEOUT',
@@ -29,6 +45,22 @@ export const resources: Resource[] = [
         categories: ['AI', 'Writing'],
         url: 'https://easy-peasy.ai/',
         keywords: ['ai', 'chat', 'image generator', 'gpt', 'audio transcription', 'templates'],
+    },
+    {
+        name: 'Easykerb',
+        description:
+            'Website accessibility checks in a real browser, with each problem marked on a screenshot, a fix, and a ready prompt for coding agents.',
+        categories: ['Accessibility', 'Testing'],
+        url: 'https://easykerb.com',
+        keywords: ['accessibility', 'a11y', 'wcag', 'axe-core', 'web testing'],
+    },
+    {
+        name: 'Easypanel',
+        description:
+            'Self-hosted app and database deployment dashboard: run Docker and Compose, connect Git, manage SSL, backups and logs on servers you control.',
+        categories: ['Tooling'],
+        url: 'https://easypanel.io',
+        keywords: ['self-hosting', 'Docker', 'deployment', 'Compose', 'databases', 'SSL', 'DevOps', 'Git', 'backups'],
     },
     {
         name: 'Eclipse',
@@ -99,11 +131,27 @@ export const resources: Resource[] = [
         url: 'https://www.microsoftedgeinsider.com/en-us/welcome?channel=dev',
     },
     {
+        name: 'Edge Storefront WCAG Auditor',
+        description:
+            'Open-source MIT Edge MV3 add-on auditing live storefront DOM WCAG 2.2 issues and orphan ScriptTag bloat.',
+        categories: ['Accessibility', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/edge-storefront-wcag-scripttag-auditor',
+        keywords: ['accessibility', 'wcag', 'edge extension', 'shopify', 'audit', 'open source'],
+    },
+    {
         name: 'Eggradients',
         description:
             'Ready to use gradient background colors. Cool Gradients are prepared according to the latest design trends. And it is served in the form of eggs. With hex and CSS codes.',
         categories: ['Color'],
         url: 'https://www.eggradients.com/',
+    },
+    {
+        name: 'Egmatic',
+        description:
+            'No-code editor for 2D games: visual node logic, drag-and-drop scenes, real-time preview, exports to six platforms. Free during early access.',
+        categories: ['Editor'],
+        url: 'https://egmatic.com',
+        keywords: ['no-code', 'game editor', '2d games', 'game engine', 'indie dev', 'visual programming'],
     },
     {
         name: 'Eleventy High Performance Blog',
@@ -126,11 +174,42 @@ export const resources: Resource[] = [
         url: 'https://www.gnu.org/software/emacs/',
     },
     {
+        name: 'EmailFig',
+        description: 'Campaigns, automations, signup forms and segments, on every plan including the free one.',
+        categories: ['Email'],
+        url: 'https://emailfig.com',
+        keywords: ['email marketing', 'newsletters', 'automation', 'amazon ses'],
+    },
+    {
+        name: 'Emailit',
+        description:
+            'Transactional email API, multi-port SMTP relay, inbound email, signed webhooks, campaigns, automations, DMARC monitoring, and a hosted MCP server running in its own EU data center in Prague. Free tier includes 3,000 emails per month.',
+        categories: ['Email', 'API Building', 'AI'],
+        url: 'https://emailit.com',
+        keywords: ['email api', 'transactional email', 'smtp', 'webhooks', 'mcp', 'dmarc', 'gdpr'],
+    },
+    {
         name: 'EMBERWORK',
         description:
             "Whether you're actively looking for a new job or just always open to new opportunities you'll always have access to the best Ember.js jobs- here at EMBERWORK.",
         categories: ['Job'],
         url: 'https://emberwork.com/',
+    },
+    {
+        name: 'EmpirioLabs AI',
+        description:
+            'Specialized AI model hosting for open, proprietary, and custom stacks, with an OpenAI-compatible API, GPU Cloud instances, MCP, and hosted agents.',
+        categories: ['AI', 'Cloud Computing', 'API Building'],
+        url: 'https://empiriolabs.ai',
+        keywords: ['ai api', 'model hosting', 'openai-compatible', 'gpu cloud', 'mcp', 'hosted agents', 'multimodal'],
+    },
+    {
+        name: 'Emuly',
+        description:
+            'Free, open source Android emulator in the cloud for AI coding agents. It runs in your own GitHub Codespaces, with a CLI, an API and browser access.',
+        categories: ['Testing', 'AI', 'Open Source'],
+        url: 'https://emuly.xyz',
+        keywords: ['android', 'android emulator', 'mobile testing', 'ai agents', 'github codespaces', 'cli'],
     },
     {
         name: 'Encore',
@@ -157,6 +236,64 @@ export const resources: Resource[] = [
         description: 'Strap in and take your React applications to the next level.',
         categories: ['Learn', 'Programming'],
         url: 'https://epicreact.dev/',
+    },
+    {
+        name: 'EU & Nordic Open Data MCP',
+        description:
+            'Open-source MCP server giving AI agents read-only tools over official EU and Nordic open data: TED tenders, sanctions, VIES VAT, ECB FX and company registers.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://github.com/itulo/eu-nordic-open-data-mcp',
+        keywords: [
+            'mcp server',
+            'model context protocol',
+            'open data',
+            'eu',
+            'ted',
+            'sanctions',
+            'vat',
+            'ecb',
+            'ai agents',
+        ],
+    },
+    {
+        name: 'EU CBAM Definitive XML MCP',
+        description:
+            'MIT-licensed Node.js MCP server validating EU CBAM Definitive Registry XML (Reg EU 2026/1740), EORI syntax, CN/TARIC codes, and complex-goods precursors.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-cbam-definitive-xml-mcp',
+        keywords: ['cbam', 'eu', 'xml', 'taric', 'eori', 'mcp'],
+    },
+    {
+        name: 'EU CRA SBOM & ENISA MCP',
+        description:
+            'MIT-licensed Node.js MCP server linting EU CRA CycloneDX/SPDX SBOMs and computing Article 14 ENISA SRP 24h/72h/14d reporting deadlines.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-cra-sbom-enisa-mcp',
+        keywords: ['eu-cra', 'sbom', 'cyclonedx', 'spdx', 'enisa', 'mcp'],
+    },
+    {
+        name: 'EU Data Act Portability MCP',
+        description:
+            'MIT-licensed Node.js MCP server linting EU Data Act (Jan 12, 2027) zero cloud-switching fees, OpenAPI bulk export pagination, open formats, and foreign keys.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-data-act-portability-mcp',
+        keywords: ['eu-data-act', 'portability', 'cloud-switching', 'openapi', 'mcp'],
+    },
+    {
+        name: 'EU DORA RoI Validator MCP',
+        description:
+            'Open-source MIT MCP server validating EU DORA RoI xBRL-CSV reporting packages against EBA rejection codes 103-809.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp',
+        keywords: ['dora', 'eba', 'xbrl-csv', 'compliance', 'mcp', 'open source'],
+    },
+    {
+        name: 'EU Trade Preflight API',
+        description:
+            'Open-source MIT validator for German XRechnung EN 16931 XML, EUDR GeoJSON polygons, and EU Battery DPP GS1 links.',
+        categories: ['API Building', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-trade-preflight-api',
+        keywords: ['xrechnung', 'en16931', 'eudr', 'battery passport', 'openapi', 'mcp'],
     },
     {
         name: 'EveryInfra',
@@ -200,10 +337,43 @@ export const resources: Resource[] = [
         url: 'https://exercism.io/',
     },
     {
+        name: 'Expired Auctions',
+        description:
+            'No Junk, Only the best! Find Expired Domain auctions worth bidding on. Top 100 domains curated and rated daily.',
+        categories: ['Domain'],
+        url: 'https://expiredauctions.com',
+        keywords: [
+            'domain',
+            'domains',
+            'domain names',
+            'expired auctions',
+            'expired domains',
+            'domain investing',
+            'domain lists',
+            'domain auctions',
+        ],
+    },
+    {
         name: 'explainshell',
         description: 'Match command-line arguments to their help text.',
         categories: ['Terminal'],
         url: 'https://explainshell.com/',
+    },
+    {
+        name: 'ExploitFirst',
+        description:
+            'Vulnerability triage directory and SBOM scanner combining CISA KEV, FIRST EPSS scores, OSV package fixes, Patch SLA calculator, CLI, and MCP server.',
+        categories: ['Security', 'Tooling', 'AI'],
+        url: 'https://cve.novaerp.vn',
+        keywords: ['cve', 'cisa kev', 'epss', 'sbom', 'osv', 'vulnerability scanner', 'devsecops', 'mcp server'],
+    },
+    {
+        name: 'ExtCrate',
+        description:
+            'Free directory of 512 permission-audited Chrome and Edge Manifest V3 extensions, plus a browser-local CRX/ZIP manifest permission checker.',
+        categories: ['Extension', 'Security', 'Browser'],
+        url: 'https://extcrate.com',
+        keywords: ['chrome extensions', 'edge extensions', 'manifest v3', 'permissions', 'crx', 'privacy'],
     },
     {
         name: 'ExtendsClass',
