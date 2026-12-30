@@ -1,5 +1,5 @@
 {
-"count": 1653,
+"count": 1656,
 "data": [
     {
         "name": "1001 Fonts",
@@ -11445,6 +11445,22 @@
         ]
     },
     {
+        "name": "LaunchQA Pre-Launch Website Check",
+        "description": "Free, open-source GitHub Action and CLI that checks up to 10 website pages for noindex tags, broken links and browser errors.",
+        "categories": [
+            "Testing",
+            "SEO",
+            "Open Source"
+        ],
+        "url": "https://github.com/davonwil3/launchqa-prelaunch-check",
+        "keywords": [
+            "website testing",
+            "pre-launch",
+            "broken links",
+            "github actions"
+        ]
+    },
+    {
         "name": "Layoutit Grid",
         "description": "Quickly design web layouts, and get HTML and CSS code. Learn CSS Grid visually and build web layouts with our interactive CSS Grid Generator.",
         "categories": [
@@ -18631,6 +18647,22 @@
         ]
     },
     {
+        "name": "Socketlist",
+        "description": "MCP server directory of servers from the official MCP Registry, each scored on maintenance, security hygiene and adoption.",
+        "categories": [
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://socketlist.com/",
+        "keywords": [
+            "mcp",
+            "model context protocol",
+            "mcp server directory",
+            "claude",
+            "cursor"
+        ]
+    },
+    {
         "name": "Soft Skills Engineering",
         "description": "It takes more than great code to be a great engineer. Soft Skills Engineering is a weekly advice podcast for software developers about the non-technical stuff that goes into being a great software developer.",
         "categories": [
@@ -21937,6 +21969,22 @@
             "trends",
             "short form content",
             "content creators"
+        ]
+    },
+    {
+        "name": "virtax",
+        "description": "Source-available virtualization platform for your own servers: fast microVMs, orchestration, storage and networking under one API.",
+        "categories": [
+            "Cloud Computing",
+            "Tooling"
+        ],
+        "url": "https://virtax.dev",
+        "keywords": [
+            "virtualization",
+            "microvm",
+            "kvm",
+            "sandbox",
+            "self-hosted"
         ]
     },
     {
