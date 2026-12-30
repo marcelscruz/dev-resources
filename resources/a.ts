@@ -475,6 +475,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'remote', 'jobs', 'llm', 'coding', 'mcp', 'json api', 'freelance'],
     },
     {
+        name: 'AITraining.jobs',
+        description:
+            'Remote AI training, RLHF, and domain-expert software engineering and STEM evaluation jobs across AI-training platforms with hourly pay data, REST API, and MCP server.',
+        categories: ['AI', 'Job', 'Remote'],
+        url: 'https://aitraining.jobs',
+        keywords: ['ai training jobs', 'rlhf', 'remote', 'software engineering', 'mcp', 'api'],
+    },
+    {
         name: 'aiwget',
         description:
             "Best AI Tools Directory for Indie Hackers, Creators, and More.Free Submit, Unique Editor's Review, Social Media Promote.",
