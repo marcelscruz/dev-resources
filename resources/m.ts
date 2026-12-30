@@ -537,6 +537,14 @@ export const resources: Resource[] = [
         url: 'https://mockae.com/',
     },
     {
+        name: 'MockupTrace',
+        description:
+            'Overlay a Figma mockup on a live website to check pixel perfect implementation. Free Chrome, Edge, and Firefox extension, runs locally.',
+        categories: ['Extension', 'Design', 'Testing'],
+        url: 'https://mockuptrace.com',
+        keywords: ['pixel perfect', 'design overlay', 'figma', 'design to code', 'visual qa', 'browser extension'],
+    },
+    {
         name: 'ModelSpeeds',
         description:
             'Compare live LLM API pricing, TTFT latency, and output token throughput across 80 models with free calculators and open JSON/CSV snapshots.',
