@@ -174,6 +174,13 @@ export const resources: Resource[] = [
         keywords: ['mcp', 'node.js', 'insurance', 'calling windows', 'consent', 'do not call'],
     },
     {
+        name: 'Agent Index',
+        description: 'Directory of AI agents, MCP servers and public APIs, searchable by task',
+        categories: ['AI'],
+        url: 'https://aiagentindex.com',
+        keywords: ['ai agents', 'mcp servers', 'public apis', 'directory'],
+    },
+    {
         name: 'Agent Island',
         description:
             'Free, MIT-licensed native companion for Claude, Codex, Antigravity, Grok and Cursor, with local session status, alerts and provider usage views.',
