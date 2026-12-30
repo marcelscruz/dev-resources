@@ -876,6 +876,14 @@ export const resources: Resource[] = [
         keywords: ['developer tool', 'api', 'youtube api', 'tiktok api'],
     },
     {
+        name: 'Socketlist',
+        description:
+            'MCP server directory of servers from the official MCP Registry, each scored on maintenance, security hygiene and adoption.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://socketlist.com/',
+        keywords: ['mcp', 'model context protocol', 'mcp server directory', 'claude', 'cursor'],
+    },
+    {
         name: 'Soft Skills Engineering',
         description:
             'It takes more than great code to be a great engineer. Soft Skills Engineering is a weekly advice podcast for software developers about the non-technical stuff that goes into being a great software developer.',
