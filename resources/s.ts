@@ -892,6 +892,14 @@ export const resources: Resource[] = [
         keywords: ['developer tool', 'api', 'youtube api', 'tiktok api'],
     },
     {
+        name: 'SocialTap',
+        description:
+            'Social media data API for developers and AI agents. Get live public data from TikTok, Instagram, YouTube, X, LinkedIn and Reddit in one JSON schema.',
+        categories: ['Social Media', 'AI', 'Tooling'],
+        url: 'https://socialtap.dev',
+        keywords: ['social media api', 'api', 'mcp', 'tiktok api', 'instagram api'],
+    },
+    {
         name: 'Socketlist',
         description:
             'MCP server directory of servers from the official MCP Registry, each scored on maintenance, security hygiene and adoption.',
