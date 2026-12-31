@@ -969,6 +969,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Coding with Agents',
+        description:
+            'Free tools and troubleshooting guides for coding agents, including repository rules, MCP configuration, prompt templates and token costs.',
+        categories: ['AI', 'Tooling', 'Programming'],
+        url: 'https://codingwithagents.io/',
+        keywords: ['coding agents', 'mcp', 'agent rules', 'developer tools'],
+    },
+    {
         name: 'CodinGame',
         description:
             'CodinGame is a challenge-based training platform for programmers where you can improve your coding skills with fun exercises (25+ languages supported).',
