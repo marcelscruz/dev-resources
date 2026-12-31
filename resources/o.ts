@@ -76,6 +76,27 @@ export const resources: Resource[] = [
         keywords: ['android', 'android emulator', 'adb', 'macos', 'mcp', 'layout inspector', 'talkback', 'rtl'],
     },
     {
+        name: 'OkkProxy',
+        description:
+            'OkkProxy provides affordable residential, ISP, mobile, and datacenter proxies for web scraping, AI agents, automation, SEO, and data collection.',
+        categories: ['Scraping'],
+        url: 'https://okkproxy.com',
+        keywords: [
+            'proxy',
+            'proxies',
+            'residential proxy',
+            'web scraping',
+            'AI agents',
+            'automation',
+            'data collection',
+            'SEO',
+            'ISP proxy',
+            'mobile proxy',
+            'datacenter proxy',
+            'API',
+        ],
+    },
+    {
         name: 'OLEG x402 Tools',
         description:
             'Pay-per-call Base USDC (x402 v2) developer verification API and remote MCP server for DNS/TLS, webhook security, JSON Schema, SEO, x402 compliance probing, and GitHub repo health audits.',
