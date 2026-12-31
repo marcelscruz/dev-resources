@@ -340,6 +340,14 @@ export const resources: Resource[] = [
         keywords: ['remix-icon', 'icon', 'svg', 'icon-font', 'icon-pack'],
     },
     {
+        name: 'Remoet',
+        description:
+            "Tech jobs from companies' own careers pages, rechecked daily. Filter by technology, location and remote policy.",
+        categories: ['Job', 'Remote'],
+        url: 'https://www.remoet.dev/',
+        keywords: ['jobs', 'careers', 'remote', 'developer', 'tech-stack'],
+    },
+    {
         name: 'Remote Leaf',
         description:
             'Remote Leaf aggregates remote jobs in one organized place from 60+ remote job boards, company career pages, AngelList, Linkedin, Reddit, Twitter, Facebook groups and Hacker news hiring.',
