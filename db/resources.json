@@ -1,5 +1,5 @@
 {
-"count": 1662,
+"count": 1663,
 "data": [
     {
         "name": "1001 Fonts",
@@ -19187,6 +19187,22 @@
             "browser automation",
             "staging",
             "claude code"
+        ]
+    },
+    {
+        "name": "StayLocalKit Image Compressor",
+        "description": "Browser-local image compressor and converter powered by jSquash WebAssembly (AVIF, OxiPNG, MozJPEG, WebP) with target file-size presets and zero server uploads.",
+        "categories": [
+            "Image"
+        ],
+        "url": "https://staylocalkit.com/tools/image-compressor",
+        "keywords": [
+            "image compression",
+            "avif",
+            "oxipng",
+            "webp",
+            "mozjpeg",
+            "wasm"
         ]
     },
     {
