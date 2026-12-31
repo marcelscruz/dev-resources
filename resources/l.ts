@@ -393,6 +393,14 @@ export const resources: Resource[] = [
         keywords: ['error tracking', 'logs', 'tracing', 'opentelemetry', 'mcp', 'observability'],
     },
     {
+        name: 'Logiover',
+        description:
+            'Edge-cached JSON REST APIs, Pay-Per-Event web scrapers, a 75-tool MIT MCP Server for Claude & Cursor, and 14 free client-side browser developer tools (IBAN, EU VAT, DMARC/SPF, VIN, GTIN, HTTP Security Headers & llms.txt).',
+        categories: ['API Building', 'Scraping', 'Tooling'],
+        url: 'https://logiover.com',
+        keywords: ['rest api', 'web scraping', 'mcp server', 'developer tools', 'open data'],
+    },
+    {
         name: 'logoapi.sh',
         description:
             'Free company logo API. SVG logo by domain, no API key or signup. A free alternative to the Clearbit Logo API.',
