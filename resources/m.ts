@@ -586,6 +586,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'MondayMedic',
+        description:
+            'Checks apps built with Lovable, Bolt or Cursor for leaked keys and open Supabase tables. Free browser tools check Supabase RLS. Not a full security audit.',
+        categories: ['Security', 'Database', 'Testing'],
+        url: 'https://mondaymedic.com',
+        keywords: ['supabase', 'rls', 'row level security', 'lovable', 'bolt', 'cursor'],
+    },
+    {
         name: 'MonsterONE',
         description:
             'MonsterONE offers access to 420K+ premium digital items like web themes, templates, graphics, and more—all with a single subscription. Pay once, access all!',
