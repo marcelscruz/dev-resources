@@ -366,6 +366,14 @@ export const resources: Resource[] = [
         keywords: ['crypto payments', 'payment gateway', 'stablecoin', 'usdc', 'usdt', 'webhooks', 'woocommerce'],
     },
     {
+        name: 'Blue Team Jobs',
+        description:
+            'Blue Team Jobs is a job board for defensive cybersecurity roles only: SOC analyst, incident response, detection engineering, DFIR and threat hunting.',
+        categories: ['Job'],
+        url: 'https://blueteamjobs.com',
+        keywords: ['cybersecurity', 'blue-team', 'soc', 'job-board'],
+    },
+    {
         name: 'Blurbackground AI',
         description: 'Blurbackground.AI is a free online tool to edit background swiftly.',
         categories: ['AI', 'Image', 'Design'],
