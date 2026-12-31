@@ -1,5 +1,5 @@
 {
-"count": 1668,
+"count": 1669,
 "data": [
     {
         "name": "1001 Fonts",
@@ -2573,6 +2573,20 @@
             "usdt",
             "webhooks",
             "woocommerce"
+        ]
+    },
+    {
+        "name": "Blue Team Jobs",
+        "description": "Blue Team Jobs is a job board for defensive cybersecurity roles only: SOC analyst, incident response, detection engineering, DFIR and threat hunting.",
+        "categories": [
+            "Job"
+        ],
+        "url": "https://blueteamjobs.com",
+        "keywords": [
+            "cybersecurity",
+            "blue-team",
+            "soc",
+            "job-board"
         ]
     },
     {
