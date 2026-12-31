@@ -1,5 +1,5 @@
 {
-"count": 1669,
+"count": 1670,
 "data": [
     {
         "name": "1001 Fonts",
@@ -14161,6 +14161,28 @@
             "layout inspector",
             "talkback",
             "rtl"
+        ]
+    },
+    {
+        "name": "OkkProxy",
+        "description": "OkkProxy provides affordable residential, ISP, mobile, and datacenter proxies for web scraping, AI agents, automation, SEO, and data collection.",
+        "categories": [
+            "Scraping"
+        ],
+        "url": "https://okkproxy.com",
+        "keywords": [
+            "proxy",
+            "proxies",
+            "residential proxy",
+            "web scraping",
+            "AI agents",
+            "automation",
+            "data collection",
+            "SEO",
+            "ISP proxy",
+            "mobile proxy",
+            "datacenter proxy",
+            "API"
         ]
     },
     {
