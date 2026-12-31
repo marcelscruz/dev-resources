@@ -462,6 +462,14 @@ export const resources: Resource[] = [
         url: 'https://polypane.app/',
     },
     {
+        name: 'PoreLab INCI Parser',
+        description:
+            'Zero-dependency JS/Go cosmetic INCI ingredient parser, 912-rule open MIT dataset, and local stdio MCP server with FDA/EU 1%-line weighting.',
+        categories: ['Open Source', 'Library'],
+        url: 'https://github.com/victorjones2027/inci-comedogenic-parser',
+        keywords: ['open-source', 'javascript', 'go', 'mcp', 'parser', 'dataset', 'inci'],
+    },
+    {
         name: 'PostgreSQL',
         description:
             'PostgreSQL is an enterprise-class open source database management system. It supports both SQL for relational and JSON for non-relational queries.',
