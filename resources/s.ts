@@ -814,6 +814,14 @@ export const resources: Resource[] = [
         url: 'https://www.slowandsteadypodcast.com/',
     },
     {
+        name: 'Smart Downloader',
+        description:
+            'Free web tool and open-source Chrome extension that scans live official publisher pages and GitHub Releases to find verified Windows and macOS software downloads while filtering out fake ads and adware mirrors.',
+        categories: ['Security', 'Extension', 'Tooling'],
+        url: 'https://smart-downloader.com/',
+        keywords: ['official downloads', 'anti-malvertising', 'windows', 'macos', 'chrome extension', 'security'],
+    },
+    {
         name: 'Smashing Magazine',
         description:
             'Smashing Magazine is a website and eBook publisher that offers editorial content and professional resources for web developers and web designers.',
