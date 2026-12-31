@@ -1306,6 +1306,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Sumlator',
+        description:
+            'Free zero-login web tech stack search, DNS/TLS/DMARC security audits, public JSON API, and 20-tool MCP server across 6.6M+ sites.',
+        categories: ['Security', 'Domain', 'Tooling'],
+        url: 'https://sumlator.com',
+        keywords: ['tech stack', 'security headers', 'dns', 'mcp', 'api', 'open data'],
+    },
+    {
         name: 'Supabase',
         description:
             'Create a backend in less than 2 minutes. Start your project with a Postgres Database, Authentication, instant APIs, and realtime subscriptions.',
