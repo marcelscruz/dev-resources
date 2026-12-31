@@ -76,6 +76,14 @@ export const resources: Resource[] = [
         url: 'https://www.khanacademy.org/',
     },
     {
+        name: 'KickoffAPI',
+        description:
+            'Real-time football data API and hosted MCP server covering 1,245+ leagues (1872–2027 archive): live scores, standings, odds, xG and simulations.',
+        categories: ['API Building', 'AI', 'Analytics'],
+        url: 'https://kickoffapi.com',
+        keywords: ['football api', 'soccer api', 'sports data', 'mcp', 'live scores'],
+    },
+    {
         name: 'Kinde',
         description: 'Simple, powerful authentication you can integrate with your product in minutes.',
         categories: ['Authentication'],
