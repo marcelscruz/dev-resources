@@ -1,5 +1,5 @@
 {
-"count": 1663,
+"count": 1664,
 "data": [
     {
         "name": "1001 Fonts",
@@ -15623,6 +15623,24 @@
             "UI"
         ],
         "url": "https://www.primefaces.org/"
+    },
+    {
+        "name": "Primetra",
+        "description": "Check any MCP server, find servers by job, and see how AI agents find and use your product. Free public tools need no key.",
+        "categories": [
+            "Analytics",
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://primetra.ai",
+        "keywords": [
+            "mcp",
+            "agent-analytics",
+            "agent-readiness",
+            "ai-search",
+            "mcp-monitoring",
+            "business-intelligence"
+        ]
     },
     {
         "name": "Prisma",
