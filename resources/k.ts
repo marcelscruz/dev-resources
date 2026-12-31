@@ -114,6 +114,14 @@ export const resources: Resource[] = [
         keywords: ['mcp', 'agent skills', 'claude code', 'cursor', 'video api'],
     },
     {
+        name: 'Kokonut UI',
+        description:
+            'Open-source React components for app interfaces and AI chat, built with Tailwind CSS and Motion and installed with the shadcn CLI.',
+        categories: ['UI', 'AI', 'Open Source'],
+        url: 'https://kokonutui.com',
+        keywords: ['react', 'components', 'shadcn', 'tailwind css', 'ai chat', 'motion', 'mcp'],
+    },
+    {
         name: 'Kometa UI Kit',
         description:
             'A marketplace of fully responsive, multi-purpose UI kits, built with Tailwind CSS, for start-ups and products of any kind.',
