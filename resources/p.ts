@@ -535,6 +535,14 @@ export const resources: Resource[] = [
         url: 'https://www.primefaces.org/',
     },
     {
+        name: 'Primetra',
+        description:
+            'Check any MCP server, find servers by job, and see how AI agents find and use your product. Free public tools need no key.',
+        categories: ['Analytics', 'AI', 'Tooling'],
+        url: 'https://primetra.ai',
+        keywords: ['mcp', 'agent-analytics', 'agent-readiness', 'ai-search', 'mcp-monitoring', 'business-intelligence'],
+    },
+    {
         name: 'Prisma',
         description:
             'Prisma ORM, Prisma Postgres (managed PostgreSQL with a free plan, no credit card, zero cold starts) and Prisma Compute hosting for TypeScript apps.',
