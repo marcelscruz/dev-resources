@@ -1175,6 +1175,14 @@ export const resources: Resource[] = [
         keywords: ['ai agents', 'mcp', 'playwright', 'cdp', 'browser automation', 'staging', 'claude code'],
     },
     {
+        name: 'StayLocalKit Image Compressor',
+        description:
+            'Browser-local image compressor and converter powered by jSquash WebAssembly (AVIF, OxiPNG, MozJPEG, WebP) with target file-size presets and zero server uploads.',
+        categories: ['Image'],
+        url: 'https://staylocalkit.com/tools/image-compressor',
+        keywords: ['image compression', 'avif', 'oxipng', 'webp', 'mozjpeg', 'wasm'],
+    },
+    {
         name: 'Stormkit',
         description:
             'Stormkit integrates perfectly with your git flow. It builds, deploys and scales your javascript apps seamlessly.',
