@@ -1,5 +1,5 @@
 {
-"count": 1665,
+"count": 1666,
 "data": [
     {
         "name": "1001 Fonts",
@@ -11962,6 +11962,23 @@
             "opentelemetry",
             "mcp",
             "observability"
+        ]
+    },
+    {
+        "name": "Logiover",
+        "description": "Edge-cached JSON REST APIs, Pay-Per-Event web scrapers, a 75-tool MIT MCP Server for Claude & Cursor, and 14 free client-side browser developer tools (IBAN, EU VAT, DMARC/SPF, VIN, GTIN, HTTP Security Headers & llms.txt).",
+        "categories": [
+            "API Building",
+            "Scraping",
+            "Tooling"
+        ],
+        "url": "https://logiover.com",
+        "keywords": [
+            "rest api",
+            "web scraping",
+            "mcp server",
+            "developer tools",
+            "open data"
         ]
     },
     {
