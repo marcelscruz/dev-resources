@@ -1,5 +1,5 @@
 {
-"count": 1664,
+"count": 1665,
 "data": [
     {
         "name": "1001 Fonts",
@@ -9006,6 +9006,24 @@
             "Legal"
         ],
         "url": "https://getterms.io/"
+    },
+    {
+        "name": "GifSizer",
+        "description": "Browser-local Gifsicle-WASM toolkit for shrinking GitHub README, PR, and docs demo GIFs to exact byte caps via binary-search compression, multi-core Web Worker batch ZIP, and a 55-spec platform upload reference. Zero server uploads.",
+        "categories": [
+            "Image",
+            "Design",
+            "Tooling"
+        ],
+        "url": "https://gifsizer.com",
+        "keywords": [
+            "gif",
+            "wasm",
+            "gifsicle",
+            "readme",
+            "compression",
+            "web-workers"
+        ]
     },
     {
         "name": "GifSnap API",
