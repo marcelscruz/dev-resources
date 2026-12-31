@@ -143,6 +143,14 @@ export const resources: Resource[] = [
         url: 'https://vercel.com/',
     },
     {
+        name: 'VeriBulletin',
+        description:
+            '20 keyless OpenAPI 3.1 public-record JSON, RSS, Atom, and .ics feeds for FDA recalls, compounding 483s, ANSI standards, retracted datasets, and ROCm GPUs.',
+        categories: ['API Building', 'Tooling'],
+        url: 'https://veribulletin.com',
+        keywords: ['open-data', 'openapi', 'public-records', 'fda', 'rss', 'compliance'],
+    },
+    {
         name: 'VeriFeeds',
         description:
             'Normalized, urgency-scored CISA Known Exploited Vulnerabilities (KEV) REST API enriched with OSV.dev affected packages and fixed versions, plus a zero-dependency Python CLI.',
