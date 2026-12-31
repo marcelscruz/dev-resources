@@ -390,4 +390,12 @@ export const resources: Resource[] = [
         url: 'https://novoresume.com/',
         keywords: ['professional resume builder'],
     },
+    {
+        name: 'NuboTrip',
+        description:
+            'Zero-auth public travel JSON API and read-only Remote MCP server for global visa rules, arrival cards, 5G eSIM vs roaming math, and EU261 compensation.',
+        categories: ['API Building', 'Open Source', 'Tooling'],
+        url: 'https://nubotrip.com',
+        keywords: ['mcp server', 'travel api', 'open data', 'visa', 'esim', 'eu261'],
+    },
 ]
