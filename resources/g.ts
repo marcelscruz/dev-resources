@@ -127,6 +127,14 @@ export const resources: Resource[] = [
         url: 'https://getterms.io/',
     },
     {
+        name: 'GifSizer',
+        description:
+            'Browser-local Gifsicle-WASM toolkit for shrinking GitHub README, PR, and docs demo GIFs to exact byte caps via binary-search compression, multi-core Web Worker batch ZIP, and a 55-spec platform upload reference. Zero server uploads.',
+        categories: ['Image', 'Design', 'Tooling'],
+        url: 'https://gifsizer.com',
+        keywords: ['gif', 'wasm', 'gifsicle', 'readme', 'compression', 'web-workers'],
+    },
+    {
         name: 'GifSnap API',
         description:
             'GIF search API and native/web SDKs for adding animated media to apps with JavaScript, React, Angular, Swift and Kotlin.',
