@@ -1,5 +1,5 @@
 {
-"count": 1666,
+"count": 1667,
 "data": [
     {
         "name": "1001 Fonts",
@@ -18667,6 +18667,24 @@
             "Startup"
         ],
         "url": "https://www.slowandsteadypodcast.com/"
+    },
+    {
+        "name": "Smart Downloader",
+        "description": "Free web tool and open-source Chrome extension that scans live official publisher pages and GitHub Releases to find verified Windows and macOS software downloads while filtering out fake ads and adware mirrors.",
+        "categories": [
+            "Security",
+            "Extension",
+            "Tooling"
+        ],
+        "url": "https://smart-downloader.com/",
+        "keywords": [
+            "official downloads",
+            "anti-malvertising",
+            "windows",
+            "macos",
+            "chrome extension",
+            "security"
+        ]
     },
     {
         "name": "Smashing Magazine",
