@@ -450,7 +450,7 @@ export const resources: Resource[] = [
         description:
             'Zero-dependency JS/Go cosmetic INCI ingredient parser, 912-rule open MIT dataset, and local stdio MCP server with FDA/EU 1%-line weighting.',
         categories: ['Open Source', 'Library'],
-        url: 'https://noncomedogenicchecker.com/',
+        url: 'https://github.com/victorjones2027/inci-comedogenic-parser',
         keywords: ['open-source', 'javascript', 'go', 'mcp', 'parser', 'dataset', 'inci'],
     },
     {
