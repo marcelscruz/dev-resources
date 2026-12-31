@@ -229,6 +229,14 @@ export const resources: Resource[] = [
         url: 'https://www.hloom.com/',
     },
     {
+        name: 'Hollowbeat',
+        description:
+            'Monitor cron jobs and automations with HTTP check-ins and get alerts when a run is missing, fails, or produces no output.',
+        categories: ['Tooling', 'Serverless'],
+        url: 'https://hollowbeat.com',
+        keywords: ['cron', 'heartbeat', 'monitoring', 'n8n', 'webhooks', 'alerting'],
+    },
+    {
         name: 'Hoppscotch',
         description: 'Helps you create requests faster, saving precious time on development.',
         categories: ['API Building'],
