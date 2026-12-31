@@ -84,6 +84,14 @@ export const resources: Resource[] = [
         keywords: ['feedback', 'roadmap', 'changelog', 'open source', 'AI'],
     },
     {
+        name: 'FetchFox',
+        description:
+            'Build scrapers with the JavaScript or TypeScript SDK, then reuse them for fast, low-cost extraction of structured data with field-level citations.',
+        categories: ['Scraping'],
+        url: 'https://fetchfox.ai/',
+        keywords: ['web scraping', 'data extraction', 'API', 'TypeScript', 'MCP'],
+    },
+    {
         name: 'Figma',
         description:
             'Build better products as a team. Design, prototype, and gather feedback all in one place with Figma.',
