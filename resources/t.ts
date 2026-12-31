@@ -443,6 +443,14 @@ export const resources: Resource[] = [
         keywords: ['claude code', 'codex', 'git worktree', 'macos', 'terminal', 'ai coding'],
     },
     {
+        name: 'TikExporter',
+        description:
+            'No-login browser utility and open Python verifier for extracting public TikTok comments (19-digit ID-safe .xlsx/CSV/JSON) and timestamped W3C WebVTT transcripts.',
+        categories: ['Scraping', 'Analytics', 'Social Media'],
+        url: 'https://tikexporter.com',
+        keywords: ['tiktok', 'scraping', 'csv', 'xlsx', 'transcript', 'data-export', 'osint'],
+    },
+    {
         name: 'TinyPNG',
         description:
             'Make your website faster and save bandwidth. TinyPNG optimizes your PNG images by 50-80% while preserving full transparency!',
