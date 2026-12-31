@@ -154,6 +154,13 @@ export const resources: Resource[] = [
         keywords: ['mcp', 'browser automation', 'chromium', 'chrome devtools protocol', 'rust', 'ai agents'],
     },
     {
+        name: 'CE30 Chargeback Evidence Builder',
+        description:
+            'Open-source MIT toolkit and CLI for assembling Visa Compelling Evidence 3.0 chargeback dispute packages from transaction logs.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/ce30-chargeback-evidence-builder',
+    },
+    {
         name: 'Cert Decoder',
         description:
             'Cert Decoder is a free online tool for decoding X.509 SSL/TLS certificates in PEM format directly in your browser.',
