@@ -317,6 +317,14 @@ export const resources: Resource[] = [
         keywords: ['html', 'html preview', 'html viewer', 'live preview', 'online editor'],
     },
     {
+        name: 'HTML Viewer Cat',
+        description:
+            'Paste HTML or open a file and see the page at once, at the size of real phones, tablets and computers. Free, runs in the browser, no account.',
+        categories: ['Editor', 'Email', 'Tooling'],
+        url: 'https://htmlviewercat.dev/',
+        keywords: ['html', 'html viewer', 'html preview', 'live preview', 'html email', 'responsive'],
+    },
+    {
         name: 'HTML5 Accessibility',
         description: 'Get the current accessibility support status of HTML5 features across major browsers',
         categories: ['Accessibility'],
