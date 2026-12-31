@@ -483,6 +483,14 @@ export const resources: Resource[] = [
         url: 'https://airtable.com/',
     },
     {
+        name: 'AiSunStrategy',
+        description:
+            'Zero-API-key open-source Python library, local stdio MCP server, and hosted REST APIs for Polymarket/Kalshi prediction markets, SEC EDGAR filings, USAspending/SAM.gov RFPs, and US Treasury TGA liquidity.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://bradsun163.github.io/aisunstrategy-mcp-apis/',
+        keywords: ['mcp', 'mcp server', 'public apis', 'finance', 'prediction markets', 'sec edgar'],
+    },
+    {
         name: 'aiwget',
         description:
             "Best AI Tools Directory for Indie Hackers, Creators, and More.Free Submit, Unique Editor's Review, Social Media Promote.",
