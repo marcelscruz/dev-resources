@@ -1,5 +1,5 @@
 {
-"count": 1674,
+"count": 1675,
 "data": [
     {
         "name": "1001 Fonts",
@@ -12888,6 +12888,21 @@
             "Database"
         ],
         "url": "https://www.microsoft.com/en-us/sql-server"
+    },
+    {
+        "name": "Migration Desk",
+        "description": "Compare a redirect map with a post-deploy crawl offline. Flag wrong destinations even when the final response is 200. $39 once for desktop Chrome.",
+        "categories": [
+            "Testing",
+            "SEO"
+        ],
+        "url": "https://quicksummit.net/migration-desk/",
+        "keywords": [
+            "redirects",
+            "site migration",
+            "csv",
+            "http"
+        ]
     },
     {
         "name": "MileArc",
