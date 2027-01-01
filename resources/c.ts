@@ -429,6 +429,14 @@ export const resources: Resource[] = [
         keywords: ['AI search', 'brand visibility', 'outreach'],
     },
     {
+        name: 'CivicReflow',
+        categories: ['Accessibility'],
+        description:
+            'Zero-upload browser-local PDF accessibility triage workbench for ADA Title II and WCAG 2.1 AA audits with free CSV export and clean single-column HTML5 reflow.',
+        url: 'https://civicreflow.crisplo.com/',
+        keywords: ['pdf', 'accessibility', 'wcag', 'ada', 'html5'],
+    },
+    {
         name: 'Ciyo',
         description:
             'AI design workspace with a conversational design agent and an infinite canvas for creating and editing images and videos.',
