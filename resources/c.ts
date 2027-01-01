@@ -391,6 +391,14 @@ export const resources: Resource[] = [
         keywords: ['chrome', 'chromium', 'chrome urls', 'chrome flags', 'net-internals', 'debugging'],
     },
     {
+        name: 'ChronoVM',
+        description:
+            'Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandbox cloud for AI agents and parallel code execution with millisecond CoW forks, $0/hr idle sleep, and a Streamable HTTP MCP server.',
+        categories: ['Cloud Computing', 'AI', 'Tooling'],
+        url: 'https://chronovm.com',
+        keywords: ['microvm', 'kvm', 'sandbox', 'ai agents', 'mcp', 'code execution'],
+    },
+    {
         name: 'CineShot Studio',
         description:
             'Open-source Screen Studio alternative for Windows and browser with damped spring auto-zoom, local motion-activity zoom scanning for OBS/MP4 clips, timeline audio waveforms, and zero-upload WebCodecs H.264 MP4/GIF export.',
