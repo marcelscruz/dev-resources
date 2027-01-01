@@ -667,6 +667,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'api', 'llm', 'openai-compatible', 'ai gateway', 'model routing', 'developer tools'],
     },
     {
+        name: 'RowLatch',
+        description:
+            'Free browser-local CSV and XLSX pre-flight checker and zero-dependency Node.js CLI for catching scientific-notation barcodes, EU comma decimals, UTF-8 BOM, duplicate SKUs, and destructive blank-cell overwrites before Shopify or WooCommerce imports.',
+        categories: ['Tooling', 'Testing', 'Open Source'],
+        url: 'https://rowlatch.crisplo.com',
+        keywords: ['csv', 'xlsx', 'shopify', 'woocommerce', 'data-validation', 'barcode', 'cli'],
+    },
+    {
         name: 'RowSafe',
         description:
             'PostgreSQL backups, point-in-time recovery and scheduled restore tests for developers, with an open-source agent and CLI.',
