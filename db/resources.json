@@ -1,5 +1,5 @@
 {
-"count": 1675,
+"count": 1676,
 "data": [
     {
         "name": "1001 Fonts",
@@ -2935,6 +2935,22 @@
             "slide decks",
             "docs",
             "wiki"
+        ]
+    },
+    {
+        "name": "broken-proxy",
+        "description": "Local HTTP proxy that fails on purpose (407, 429, 502, hang, drop, slow) to test how your code handles proxy errors. One Python file, MIT.",
+        "categories": [
+            "Testing",
+            "Open Source"
+        ],
+        "url": "https://github.com/geckoproxies/broken-proxy",
+        "keywords": [
+            "proxy",
+            "testing",
+            "http",
+            "fault-injection",
+            "python"
         ]
     },
     {
