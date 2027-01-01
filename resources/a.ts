@@ -483,6 +483,14 @@ export const resources: Resource[] = [
         url: 'https://airtable.com/',
     },
     {
+        name: 'AISIX',
+        description:
+            'Self-hosted AI gateway that routes requests across model providers and lets developers limit which models each API key can use.',
+        categories: ['AI', 'API Building', 'Open Source'],
+        url: 'https://api7.ai/ai-gateway',
+        keywords: ['llm', 'gateway', 'model routing', 'rust'],
+    },
+    {
         name: 'aiwget',
         description:
             "Best AI Tools Directory for Indie Hackers, Creators, and More.Free Submit, Unique Editor's Review, Social Media Promote.",
