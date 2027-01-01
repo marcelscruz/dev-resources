@@ -1436,6 +1436,14 @@ export const resources: Resource[] = [
         url: 'https://swagger.io/',
     },
     {
+        name: 'SwatchAtlas',
+        description:
+            'Find CSS color names and hex codes across 80+ named colors with RGB, HSL and OKLCH values, copy matching palettes, test WCAG text contrast with accessible alternatives, and download solid color backgrounds.',
+        categories: ['Color', 'Design'],
+        url: 'https://swatchatlas.com',
+        keywords: ['css colors', 'color palette', 'hex codes', 'oklch', 'wcag contrast', 'accessibility'],
+    },
+    {
         name: 'Swetrix',
         description:
             'Swetrix is a privacy-focused, fully cookieless and opensource web analytics service with a free tier for small websites.',
