@@ -115,6 +115,25 @@ export const resources: Resource[] = [
         url: 'https://carrd.co',
     },
     {
+        name: 'CarsXE',
+        description:
+            'CarsXE is a vehicle data API for VIN decoding, specs, market value, history, recalls, plate decoding, images, and OBD codes.',
+        categories: ['API Building', 'Tooling'],
+        url: 'https://api.carsxe.com',
+        keywords: [
+            'api',
+            'vehicle data',
+            'vin decoder',
+            'vehicle specs',
+            'market value',
+            'vehicle history',
+            'recalls',
+            'license plate',
+            'vehicle images',
+            'obd codes',
+        ],
+    },
+    {
         name: 'Cassandra',
         description:
             'Cassandra is a free tool which is designed to manage a large amount of data across a wide range of servers. The tool offers support for replicating across multiple datacenters.',
