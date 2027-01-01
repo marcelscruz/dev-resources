@@ -431,6 +431,14 @@ export const resources: Resource[] = [
         keywords: ['ip lookup', 'ip geolocation', 'asn', 'vpn detection', 'proxy detection', 'tor', 'json api'],
     },
     {
+        name: 'IPvsIP',
+        description:
+            'Zero-tracker suite of 76 browser-local IP, CIDR/VLSM, IPv6, BGP, DNS and Linux VPS utilities, stateless dual-stack curl IP API, and daily 4-vendor VPS cost observatory.',
+        categories: ['Tooling', 'Hosting', 'API Building'],
+        url: 'https://ipvsip.com',
+        keywords: ['ip lookup', 'cidr', 'subnet calculator', 'ipv6', 'dns', 'vps cost', 'devops', 'json api'],
+    },
+    {
         name: 'IPWho IP Geolocation API',
         categories: ['Tooling'],
         description:
