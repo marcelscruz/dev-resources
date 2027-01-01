@@ -1436,6 +1436,14 @@ export const resources: Resource[] = [
         url: 'https://swagger.io/',
     },
     {
+        name: 'Swanum Render',
+        description:
+            'API that turns HTML templates and JSON data into PDFs and images. 12 ready templates, steps for n8n, Make and Zapier, and a free plan of 100 documents a month.',
+        categories: ['API Building', 'Template', 'Tooling'],
+        url: 'https://swanum.com/render/',
+        keywords: ['pdf', 'html to pdf', 'image generation', 'og image', 'templates', 'api'],
+    },
+    {
         name: 'Swetrix',
         description:
             'Swetrix is a privacy-focused, fully cookieless and opensource web analytics service with a free tier for small websites.',
