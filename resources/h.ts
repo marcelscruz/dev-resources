@@ -87,6 +87,22 @@ export const resources: Resource[] = [
         url: 'https://www.happyhues.co/',
     },
     {
+        name: 'HarnessMap',
+        description:
+            'Independent directory comparing AI coding agents, CLI harnesses, MCP servers, and agent skills, with compatibility, pricing, and status tracking.',
+        categories: ['AI', 'Productivity', 'Tooling'],
+        url: 'https://harnessmap.dev/',
+        keywords: [
+            'ai coding agents',
+            'coding harness',
+            'mcp servers',
+            'agent skills',
+            'comparison',
+            'developer tools',
+            'directory',
+        ],
+    },
+    {
         name: 'HarperDB',
         description:
             'HarperDB is a database and application development platform that is focused on performance and ease of use.',
