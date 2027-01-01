@@ -53,6 +53,13 @@ export const resources: Resource[] = [
         keywords: ['favicon', 'favicon generator', 'favicon checker', 'app icon', 'pwa', 'mcp'],
     },
     {
+        name: 'favicon.run',
+        description:
+            'Free favicon toolkit to fetch, generate, check and embed website icons, with batch downloads and a React component.',
+        categories: ['Icon', 'Image', 'Tooling'],
+        url: 'https://favicon.run/',
+    },
+    {
         name: 'favicondl',
         description:
             "Find and download any website's favicon in its best available size (SVG, PNG, ICO), bulk-download up to 100 sites, or call the free no-key favicon API.",
