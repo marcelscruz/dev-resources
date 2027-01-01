@@ -344,6 +344,14 @@ export const resources: Resource[] = [
         url: 'https://www.opera.com/',
     },
     {
+        name: 'Opportify',
+        description:
+            'Fraud prevention APIs and SDKs that check sign-ups, leads, emails and IP addresses, and return a risk score with reasons.',
+        categories: ['Security', 'Email', 'Tooling'],
+        url: 'https://www.opportify.ai',
+        keywords: ['fraud prevention', 'api', 'sdk', 'email validation', 'ip intelligence', 'bot detection', 'mcp'],
+    },
+    {
         name: 'Optimizeimages',
         description:
             'Optimize images online with this free tool, compress & convert images in PNG, JPEG, SVG, AVIF, WebP and GIF formats, and even get picture HTML tags for correct implementation.',
