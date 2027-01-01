@@ -291,6 +291,14 @@ export const resources: Resource[] = [
         url: 'https://www.wix.com/',
     },
     {
+        name: 'WOK Steam API',
+        description:
+            'Third-party API for public Steam inventories, item prices and player profiles. Free keys require linking Discord and staying in the WOK Discord server.',
+        categories: ['Tooling', 'Programming'],
+        url: 'https://woksteamapi.com/',
+        keywords: ['steam', 'inventory', 'cs2', 'dota 2', 'game development'],
+    },
+    {
         name: 'WoofAPI',
         description:
             'Unified OpenAI-compatible AI API gateway routing GPT, Claude, Gemini, and DeepSeek behind one key with quota-capped sub-keys and pay-as-you-go billing from $1.',
