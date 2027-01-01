@@ -208,6 +208,25 @@ export const resources: Resource[] = [
         keywords: ['ai coding agent', 'cli', 'terminal', 'claude', 'gpt', 'gemini', 'mcp'],
     },
     {
+        name: 'ImageTo3D',
+        description:
+            'AI image-to-3D generator with a developer API: turn a photo or image URL into an editable, exportable GLB mesh via REST (list models, submit, poll, download), with an OpenAPI 3.1 spec and free trial credits.',
+        categories: ['AI', 'Image', 'Tooling'],
+        url: 'https://image-to-3d.app',
+        keywords: [
+            'image to 3d',
+            '3d model generator',
+            'glb',
+            'obj',
+            'stl',
+            'ai 3d',
+            'rest api',
+            '3d assets',
+            'game development',
+            '3d printing',
+        ],
+    },
+    {
         name: 'imagetoolbox',
         description:
             'Converts images to WebP or AVIF and compresses JPG or WebP to fit a size you pick, in the browser. Also makes favicons. Nothing is uploaded.',
