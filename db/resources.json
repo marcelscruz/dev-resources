@@ -1,5 +1,5 @@
 {
-"count": 1685,
+"count": 1686,
 "data": [
     {
         "name": "1001 Fonts",
@@ -19357,6 +19357,23 @@
             "timezone",
             "device emulation",
             "browser extension"
+        ]
+    },
+    {
+        "name": "SpriteAI.io",
+        "description": "Build 2D character animations from a reference drawing and export sprite sheets with frame data for game engines such as Godot and Unity.",
+        "categories": [
+            "Animation",
+            "Image",
+            "AI"
+        ],
+        "url": "https://spriteai.io",
+        "keywords": [
+            "game development",
+            "sprite sheet",
+            "pixel art",
+            "godot",
+            "unity"
         ]
     },
     {
