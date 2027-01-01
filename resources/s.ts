@@ -1048,6 +1048,13 @@ export const resources: Resource[] = [
         keywords: ['ai', 'pcb design', 'circuit design', 'hardware design'],
     },
     {
+        name: 'SpideyData',
+        description:
+            'Web data infrastructure for AI agents with 82 free no-login developer and SEO tools, a Remote MCP server, and scraping/SERP/Reddit/YouTube APIs.',
+        categories: ['API Building', 'SEO', 'Tools & Utilities'],
+        url: 'https://kieapi.com/tools',
+    },
+    {
         name: 'Splitbee',
         description: 'Splitbee provides Analytics, Automation, User Funnel and A/B Testing.',
         categories: ['Analytics'],
