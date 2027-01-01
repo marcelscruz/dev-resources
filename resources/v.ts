@@ -118,8 +118,7 @@ export const resources: Resource[] = [
         name: 'Velocity',
         description: 'On-demand feedback for Figma prototypes',
         categories: ['UX', 'Prototyping', 'Testing'],
-        url:
-            'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
+        url: 'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
         keywords: ['feedback', 'figma', 'plugin', 'design review'],
     },
     {
@@ -347,6 +346,14 @@ export const resources: Resource[] = [
         categories: ['Productivity', 'AI', 'Writing'],
         url: 'https://www.getvoibe.com',
         keywords: ['mac dictation', 'voice to text', 'speech to text', 'voice typing'],
+    },
+    {
+        name: 'VoiceAIEval',
+        description:
+            'Independent AI voice agent and speech API pricing benchmark with an interactive 10,000-minute cost calculator and open MIT pricing dataset.',
+        categories: ['AI', 'API Building', 'Audio'],
+        url: 'https://voiceaieval.com',
+        keywords: ['voice ai', 'speech api', 'tts', 'stt', 'pricing', 'benchmark', 'cost calculator'],
     },
     {
         name: 'Voiden API Client',
