@@ -636,6 +636,14 @@ export const resources: Resource[] = [
         url: 'https://rocketcrew.space/',
     },
     {
+        name: 'Rocket Sloth',
+        description:
+            'MCP server for adding display ads to web apps and tools with Claude Code or Cursor. Previews are unpaid. Paid ads require site approval and buyer demand.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://rocketsloth.ai/',
+        keywords: ['mcp', 'display ads', 'monetization', 'claude code', 'cursor', 'web apps'],
+    },
+    {
         name: 'RoleWeek',
         description:
             "Developer jobs in the US and Canada posted in the last 7 days, read daily from employers' own career pages. Free, no account. Has a read-only MCP connector.",
