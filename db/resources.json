@@ -1,5 +1,5 @@
 {
-"count": 1679,
+"count": 1680,
 "data": [
     {
         "name": "1001 Fonts",
@@ -22473,6 +22473,25 @@
             "voice to text",
             "speech to text",
             "voice typing"
+        ]
+    },
+    {
+        "name": "VoiceAIEval",
+        "description": "Independent AI voice agent and speech API pricing benchmark with an interactive 10,000-minute cost calculator and open MIT pricing dataset.",
+        "categories": [
+            "AI",
+            "API Building",
+            "Audio"
+        ],
+        "url": "https://voiceaieval.com",
+        "keywords": [
+            "voice ai",
+            "speech api",
+            "tts",
+            "stt",
+            "pricing",
+            "benchmark",
+            "cost calculator"
         ]
     },
     {
