@@ -447,6 +447,14 @@ export const resources: Resource[] = [
         url: 'https://www.pluralsight.com/',
     },
     {
+        name: 'PNGFold',
+        description:
+            'Batch-compress up to 25 PNG, JPEG or static WebP assets in your browser without uploading them. Compare results and download a ZIP.',
+        categories: ['Image'],
+        url: 'https://pngfold.top/en/',
+        keywords: ['image compression', 'png', 'jpeg', 'webp'],
+    },
+    {
         name: 'PolyDraft',
         description:
             'An AI website builder with SEO and GEO on autopilot. Every week it recommends keywords your site can win, with the data behind each, and writes the content.',
