@@ -202,6 +202,14 @@ export const resources: Resource[] = [
         keywords: ['visual editor', 'ast', 'vite', 'nextjs', 'react', 'vue', 'svelte', 'astro', 'tailwind', 'mcp'],
     },
     {
+        name: 'GoAnyAPI',
+        description:
+            'Build SEO research, competitor analysis and ad intelligence workflows with structured APIs, one key and usage-based credits.',
+        categories: ['API Building', 'SEO', 'Marketing'],
+        url: 'https://goanyapi.com/',
+        keywords: ['seo', 'marketing', 'api', 'serp', 'backlinks', 'keyword research', 'mcp'],
+    },
+    {
         name: 'GoatCounter',
         description:
             'GoatCounter is an open source web analytics platform available as a hosted service (free for non-commercial use) or self-hosted app.',
