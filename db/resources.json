@@ -1,5 +1,5 @@
 {
-"count": 1687,
+"count": 1688,
 "data": [
     {
         "name": "1001 Fonts",
@@ -17016,6 +17016,22 @@
             "svg",
             "icon-font",
             "icon-pack"
+        ]
+    },
+    {
+        "name": "Remoet",
+        "description": "Tech jobs from companies' own careers pages, rechecked daily. Filter by technology, location and remote policy.",
+        "categories": [
+            "Job",
+            "Remote"
+        ],
+        "url": "https://www.remoet.dev/",
+        "keywords": [
+            "jobs",
+            "careers",
+            "remote",
+            "developer",
+            "tech-stack"
         ]
     },
     {
