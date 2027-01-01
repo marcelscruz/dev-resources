@@ -60,6 +60,14 @@ export const resources: Resource[] = [
         keywords: ['cve', 'sbom', 'sarif', 'vulnerability', 'github action', 'mcp', 'devsecops'],
     },
     {
+        name: 'OG Image Generator',
+        description:
+            'Make 1200×630 Open Graph images in the browser, preview them in a chat, and copy the HTML or Next.js meta tags. Free, no account.',
+        categories: ['Image', 'Social Media', 'SEO'],
+        url: 'https://ogimagegenerator.org',
+        keywords: ['og-image', 'open-graph', 'social-preview', 'meta-tags', 'twitter-card'],
+    },
+    {
         name: 'og-meta-checker',
         description:
             'Zero-dependency Node.js CLI to audit Open Graph, Twitter/X, Discord, Slack, and WhatsApp link preview tags against 2026 platform specs in CI or locally.',
