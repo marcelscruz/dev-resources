@@ -10,6 +10,14 @@ export const resources: Resource[] = [
         keywords: ['chrome extension', 'product demo', 'interactive demo', 'documentation', 'self-hosted'],
     },
     {
+        name: 'Pack My Sprites',
+        description:
+            'Map PNG sprite sheets to Godot 4 SpriteFrames in the browser. Reuse animation names, frame order and timing across character skins.',
+        categories: ['Animation', 'Image', 'Tooling'],
+        url: 'https://packmysprites.com',
+        keywords: ['godot', 'sprite sheet', 'spriteframes', 'animatedsprite2d', 'game development'],
+    },
+    {
         name: 'PackOpt',
         description:
             'Deterministic pure-Rust 3D cartonization, 2027 carrier DIM-weight (UPS, FedEx, USPS, DHL, DPD, InPost, Nova Poshta), Pallet Ti-Hi, Zebra ZPL slip, and EU PPWR Art. 24 API and Remote MCP server with OpenAPI 3.1 spec and free developer tier.',
