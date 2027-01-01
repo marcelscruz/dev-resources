@@ -144,6 +144,23 @@ export const resources: Resource[] = [
         keywords: ['payload cms', 'next.js', 'typescript', 'shadcn', 'component registry', 'open source'],
     },
     {
+        name: 'PayOnceKit',
+        description:
+            'Astro 5 and Cloudflare Pages starter kit for shipping pay-once local-first PWAs with offline ECDSA P-256 WebCrypto license verification, 3-device seat management, and Creem webhook issuance. Includes a free MIT core and live browser sandbox.',
+        categories: ['Template', 'Security', 'Tooling'],
+        url: 'https://kit.xiaomidi.fun/',
+        keywords: [
+            'astro',
+            'cloudflare pages',
+            'pwa',
+            'local-first',
+            'licensing',
+            'webcrypto',
+            'ecdsa',
+            'boilerplate',
+        ],
+    },
+    {
         name: 'PcapDecoder',
         description:
             'Free browser-based PCAP/PCAPNG analyzer that parses captures locally without uploading them. Useful for quick network traffic review, protocol inspection, and incident investigation.',
