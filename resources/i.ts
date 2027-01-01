@@ -310,6 +310,14 @@ export const resources: Resource[] = [
         keywords: ['books', 'ebooks', 'audio-books', 'directory', 'indiehacker', 'indie', 'read'],
     },
     {
+        name: 'Infron',
+        description:
+            'Send chat requests through an OpenAI-compatible API and choose which inference providers can handle retries.',
+        categories: ['AI'],
+        url: 'https://infron.ai',
+        keywords: ['llm', 'inference', 'routing', 'openai'],
+    },
+    {
         name: 'Insomnia',
         description: 'Design & Debug APIs like a human, not a robot.',
         categories: ['API Building'],
