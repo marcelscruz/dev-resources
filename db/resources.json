@@ -1,5 +1,5 @@
 {
-"count": 1677,
+"count": 1678,
 "data": [
     {
         "name": "1001 Fonts",
@@ -1818,6 +1818,20 @@
             "session history",
             "usage tracking",
             "desktop app"
+        ]
+    },
+    {
+        "name": "Automatio",
+        "description": "AI agent for coding, research and web tasks. Describe a job and it writes and runs code, uses a real browser and returns the result.",
+        "categories": [
+            "AI"
+        ],
+        "url": "https://automatio.ai",
+        "keywords": [
+            "ai agent",
+            "coding",
+            "research",
+            "browser"
         ]
     },
     {
