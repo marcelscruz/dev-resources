@@ -1062,6 +1062,14 @@ export const resources: Resource[] = [
         keywords: ['user agent', 'localization testing', 'timezone', 'device emulation', 'browser extension'],
     },
     {
+        name: 'SpriteAI.io',
+        description:
+            'Build 2D character animations from a reference drawing and export sprite sheets with frame data for game engines such as Godot and Unity.',
+        categories: ['Animation', 'Image', 'AI'],
+        url: 'https://spriteai.io',
+        keywords: ['game development', 'sprite sheet', 'pixel art', 'godot', 'unity'],
+    },
+    {
         name: 'Spyder',
         description:
             'Spyder is a free and open source scientific environment written in Python, for Python, and designed by and for scientists, engineers and data analysts. It features a unique combination of the advanced editing, analysis, debugging, and profiling functionality of a comprehensive development tool with the data exploration, interactive execution, deep inspection, and beautiful visualization capabilities of a scientific package.',
