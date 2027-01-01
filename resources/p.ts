@@ -98,6 +98,14 @@ export const resources: Resource[] = [
         keywords: ['ai engineering', 'llm', 'inference cost', 'evals', 'tutorials'],
     },
     {
+        name: 'PasteShield',
+        description:
+            'Replaces API keys, tokens and database URLs with placeholders before code reaches an AI assistant, then restores them locally in the reply.',
+        categories: ['Security', 'Extension', 'AI'],
+        url: 'https://github.com/963239327/pasteshield-secret-sanitizer',
+        keywords: ['vscode extension', 'secrets', 'redaction', 'api keys', 'claude code', 'cli'],
+    },
+    {
         name: 'Patterninja',
         description:
             'Combine images from our free library or use your own. Produced patterns can be downloaded in high resolution and used for printing and the web.',
