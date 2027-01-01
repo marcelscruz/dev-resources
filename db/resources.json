@@ -1,5 +1,5 @@
 {
-"count": 1684,
+"count": 1685,
 "data": [
     {
         "name": "1001 Fonts",
@@ -7319,6 +7319,23 @@
             "battery passport",
             "openapi",
             "mcp"
+        ]
+    },
+    {
+        "name": "Evalkeeper",
+        "description": "TypeScript eval harness that compares models on a person-confirmed answer key by accuracy, must-pass misses, speed and cost.",
+        "categories": [
+            "AI",
+            "Testing",
+            "Open Source"
+        ],
+        "url": "https://github.com/seanhudson/evalkeeper",
+        "keywords": [
+            "llm evals",
+            "eval harness",
+            "model comparison",
+            "typescript",
+            "regression testing"
         ]
     },
     {
