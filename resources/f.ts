@@ -120,6 +120,14 @@ export const resources: Resource[] = [
         url: 'https://www.figmacrush.com/',
     },
     {
+        name: 'FileFeed',
+        description:
+            'FileFeed is hosted SFTP with a REST API and an MCP server: an SFTP login and private folder per client, share links and a webhook when a file arrives.',
+        categories: ['Storage', 'Tooling'],
+        url: 'https://www.filefeed.io',
+        keywords: ['sftp', 'hosted sftp', 'file transfer', 'webhook', 'rest api', 'mcp server'],
+    },
+    {
         name: 'FilesOkay',
         description:
             'FilesOkay is a free online toolkit to convert, compress and edit files, with a Cloud workspace, REST API and MCP server for bigger workloads.',
