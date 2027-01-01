@@ -126,6 +126,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Open Source', 'Serverless'],
         url: 'https://omnara.com/',
         keywords: ['developer tool', 'ai agents', 'ai infrastructure', 'api'],
+    {
+        name: 'OmniDoc',
+        description:
+            'Document translation, OCR, and format conversion REST API and 56-tool local MCP server for PDF, DOCX, PPTX, XLSX, and 22+ formats.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://omnidoc.top',
+        keywords: ['pdf', 'ocr', 'document translation', 'mcp', 'openapi', 'docx', 'api'],
+    },
     },
     {
         name: 'OnCallReady',
