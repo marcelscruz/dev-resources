@@ -354,6 +354,14 @@ export const resources: Resource[] = [
         url: 'https://lobste.rs/',
     },
     {
+        name: 'LocaFact',
+        description:
+            'Deterministic template-to-image REST API and MCP server for rendering OpenGraph cards, carousels, changelogs, and certificates from structured data.',
+        categories: ['API Building', 'Image', 'Tooling'],
+        url: 'https://locafact.com',
+        keywords: ['api', 'image generation', 'opengraph', 'mcp', 'svg', 'automation'],
+    },
+    {
         name: 'LocalChat.app',
         description: 'Local-first MacOS AI application - 100% Private, Works Fully Offline',
         categories: ['AI', 'Productivity', 'Security'],
