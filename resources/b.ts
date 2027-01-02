@@ -222,6 +222,14 @@ export const resources: Resource[] = [
         keywords: ['programming web development javascript react node.js'],
     },
     {
+        name: 'Betterloop',
+        description:
+            'Free website check with a ranked list of fixes. Connect a site to monitor dead clicks, JavaScript errors, and page performance.',
+        categories: ['Analytics', 'Performance', 'Testing'],
+        url: 'https://betterloopai.com',
+        keywords: ['website audit', 'web analytics', 'web vitals', 'mcp'],
+    },
+    {
         name: 'BetterToken',
         description:
             'Paid multi-model AI API gateway with one API key for text, image, and video models, offering OpenAI- and Anthropic-compatible endpoints.',
