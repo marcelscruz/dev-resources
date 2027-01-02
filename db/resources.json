@@ -1,5 +1,5 @@
 {
-"count": 1692,
+"count": 1693,
 "data": [
     {
         "name": "1001 Fonts",
@@ -7632,6 +7632,21 @@
             "changelog",
             "open source",
             "AI"
+        ]
+    },
+    {
+        "name": "FetchFox",
+        "description": "Build scrapers with the JavaScript or TypeScript SDK, then reuse them for fast, low-cost extraction of structured data with field-level citations.",
+        "categories": [
+            "Scraping"
+        ],
+        "url": "https://fetchfox.ai/",
+        "keywords": [
+            "web scraping",
+            "data extraction",
+            "API",
+            "TypeScript",
+            "MCP"
         ]
     },
     {
