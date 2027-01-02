@@ -561,6 +561,14 @@ export const resources: Resource[] = [
         keywords: ['llm', 'api pricing', 'benchmarks', 'ttft', 'latency', 'throughput', 'openrouter'],
     },
     {
+        name: 'MondayMedic',
+        description:
+            'Checks apps built with Lovable, Bolt or Cursor for leaked keys and open Supabase tables. Free browser tools check Supabase RLS. Not a full security audit.',
+        categories: ['Security', 'Database', 'Testing'],
+        url: 'https://mondaymedic.com',
+        keywords: ['supabase', 'rls', 'row level security', 'lovable', 'bolt', 'cursor'],
+    },
+    {
         name: 'MongoDB',
         description:
             'MongoDB is a source-available cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with optional schemas.',
