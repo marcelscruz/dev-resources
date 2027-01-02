@@ -1,5 +1,5 @@
 {
-"count": 1696,
+"count": 1698,
 "data": [
     {
         "name": "1001 Fonts",
@@ -4566,6 +4566,22 @@
         "url": "https://www.youtube.com/channel/UCtxCXg-UvSnTKPOzLH4wJaQ",
         "keywords": [
             "javascript python css html machine learning artificial intelligence software development programming"
+        ]
+    },
+    {
+        "name": "Coding with Agents",
+        "description": "Free tools and troubleshooting guides for coding agents, including repository rules, MCP configuration, prompt templates and token costs.",
+        "categories": [
+            "AI",
+            "Tooling",
+            "Programming"
+        ],
+        "url": "https://codingwithagents.io/",
+        "keywords": [
+            "coding agents",
+            "mcp",
+            "agent rules",
+            "developer tools"
         ]
     },
     {
@@ -10046,6 +10062,23 @@
             "Resume"
         ],
         "url": "https://www.hloom.com/"
+    },
+    {
+        "name": "Hollowbeat",
+        "description": "Monitor cron jobs and automations with HTTP check-ins and get alerts when a run is missing, fails, or produces no output.",
+        "categories": [
+            "Tooling",
+            "Serverless"
+        ],
+        "url": "https://hollowbeat.com",
+        "keywords": [
+            "cron",
+            "heartbeat",
+            "monitoring",
+            "n8n",
+            "webhooks",
+            "alerting"
+        ]
     },
     {
         "name": "Hoppscotch",
