@@ -554,6 +554,14 @@ export const resources: Resource[] = [
         url: 'https://www.jetbrains.com/clion/',
     },
     {
+        name: 'CloneLab',
+        description:
+            'Turn a HAR recording into an OpenAPI 3.1 spec, a typed client, a mock server and contract tests. Free, MIT, and it runs on your computer.',
+        categories: ['Code Generator', 'Testing', 'Open Source'],
+        url: 'https://clonelab.sillageresearch.com',
+        keywords: ['har', 'openapi', 'api client', 'mock server', 'typescript', 'contract tests', 'mcp'],
+    },
+    {
         name: 'Cloudbrowser',
         description:
             'Persistent cloud Chrome for browser automation and AI agents. Connect over CDP, preserve the browser profile, and watch the desktop in Live View.',
