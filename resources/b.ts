@@ -52,6 +52,14 @@ export const resources: Resource[] = [
         keywords: ['Bengali', 'Unicode', 'Bijoy', 'translation'],
     },
     {
+        name: 'BarcodeNest',
+        description:
+            'Look up product data by UPC, EAN, or GTIN via REST, and generate barcodes and labels for inventory and catalog workflows.',
+        categories: ['Programming', 'Tooling'],
+        url: 'https://barcodenest.com/',
+        keywords: ['barcode lookup', 'UPC', 'EAN', 'GTIN', 'inventory', 'product data'],
+    },
+    {
         name: 'Barra',
         description: 'Website Toolbar Built to Improve Conversion rate by simplifying UX',
         categories: ['Marketing', 'UX', 'Analytics'],
