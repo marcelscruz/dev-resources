@@ -310,6 +310,14 @@ export const resources: Resource[] = [
         keywords: ['json', 'sql', 'jwt', 'regex', 'html email', 'gtm', 'consent mode', 'datalayer'],
     },
     {
+        name: 'devdigest',
+        description:
+            'Daily tech and AI news email shaped to your taste. 170+ sources, with a line on why each story matters. No ads, no sponsored stories.',
+        categories: ['Newsletter', 'AI'],
+        url: 'https://devdigest.io',
+        keywords: ['tech news', 'ai news', 'software development', 'newsletter'],
+    },
+    {
         name: 'DevDocs',
         description:
             'Fast, offline, and free documentation browser for developers. Search 100+ docs in one web app including HTML, CSS, JavaScript, PHP, Ruby, Python, Go, C, C++, and many more.',
