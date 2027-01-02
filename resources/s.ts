@@ -578,6 +578,14 @@ export const resources: Resource[] = [
         url: 'https://sigmajs.org/',
     },
     {
+        name: 'Sillage Research',
+        description:
+            'Free React components, shaders, charts and 100 complete SaaS sites for Tailwind CSS. Copy the code, or install it with the shadcn CLI. MIT.',
+        categories: ['UI', 'Animation', 'Template'],
+        url: 'https://sillageresearch.com',
+        keywords: ['react', 'tailwind css', 'shadcn', 'webgl', 'shaders', 'charts', 'landing page', 'mcp'],
+    },
+    {
         name: 'Simple Analytics',
         description:
             "Simple Analytics gives you the analytics you need without invading the privacy of your users, with a clean interface, and simple integration. GDPR, CCPA and, PECR compliant because we don't handle PII data and set no cookies.",
