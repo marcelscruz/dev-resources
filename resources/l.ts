@@ -487,6 +487,14 @@ export const resources: Resource[] = [
         url: 'https://lukaszadam.com/illustrations',
     },
     {
+        name: 'Lumio Lighting',
+        description:
+            'MIT open-source Three.js PBR lighting reference with 10 calibrated moods on one fixed-camera scene, A/B drag comparison, click-to-copy HEX swatches, a live WebGL 2 tuning console, and 30 copy-ready AI coding and shader prompts.',
+        categories: ['Design', 'Learn', 'Open Source'],
+        url: 'https://blog.lumio.games/lighting/',
+        keywords: ['threejs', 'webgl', 'lighting', 'pbr', 'shaders', '3d', 'gamedev', 'open source'],
+    },
+    {
         name: 'LumioUI',
         description:
             'React Native and Expo UI library with 75 free MIT components, 3,072 icons and screen templates, installed as source with Reanimated motion.',
