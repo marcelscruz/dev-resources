@@ -399,6 +399,14 @@ export const resources: Resource[] = [
         url: 'https://www.microsoft.com/en-us/sql-server',
     },
     {
+        name: 'Migration Desk',
+        description:
+            'Compare a redirect map with a post-deploy crawl offline. Flag wrong destinations even when the final response is 200. $39 once for desktop Chrome.',
+        categories: ['Testing', 'SEO'],
+        url: 'https://quicksummit.net/migration-desk/',
+        keywords: ['redirects', 'site migration', 'csv', 'http'],
+    },
+    {
         name: 'MileArc',
         description:
             'Free, unauthenticated CORS JSON REST API (/api/), stateless Streamable HTTP MCP server (/mcp/), and MIT WGS-84 geodesic library covering 4,080+ scheduled airports.',
