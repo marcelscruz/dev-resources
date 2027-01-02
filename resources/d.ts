@@ -254,6 +254,14 @@ export const resources: Resource[] = [
         url: 'https://designmodo.com/jobs/',
     },
     {
+        name: 'DeskCheatSheet',
+        description:
+            'Free copy-ready cheat sheets for SQL, regex, Excel, Google Sheets, VS Code and AI tools, plus browser-based formatters and converters. No sign-up.',
+        categories: ['Cheatsheet', 'Learn'],
+        url: 'https://deskcheatsheet.com/',
+        keywords: ['cheat sheet', 'sql', 'regex', 'excel', 'google sheets', 'vs code', 'reference'],
+    },
+    {
         name: 'DEV',
         description:
             'A constructive and inclusive social network for software developers. With you every step of your journey.',
