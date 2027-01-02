@@ -152,6 +152,14 @@ export const resources: Resource[] = [
         keywords: ['domain name', 'domain search', 'mcp server', 'project name'],
     },
     {
+        name: 'FineDot',
+        description:
+            'Native Apple Silicon Mac-to-Mac remote desktop with 4:2:2 10-bit text clarity, up to 120 Hz scrolling, native IME, and direct LAN/Tailscale sessions.',
+        categories: ['Remote', 'Productivity', 'Tooling'],
+        url: 'https://finedot.app/',
+        keywords: ['macos', 'remote desktop', 'apple silicon', 'tailscale', 'mac mini', 'workstation'],
+    },
+    {
         name: 'FinetuneFast',
         description: 'Finetune ML models in days, not weeks',
         categories: ['AI', 'Productivity', 'Programming'],
