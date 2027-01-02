@@ -640,6 +640,14 @@ export const resources: Resource[] = [
         keywords: ['sprite', '2d game', 'sprite sheet', 'animation', 'pixel art', 'unity', 'godot'],
     },
     {
+        name: 'Free Best Router',
+        description:
+            'Self-hosted OpenAI-compatible router that falls back across free-tier AI providers when a free model hits rate limits or fails.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://github.com/MajidAsghariTabrizi/free-best-router',
+        keywords: ['ai', 'llm', 'router', 'gateway', 'free', 'fallback', 'openai-compatible', 'self-hosted'],
+    },
+    {
         name: 'Free Faces',
         description:
             'This website is a curated collection of typefaces that are available under a variety of free licences somewhere on the interwebs.',
