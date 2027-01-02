@@ -49,6 +49,14 @@ export const resources: Resource[] = [
         keywords: ['website traffic', 'domain intelligence', 'seo', 'analytics', 'bulk api', 'mcp'],
     },
     {
+        name: 'Vardgo Deprecations',
+        description:
+            'Free browser tools for finding retiring AI models and deprecated APIs in code, with vendor shutdown dates and a 2027 migration calendar.',
+        categories: ['Tooling', 'AI', 'Cloud Computing'],
+        url: 'https://www.vardgo.com/deprecations/',
+        keywords: ['deprecation', 'api migration', 'ai models', 'terraform', 'end of life'],
+    },
+    {
         name: 'Vatis Tech',
         description:
             'Vatis Tech offers advanced speech-to-text technology, converting audio or video files into text with over 90% accuracy using proprietary deep-learning algorithms',
