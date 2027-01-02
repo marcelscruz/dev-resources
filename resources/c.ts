@@ -71,7 +71,7 @@ export const resources: Resource[] = [
     {
         name: 'Caprock',
         description:
-            'Open-source local dashboard for Claude Code, Codex, OpenCode and Gemini CLI: live activity, cost per repo, loop alerts, searchable history. No telemetry.',
+            'Free open-source desktop app that runs Claude Code, Codex, OpenCode and other coding agents in one window, with cost per project and searchable history.',
         categories: ['AI', 'Analytics', 'Open Source'],
         url: 'https://caprock.dev',
         keywords: [
@@ -82,7 +82,7 @@ export const resources: Resource[] = [
             'ai coding agents',
             'token usage',
             'cost tracking',
-            'dashboard',
+            'desktop app',
             'local-first',
         ],
     },
