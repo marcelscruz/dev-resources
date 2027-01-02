@@ -254,14 +254,6 @@ export const resources: Resource[] = [
         url: 'https://designmodo.com/jobs/',
     },
     {
-        name: 'DeskCheatSheet',
-        description:
-            'Free copy-ready cheat sheets for SQL, regex, Excel, Google Sheets, VS Code and AI tools, plus browser-based formatters and converters. No sign-up.',
-        categories: ['Cheatsheet', 'Learn'],
-        url: 'https://deskcheatsheet.com/',
-        keywords: ['cheat sheet', 'sql', 'regex', 'excel', 'google sheets', 'vs code', 'reference'],
-    },
-    {
         name: 'DEV',
         description:
             'A constructive and inclusive social network for software developers. With you every step of your journey.',
@@ -342,6 +334,14 @@ export const resources: Resource[] = [
         description: 'A ridiculous collection of web development cheatsheets · One-page guide to.',
         categories: ['Cheatsheet'],
         url: 'https://devhints.io/',
+    },
+    {
+        name: 'DevHolster',
+        description:
+            'Free developer tools that run in the browser. Formatters, converters, generators, validators, DNS lookup and subnet calculators. No account needed.',
+        categories: ['Tooling', 'Productivity'],
+        url: 'https://devholster.com/',
+        keywords: ['formatter', 'converter', 'validator', 'generator', 'json', 'sql', 'regex', 'dns', 'subnet'],
     },
     {
         name: 'DevHub',
