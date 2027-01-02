@@ -243,10 +243,19 @@ export const resources: Resource[] = [
     {
         name: 'Flatkey',
         description:
-            'OpenAI-compatible API for DeepSeek, Kimi, Qwen, GLM and Gemini chat models, plus image and video generation and an MCP server. Prepaid, pay per use.',
+            'AI infrastructure platform: one API key for image (Nano Banana 3, GPT Image), video (Seedance, Kling, Wan) and text models, plus an MCP server. Prepaid.',
         categories: ['AI', 'API Building'],
         url: 'https://flatkey.ai',
-        keywords: ['llm', 'openai compatible', 'deepseek', 'kimi', 'image generation', 'video generation', 'mcp'],
+        keywords: [
+            'ai infrastructure',
+            'image generation',
+            'video generation',
+            'nano banana',
+            'gpt image',
+            'llm',
+            'openai compatible',
+            'mcp',
+        ],
     },
     {
         name: 'Fleexy',
