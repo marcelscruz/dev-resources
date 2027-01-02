@@ -276,6 +276,14 @@ export const resources: Resource[] = [
         keywords: ['website builder', 'tailwind css builder', 'drag and drop builder'],
     },
     {
+        name: 'WindSeed',
+        description:
+            'Browser-local developer, SEO, PDF, and startup utilities plus verified open micro-SaaS and app-store niche datasets.',
+        categories: ['Tooling', 'Productivity', 'Startup'],
+        url: 'https://windseed.app',
+        keywords: ['developer tools', 'browser tools', 'micro-saas', 'pdf', 'seo', 'datasets'],
+    },
+    {
         name: 'WireGuard Manager',
         description:
             'Manage WireGuard servers and peers in one place: automatic IP allocation, encrypted key storage, .conf downloads and QR codes. Free for 1 server and 3 peers.',
