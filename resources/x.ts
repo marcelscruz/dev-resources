@@ -9,12 +9,21 @@ export const resources: Resource[] = [
         url: 'https://www.xda-developers.com/',
     },
     {
-        name: 'XiuRouter',
+        name: 'XiuAI',
         description:
-            'One API for GPT, Claude, and Gemini with native protocol routes, scoped keys, usage records, and transparent usage-based pricing.',
+            'Managed native multi-protocol LLM API gateway (OpenAI, Anthropic, Gemini, uncensored models) with public discounts, $0 platform fees, and default ZDR.',
         categories: ['AI', 'API Building', 'Tooling'],
-        url: 'https://router.xiu.ai',
-        keywords: ['llm api', 'ai gateway', 'openai', 'anthropic', 'gemini', 'model routing'],
+        url: 'https://xiu.ai',
+        keywords: [
+            'llm api',
+            'ai gateway',
+            'openai',
+            'anthropic',
+            'gemini',
+            'uncensored models',
+            'openrouter alternative',
+            'model routing',
+        ],
     },
     {
         name: 'xmcp',
