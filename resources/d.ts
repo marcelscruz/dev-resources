@@ -344,6 +344,14 @@ export const resources: Resource[] = [
         url: 'https://devhints.io/',
     },
     {
+        name: 'DevHolster',
+        description:
+            'Free developer tools that run in the browser. Formatters, converters, generators, validators, DNS lookup and subnet calculators. No account needed.',
+        categories: ['Tooling', 'Productivity'],
+        url: 'https://devholster.com/',
+        keywords: ['formatter', 'converter', 'validator', 'generator', 'json', 'sql', 'regex', 'dns', 'subnet'],
+    },
+    {
         name: 'DevHub',
         description:
             'DevHub is a platform to discover and upvote the best tech products. Find top products launching daily.',
