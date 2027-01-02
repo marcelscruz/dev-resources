@@ -851,6 +851,14 @@ export const resources: Resource[] = [
         keywords: ['screenshot', 'macos', 'redaction', 'annotation', 'ocr', 'bug report', 'homebrew'],
     },
     {
+        name: 'SnapHTML',
+        description:
+            'Render HTML templates or web pages as PDFs with a choice of paper size, headers and footers. Sign in to render your own file.',
+        categories: ['Tooling'],
+        url: 'https://snaphtml.one/',
+        keywords: ['html', 'pdf', 'print layout'],
+    },
+    {
         name: 'snappify',
         description: 'Snappify helps you to create beautiful code snippets with ease.',
         categories: ['Code Snippet'],
