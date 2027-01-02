@@ -885,6 +885,14 @@ export const resources: Resource[] = [
         keywords: ['social proof', 'testimonials', 'reviews', 'trust', 'cro', 'converstion rate optimization'],
     },
     {
+        name: 'SocialGrid',
+        description:
+            'Synchronous REST API and remote MCP server for public Instagram profiles, Reels save counts, verified account country, and creator contact emails.',
+        categories: ['Scraping', 'Social Media', 'AI'],
+        url: 'https://socialgridapi.social',
+        keywords: ['instagram api', 'web scraping', 'mcp server', 'influencer analytics', 'reels'],
+    },
+    {
         name: 'SocialKit',
         description: 'Analyze Social Media Videos with a simple API',
         categories: ['Marketing', 'Analytics', 'AI'],
