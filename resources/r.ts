@@ -632,6 +632,14 @@ export const resources: Resource[] = [
         keywords: ['video', 'image', 'hls', 'transcoding', 'media api', 'cdn', 'sdk'],
     },
     {
+        name: 'Rizamo',
+        description:
+            'Developer platform for social media: a REST API, an MCP server and TypeScript and Python SDKs to publish posts, read results and answer comments.',
+        categories: ['Social Media'],
+        url: 'https://rizamo.com',
+        keywords: ['social media api', 'mcp', 'rest api', 'typescript', 'python'],
+    },
+    {
         name: 'Roadmap SH',
         description: 'Step by step guides and paths to learn different tools or technologies',
         categories: ['Learn', 'Programming'],
