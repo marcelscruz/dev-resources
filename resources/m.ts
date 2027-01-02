@@ -82,6 +82,13 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Magic UI',
+        description: 'Animated React components you can copy into a Tailwind CSS project.',
+        categories: ['UI', 'Animation'],
+        url: 'https://magicui.design',
+        keywords: ['react', 'tailwind css', 'typescript', 'motion', 'components'],
+    },
+    {
         name: 'MagicBox.tools',
         description: 'Best AI Tools Explore 2024 | Magicbox.Tools AI Tools Directory',
         categories: ['AI', 'Tooling'],
