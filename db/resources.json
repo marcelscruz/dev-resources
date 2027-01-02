@@ -1,5 +1,5 @@
 {
-"count": 1694,
+"count": 1696,
 "data": [
     {
         "name": "1001 Fonts",
@@ -10164,6 +10164,24 @@
         ]
     },
     {
+        "name": "HTML Viewer Cat",
+        "description": "Paste HTML or open a file and see the page at once, at the size of real phones, tablets and computers. Free, runs in the browser, no account.",
+        "categories": [
+            "Editor",
+            "Email",
+            "Tooling"
+        ],
+        "url": "https://htmlviewercat.dev/",
+        "keywords": [
+            "html",
+            "html viewer",
+            "html preview",
+            "live preview",
+            "html email",
+            "responsive"
+        ]
+    },
+    {
         "name": "HTML5 Accessibility",
         "description": "Get the current accessibility support status of HTML5 features across major browsers",
         "categories": [
@@ -12147,6 +12165,25 @@
             "agent sdk",
             "mcp",
             "ai coding"
+        ]
+    },
+    {
+        "name": "LiveAPISec",
+        "description": "API security scanner and MCP server: run and read API security scans, findings, CI verdicts, compliance mapping and certificates from AI agents (hosted endpoint or local stdio). Developer plan is free.",
+        "categories": [
+            "Security",
+            "API Building",
+            "AI"
+        ],
+        "url": "https://liveapisec.com",
+        "keywords": [
+            "api security",
+            "dast",
+            "owasp",
+            "mcp",
+            "mcp server",
+            "security scanner",
+            "api testing"
         ]
     },
     {
