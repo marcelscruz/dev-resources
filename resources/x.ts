@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'Xanguard',
+        description:
+            'Real-time Twitter/X WebSocket and REST data API with webhooks, deleted-post tracking, follow and profile diffs, image OCR, and an official MCP server.',
+        categories: ['API Building', 'Scraping', 'Social Media'],
+        url: 'https://xanguard.tech',
+        keywords: ['twitter api', 'x api', 'websocket', 'webhooks', 'mcp', 'social media data'],
+    },
+    {
         name: 'XDA-Developers',
         description:
             'XDA Developers is a mobile software development community launched on 20 December 2002. Although discussion primarily revolves around Android, members also talk about many other operating systems and mobile development topics.',
