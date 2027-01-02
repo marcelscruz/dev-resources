@@ -1465,6 +1465,14 @@ export const resources: Resource[] = [
         keywords: ['ui', 'ux', 'vector', 'graphics', '3d'],
     },
     {
+        name: 'crawlapi',
+        description:
+            'Web scraping API, Rust CLI, and hosted OAuth MCP server that turns public web pages, JS sites, PDFs, Office docs, YouTube transcripts, and public X posts into clean markdown, structured JSON, or custom JSON Schema.',
+        categories: ['AI', 'API Building', 'Scraping'],
+        url: 'https://crawlapi.dev',
+        keywords: ['web scraping', 'markdown', 'MCP', 'AI agents', 'JSON Schema'],
+    },
+    {
         name: 'Crawler',
         description:
             'Code recon for AI coding agents: folder maps, methods with every call site and exact line ranges in one call. Native C++ MCP server and CLI for macOS.',
