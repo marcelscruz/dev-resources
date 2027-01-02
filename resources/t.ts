@@ -791,14 +791,6 @@ export const resources: Resource[] = [
         keywords: ['twitter', 'growth', 'scheduling', 'social media'],
     },
     {
-        name: 'TwitterAPI.io',
-        description:
-            'X (Twitter) data API for developers: search tweets, profiles, followers and timelines, real-time streams and webhooks, with MCP and AI SDK tools.',
-        categories: ['Social Media', 'Scraping', 'AI'],
-        url: 'https://twitterapi.io',
-        keywords: ['twitter', 'x', 'twitter api', 'tweets', 'social media data', 'mcp', 'webhooks'],
-    },
-    {
         name: 'Type Palette',
         description:
             'Offline macOS command palette to save and reuse text snippets, templates, checklists and AI prompt text. Personal use is free.',
