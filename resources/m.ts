@@ -162,6 +162,14 @@ export const resources: Resource[] = [
         keywords: ['mcp', 'mcp-server', 'cli', 'sarif', 'linter', 'documentation', 'agent-skill', 'open source'],
     },
     {
+        name: 'Manifest',
+        description:
+            'Open-source, self-hosted LLM gateway: one OpenAI-compatible endpoint for API keys, subscriptions and local models, with fallbacks and cost tracking.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://manifest.build',
+        keywords: ['llm', 'ai gateway', 'self-hosted', 'openai', 'model routing'],
+    },
+    {
         name: 'Mantine',
         description:
             'React components and hooks library with native dark theme support and focus on usability, accessibility and developer experience.',
